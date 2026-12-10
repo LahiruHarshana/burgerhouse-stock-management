@@ -1,0 +1,1114 @@
+[
+  {
+    "code": "SB-HOUSE-MAYO",
+    "name": "House Mayonnaise",
+    "nameSi": "හවුස් මයෝනීස්",
+    "kind": "SUB",
+    "yieldQty": 500,
+    "yieldUnit": "g",
+    "lines": [
+      [
+        "SAU-001",
+        420
+      ],
+      [
+        "VEG-010",
+        25
+      ],
+      [
+        "SPC-001",
+        4
+      ],
+      [
+        "SPC-002",
+        2
+      ]
+    ],
+    "notes": "Purchased mayo seasoned in house. Not a from-scratch emulsion.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 590.77,
+    "unitCost": 1.18,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-BURGER-SAUCE",
+    "name": "Burger Sauce",
+    "nameSi": "බර්ගර් සෝස්",
+    "kind": "SUB",
+    "yieldQty": 400,
+    "yieldUnit": "g",
+    "lines": [
+      [
+        "SAU-001",
+        220
+      ],
+      [
+        "SAU-002",
+        100
+      ],
+      [
+        "SAU-006",
+        40
+      ],
+      [
+        "SPC-001",
+        3
+      ]
+    ],
+    "notes": "House special sauce assumption.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 414.76,
+    "unitCost": 1.04,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-GARLIC-SAUCE",
+    "name": "Garlic Sauce",
+    "nameSi": "සුදුළූණු සෝස්",
+    "kind": "SUB",
+    "yieldQty": 400,
+    "yieldUnit": "g",
+    "lines": [
+      [
+        "SAU-001",
+        300
+      ],
+      [
+        "VEG-010",
+        40
+      ],
+      [
+        "OIL-001",
+        20
+      ],
+      [
+        "SPC-001",
+        3
+      ]
+    ],
+    "notes": "Used for shawarma. Recipe is a draft.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 459.23,
+    "unitCost": 1.15,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-DEVIL-SAUCE",
+    "name": "Devilled Sauce",
+    "nameSi": "දෙවල් සෝස්",
+    "kind": "SUB",
+    "yieldQty": 600,
+    "yieldUnit": "g",
+    "lines": [
+      [
+        "SAU-006",
+        180
+      ],
+      [
+        "SAU-002",
+        80
+      ],
+      [
+        "VEG-001",
+        80
+      ],
+      [
+        "VEG-007",
+        60
+      ],
+      [
+        "SW-001",
+        20
+      ],
+      [
+        "SAU-004",
+        30
+      ],
+      [
+        "OIL-001",
+        30
+      ]
+    ],
+    "notes": "Shared hot-sweet chilli sauce.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 390.98,
+    "unitCost": 0.65,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-TOMATO-SAUCE",
+    "name": "Tomato Pasta Sauce",
+    "nameSi": "තක්කාලි පැස්ටා සෝස්",
+    "kind": "SUB",
+    "yieldQty": 800,
+    "yieldUnit": "g",
+    "lines": [
+      [
+        "SAU-008",
+        200
+      ],
+      [
+        "VEG-002",
+        200
+      ],
+      [
+        "VEG-001",
+        80
+      ],
+      [
+        "VEG-010",
+        20
+      ],
+      [
+        "OIL-001",
+        30
+      ],
+      [
+        "SPC-001",
+        6
+      ],
+      [
+        "HERB-001",
+        4
+      ]
+    ],
+    "notes": "Batch sauce for pasta.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 363.27,
+    "unitCost": 0.45,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-CHEESE-SAUCE",
+    "name": "Cheese Sauce",
+    "nameSi": "චීස් සෝස්",
+    "kind": "SUB",
+    "yieldQty": 500,
+    "yieldUnit": "g",
+    "lines": [
+      [
+        "DAIRY-002",
+        250
+      ],
+      [
+        "CHE-002",
+        150
+      ],
+      [
+        "DAIRY-003",
+        30
+      ],
+      [
+        "SPC-001",
+        3
+      ]
+    ],
+    "notes": "White sauce base plus cheese.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 646.86,
+    "unitCost": 1.29,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-POKE-DRESS",
+    "name": "Poke Bowl Dressing",
+    "nameSi": "පෝක් ඩ්‍රෙසින්",
+    "kind": "SUB",
+    "yieldQty": 300,
+    "yieldUnit": "ml",
+    "lines": [
+      [
+        "SAU-004",
+        120
+      ],
+      [
+        "OIL-001",
+        80
+      ],
+      [
+        "SW-002",
+        40
+      ],
+      [
+        "SPC-002",
+        4
+      ]
+    ],
+    "notes": "House dressing. Volume treated as ml.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 295.6,
+    "unitCost": 0.99,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-SALAD-DRESS",
+    "name": "Salad Dressing",
+    "nameSi": "සලාද ඩ්‍රෙසින්",
+    "kind": "SUB",
+    "yieldQty": 300,
+    "yieldUnit": "g",
+    "lines": [
+      [
+        "SAU-001",
+        150
+      ],
+      [
+        "OIL-001",
+        40
+      ],
+      [
+        "SPC-001",
+        3
+      ],
+      [
+        "HERB-001",
+        3
+      ]
+    ],
+    "notes": "Light dressing for sandwiches and bowls.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 244.16,
+    "unitCost": 0.81,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-ROTI-DOUGH",
+    "name": "Roti Dough",
+    "nameSi": "රොටි පිටි මිශ්‍රණය",
+    "kind": "SUB",
+    "yieldQty": 10,
+    "yieldUnit": "pcs",
+    "lines": [
+      [
+        "FLR-001",
+        800
+      ],
+      [
+        "OIL-001",
+        40
+      ],
+      [
+        "SPC-001",
+        10
+      ],
+      [
+        "DAIRY-002",
+        200
+      ]
+    ],
+    "notes": "One piece is one roti. Water is not inventoried.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 292,
+    "unitCost": 29.2,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-COCONUT-ROTI",
+    "name": "Coconut Roti Dough",
+    "nameSi": "පොල් රොටි",
+    "kind": "SUB",
+    "yieldQty": 8,
+    "yieldUnit": "pcs",
+    "lines": [
+      [
+        "FLR-001",
+        500
+      ],
+      [
+        "COC-001",
+        200
+      ],
+      [
+        "SPC-001",
+        8
+      ],
+      [
+        "OIL-001",
+        20
+      ]
+    ],
+    "notes": "In-house coconut roti. Selling price is not on the menu.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 263.36,
+    "unitCost": 32.92,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-PARATHA",
+    "name": "Paratha Dough",
+    "nameSi": "පරාටා",
+    "kind": "SUB",
+    "yieldQty": 8,
+    "yieldUnit": "pcs",
+    "lines": [
+      [
+        "FLR-001",
+        600
+      ],
+      [
+        "OIL-001",
+        80
+      ],
+      [
+        "SPC-001",
+        8
+      ]
+    ],
+    "notes": "Flaky paratha. One sale of Two Paratha uses 2 pieces.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 182.56,
+    "unitCost": 22.82,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-HOPPER",
+    "name": "Hopper Batter",
+    "nameSi": "ආප්ප මිශ්‍රණය",
+    "kind": "SUB",
+    "yieldQty": 20,
+    "yieldUnit": "pcs",
+    "lines": [
+      [
+        "FLR-002",
+        500
+      ],
+      [
+        "COC-002",
+        400
+      ],
+      [
+        "SPC-001",
+        8
+      ],
+      [
+        "SW-001",
+        10
+      ]
+    ],
+    "notes": "One piece is one hopper. Fermentation loss is not measured.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 403.76,
+    "unitCost": 20.19,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-PANCAKE",
+    "name": "Pancake Batter",
+    "nameSi": "පැන්කේක් මිශ්‍රණය",
+    "kind": "SUB",
+    "yieldQty": 8,
+    "yieldUnit": "pcs",
+    "lines": [
+      [
+        "FLR-001",
+        300
+      ],
+      [
+        "DAIRY-002",
+        250
+      ],
+      [
+        "EGG-001",
+        2
+      ],
+      [
+        "SW-001",
+        30
+      ]
+    ],
+    "notes": "One piece is one pancake.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 266.9,
+    "unitCost": 33.36,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-CRISP-COAT",
+    "name": "Crispy Coating",
+    "nameSi": "ක්‍රිස්පි ආලේපය",
+    "kind": "SUB",
+    "yieldQty": 400,
+    "yieldUnit": "g",
+    "lines": [
+      [
+        "FLR-003",
+        250
+      ],
+      [
+        "FLR-001",
+        100
+      ],
+      [
+        "SPC-001",
+        6
+      ],
+      [
+        "SPC-002",
+        4
+      ]
+    ],
+    "notes": "Shared coating for crispy chicken and fish.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 215.72,
+    "unitCost": 0.54,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-MAR-CHICKEN",
+    "name": "Marinated Chicken",
+    "nameSi": "මැරිනේට් කුකුල්",
+    "kind": "SUB",
+    "yieldQty": 1000,
+    "yieldUnit": "g",
+    "lines": [
+      [
+        "MEAT-001",
+        900
+      ],
+      [
+        "SPC-004",
+        12
+      ],
+      [
+        "SPC-003",
+        6
+      ],
+      [
+        "SPC-001",
+        8
+      ],
+      [
+        "OIL-001",
+        20
+      ]
+    ],
+    "notes": "Usable grams after marinade. Do not also deduct raw chicken on the menu recipe.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 1646.96,
+    "unitCost": 1.65,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-SHRED-CHICKEN",
+    "name": "Shredded Chicken",
+    "nameSi": "ඉරන ලද කුකුල්",
+    "kind": "SUB",
+    "yieldQty": 700,
+    "yieldUnit": "g",
+    "lines": [
+      [
+        "SB-MAR-CHICKEN",
+        800
+      ],
+      [
+        "SPC-001",
+        4
+      ]
+    ],
+    "notes": "Nested preparation. Yield is cooked shredded weight.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 1320.48,
+    "unitCost": 1.89,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-CRISP-CHICKEN",
+    "name": "Crispy Chicken",
+    "nameSi": "ක්‍රිස්පි කුකුල්",
+    "kind": "SUB",
+    "yieldQty": 10,
+    "yieldUnit": "pcs",
+    "lines": [
+      [
+        "SB-MAR-CHICKEN",
+        1200
+      ],
+      [
+        "SB-CRISP-COAT",
+        200
+      ],
+      [
+        "OIL-001",
+        80
+      ]
+    ],
+    "notes": "One piece is one fillet portion. Fry oil is a draft consumption allowance, not absorbed-oil science.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 2137.6,
+    "unitCost": 213.76,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-DEV-CHICKEN",
+    "name": "Devilled Chicken Preparation",
+    "nameSi": "දෙවල් කුකුල්",
+    "kind": "SUB",
+    "yieldQty": 1000,
+    "yieldUnit": "g",
+    "lines": [
+      [
+        "SB-MAR-CHICKEN",
+        700
+      ],
+      [
+        "SB-DEVIL-SAUCE",
+        250
+      ],
+      [
+        "VEG-001",
+        40
+      ]
+    ],
+    "notes": "Finished devilled chicken mixture.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 1330.23,
+    "unitCost": 1.33,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-CHK-PATTY",
+    "name": "Chicken Burger Patty",
+    "nameSi": "කුකුල් පැටි",
+    "kind": "SUB",
+    "yieldQty": 10,
+    "yieldUnit": "pcs",
+    "lines": [
+      [
+        "SB-MAR-CHICKEN",
+        1200
+      ],
+      [
+        "VEG-001",
+        50
+      ],
+      [
+        "SPC-001",
+        6
+      ]
+    ],
+    "notes": "One patty per chicken-style burger.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 1996.63,
+    "unitCost": 199.66,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-BEF-PATTY",
+    "name": "Beef Burger Patty",
+    "nameSi": "හරක් මස් පැටි",
+    "kind": "SUB",
+    "yieldQty": 10,
+    "yieldUnit": "pcs",
+    "lines": [
+      [
+        "MEAT-002",
+        1400
+      ],
+      [
+        "VEG-001",
+        40
+      ],
+      [
+        "SPC-001",
+        8
+      ],
+      [
+        "SPC-002",
+        4
+      ]
+    ],
+    "notes": "Premium beef patty assumption, about 140 g raw beef each before cook loss inside the batch.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 5440.78,
+    "unitCost": 544.08,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-VEG-PATTY",
+    "name": "Vegetable Burger Patty",
+    "nameSi": "එළවළු පැටි",
+    "kind": "SUB",
+    "yieldQty": 10,
+    "yieldUnit": "pcs",
+    "lines": [
+      [
+        "RDY-002",
+        600
+      ],
+      [
+        "VEG-003",
+        100
+      ],
+      [
+        "VEG-001",
+        50
+      ],
+      [
+        "SPC-001",
+        5
+      ]
+    ],
+    "notes": "House vegetable patty.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 472.07,
+    "unitCost": 47.21,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-JACK-PATTY",
+    "name": "Jackfruit Burger Patty",
+    "nameSi": "කොස් පැටි",
+    "kind": "SUB",
+    "yieldQty": 10,
+    "yieldUnit": "pcs",
+    "lines": [
+      [
+        "MEAT-004",
+        800
+      ],
+      [
+        "VEG-001",
+        40
+      ],
+      [
+        "SPC-004",
+        8
+      ],
+      [
+        "SPC-001",
+        5
+      ]
+    ],
+    "notes": "Seasoned young jackfruit patty.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 315.04,
+    "unitCost": 31.5,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-GRILL-TUNA",
+    "name": "Grilled Tuna",
+    "nameSi": "ග්‍රිල් ටූනා",
+    "kind": "SUB",
+    "yieldQty": 800,
+    "yieldUnit": "g",
+    "lines": [
+      [
+        "FISH-001",
+        800
+      ],
+      [
+        "HERB-001",
+        6
+      ],
+      [
+        "OIL-001",
+        20
+      ],
+      [
+        "SPC-001",
+        6
+      ]
+    ],
+    "notes": "Cooked tuna weight approximately equal to usable raw weight in this draft.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 2696.41,
+    "unitCost": 3.37,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-GRILL-PRAWN",
+    "name": "Grilled Prawns",
+    "nameSi": "ග්‍රිල් ඉස්සන්",
+    "kind": "SUB",
+    "yieldQty": 700,
+    "yieldUnit": "g",
+    "lines": [
+      [
+        "SEA-001",
+        700
+      ],
+      [
+        "VEG-010",
+        15
+      ],
+      [
+        "OIL-001",
+        15
+      ],
+      [
+        "SPC-001",
+        4
+      ]
+    ],
+    "notes": "Seasoned prawn preparation.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 3390.96,
+    "unitCost": 4.84,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-COOKED-RICE",
+    "name": "Cooked Rice",
+    "nameSi": "උයන ලද බත්",
+    "kind": "SUB",
+    "yieldQty": 1500,
+    "yieldUnit": "g",
+    "lines": [
+      [
+        "RICE-001",
+        500
+      ],
+      [
+        "SPC-001",
+        6
+      ]
+    ],
+    "notes": "500 g raw rice assumed to yield 1,500 g cooked rice. Water is not inventoried.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 140.72,
+    "unitCost": 0.09,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-DHAL",
+    "name": "Dhal Curry",
+    "nameSi": "පරිප්පු",
+    "kind": "SUB",
+    "yieldQty": 800,
+    "yieldUnit": "g",
+    "lines": [
+      [
+        "PUL-001",
+        250
+      ],
+      [
+        "COC-002",
+        200
+      ],
+      [
+        "VEG-001",
+        40
+      ],
+      [
+        "SPC-004",
+        8
+      ],
+      [
+        "SPC-005",
+        3
+      ],
+      [
+        "SPC-001",
+        5
+      ]
+    ],
+    "notes": "Shared lentil curry.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 282.73,
+    "unitCost": 0.35,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-CHK-CURRY",
+    "name": "Chicken Curry",
+    "nameSi": "කුකුල් ව්‍යංජනය",
+    "kind": "SUB",
+    "yieldQty": 900,
+    "yieldUnit": "g",
+    "lines": [
+      [
+        "SB-MAR-CHICKEN",
+        600
+      ],
+      [
+        "COC-002",
+        150
+      ],
+      [
+        "VEG-001",
+        40
+      ],
+      [
+        "SPC-004",
+        8
+      ],
+      [
+        "HERB-002",
+        3
+      ]
+    ],
+    "notes": "Uses curry leaves, which have no purchase price, so this batch cost stays incomplete.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": null,
+    "unitCost": null,
+    "costStatus": "INCOMPLETE"
+  },
+  {
+    "code": "SB-FISH-CURRY",
+    "name": "Fish Curry",
+    "nameSi": "මාළු ව්‍යංජනය",
+    "kind": "SUB",
+    "yieldQty": 800,
+    "yieldUnit": "g",
+    "lines": [
+      [
+        "FISH-002",
+        500
+      ],
+      [
+        "COC-002",
+        150
+      ],
+      [
+        "VEG-001",
+        30
+      ],
+      [
+        "SPC-004",
+        8
+      ],
+      [
+        "SPC-001",
+        4
+      ]
+    ],
+    "notes": "Fish variety is unspecified.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 1256.03,
+    "unitCost": 1.57,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-PRAWN-CURRY",
+    "name": "Prawn Curry",
+    "nameSi": "ඉස්සන් ව්‍යංජනය",
+    "kind": "SUB",
+    "yieldQty": 800,
+    "yieldUnit": "g",
+    "lines": [
+      [
+        "SEA-001",
+        450
+      ],
+      [
+        "COC-002",
+        150
+      ],
+      [
+        "VEG-001",
+        30
+      ],
+      [
+        "SPC-003",
+        6
+      ],
+      [
+        "SPC-001",
+        4
+      ]
+    ],
+    "notes": "Draft prawn curry.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 2284.63,
+    "unitCost": 2.86,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-VEG-CURRY",
+    "name": "Vegetable Curry",
+    "nameSi": "එළවළු ව්‍යංජනය",
+    "kind": "SUB",
+    "yieldQty": 900,
+    "yieldUnit": "g",
+    "lines": [
+      [
+        "VEG-003",
+        150
+      ],
+      [
+        "VEG-014",
+        100
+      ],
+      [
+        "VEG-005",
+        150
+      ],
+      [
+        "COC-002",
+        150
+      ],
+      [
+        "SPC-004",
+        8
+      ],
+      [
+        "SPC-001",
+        5
+      ]
+    ],
+    "notes": "Generic vegetable curry for rice plates. Exact curry selection is not printed.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 291.01,
+    "unitCost": 0.32,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-SAMBOL",
+    "name": "Coconut Sambol",
+    "nameSi": "පොල් සම්බෝල",
+    "kind": "SUB",
+    "yieldQty": 400,
+    "yieldUnit": "g",
+    "lines": [
+      [
+        "COC-001",
+        250
+      ],
+      [
+        "VEG-011",
+        20
+      ],
+      [
+        "VEG-001",
+        30
+      ],
+      [
+        "SPC-001",
+        6
+      ]
+    ],
+    "notes": "Pol sambol.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 203.05,
+    "unitCost": 0.51,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-SEENI",
+    "name": "Seeni Sambol",
+    "nameSi": "සීනි සම්බෝල",
+    "kind": "SUB",
+    "yieldQty": 400,
+    "yieldUnit": "g",
+    "lines": [
+      [
+        "VEG-001",
+        250
+      ],
+      [
+        "SW-001",
+        40
+      ],
+      [
+        "SPC-003",
+        8
+      ],
+      [
+        "OIL-001",
+        30
+      ],
+      [
+        "SPC-001",
+        4
+      ]
+    ],
+    "notes": "Caramelised onion sambol.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 122.63,
+    "unitCost": 0.31,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-COC-HONEY",
+    "name": "Coconut & Honey Filling",
+    "nameSi": "පොල් සහ මී පැණි",
+    "kind": "SUB",
+    "yieldQty": 400,
+    "yieldUnit": "g",
+    "lines": [
+      [
+        "COC-001",
+        220
+      ],
+      [
+        "SW-002",
+        120
+      ],
+      [
+        "SW-001",
+        20
+      ]
+    ],
+    "notes": "Shared sweet filling.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 447.6,
+    "unitCost": 1.12,
+    "costStatus": "ESTIMATED"
+  },
+  {
+    "code": "SB-WATALAPPAN",
+    "name": "Watalappan Mixture",
+    "nameSi": "වටලප්පන්",
+    "kind": "SUB",
+    "yieldQty": 8,
+    "yieldUnit": "pcs",
+    "lines": [
+      [
+        "COC-002",
+        400
+      ],
+      [
+        "EGG-001",
+        6
+      ],
+      [
+        "SW-003",
+        180
+      ],
+      [
+        "SPC-002",
+        2
+      ]
+    ],
+    "notes": "One piece is one dessert portion. Spice blend is simplified to pepper.",
+    "verificationStatus": "PENDING_CHEF",
+    "activeForPos": false,
+    "batchCost": 691,
+    "unitCost": 86.38,
+    "costStatus": "ESTIMATED"
+  }
+]

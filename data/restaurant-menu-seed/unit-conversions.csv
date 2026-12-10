@@ -1,0 +1,4 @@
+﻿from,to,factor,note
+kg,g,1000,Weight. Do not use for liquids.
+L,ml,1000,Volume. Do not convert ml to g without a product-specific density.
+dozen,pcs,12,Eggs and similar counted goods.

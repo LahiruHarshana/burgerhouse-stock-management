@@ -1,0 +1,24 @@
+﻿name,kind,sort
+Meat & Poultry,FOOD,1
+Fish & Seafood,FOOD,2
+Eggs,FOOD,3
+Dairy Products,FOOD,4
+Cheese,FOOD,5
+Fresh Vegetables,FOOD,6
+Leafy Vegetables & Herbs,FOOD,7
+Fresh Fruits,FOOD,8
+Rice & Grains,FOOD,9
+Flour & Baking Ingredients,FOOD,10
+Bread & Bakery,FOOD,11
+Pasta & Noodles,FOOD,12
+Pulses & Legumes,FOOD,13
+Spices & Seasonings,FOOD,14
+Cooking Oils & Fats,FOOD,15
+Sauces & Condiments,FOOD,16
+Sweeteners,FOOD,17
+Coconut Products,FOOD,18
+Processed Meat & Sausages,FOOD,19
+"Nuts, Seeds & Dried Fruits",FOOD,20
+Chocolate & Dessert Ingredients,FOOD,21
+Ready-made Food Products,FOOD,22
+Packaging Materials,PACKAGING,23

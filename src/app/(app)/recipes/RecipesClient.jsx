@@ -5,6 +5,7 @@ import ItemPicker from '@/components/ItemPicker';
 import Icon from '@/components/Icon';
 import { useI18n } from '@/components/I18nProvider';
 import { n, money } from '@/lib/fmt';
+import { POS_CATEGORIES } from '@/lib/pos';
 
 export default function RecipesClient({ cur, role }) {
   const { t, displayName } = useI18n();
@@ -113,12 +114,9 @@ function RecipeModal({ recipe, cur, onClose, onDone, onErr }) {
             <Field label={t('pages.recipes.fieldPosCat')} hint={t('pages.recipes.fieldPosCatHint')}>
               <select className="field" value={f.posCategory} onChange={(e) => setF({ ...f, posCategory: e.target.value })}>
                 <option value="">{t('pages.recipes.posCatAuto')}</option>
-                <option value="BURGERS">{t('enums.posCategory.BURGERS')}</option>
-                <option value="HOT_DOGS">{t('enums.posCategory.HOT_DOGS')}</option>
-                <option value="SUBMARINES">{t('enums.posCategory.SUBMARINES')}</option>
-                <option value="SIDES">{t('enums.posCategory.SIDES')}</option>
-                <option value="DRINKS">{t('enums.posCategory.DRINKS')}</option>
-                <option value="OTHER">{t('enums.posCategory.OTHER')}</option>
+                {POS_CATEGORIES.map((c) => (
+                  <option key={c} value={c}>{t(`enums.posCategory.${c}`)}</option>
+                ))}
               </select>
             </Field>
           )}

@@ -162,7 +162,12 @@ const RecipeSchema = new Schema({
     qty: { type: Number, default: 0 },
     extraPrice: money,
   }],
-  posCategory: { type: String, enum: ['BURGERS', 'HOT_DOGS', 'SUBMARINES', 'SIDES', 'DRINKS', 'OTHER'] },
+  posCategory: {
+    type: String,
+    enum: ['BREAKFAST', 'BURGERS', 'HOT_DOGS', 'SUBMARINES', 'SIDES', 'SANDWICHES', 'DEVILLED', 'ROTI',
+      'FRIED_RICE', 'RICE_CURRY', 'POKE', 'KOTTU', 'PASTA', 'NOODLES', 'SOUP', 'GRILLED',
+      'TACOS', 'OMELETTES', 'HOPPERS', 'SMOOTHIE', 'DESSERTS', 'DRINKS', 'OTHER'],
+  },
   sellPrice: money,
   cachedCost: money,          // ගණනය කරලා තියාගන්නවා -> report ඉක්මන්
   costUpdatedAt: Date,

@@ -1,0 +1,11 @@
+﻿name,type,branch,proposed
+Main Store,MAIN_STORE,Main,false
+Dry Store,DRY_STORE,Main,true
+Main Kitchen,KITCHEN,Main,true
+Chiller,CHILLER,Main,true
+Freezer,FREEZER,Main,true
+Vegetable Store,DRY_STORE,Main,true
+Bakery Storage,DRY_STORE,Main,true
+Sauce & Condiment Storage,DRY_STORE,Main,true
+Preparation Area,KITCHEN,Main,true
+Packaging Store,DRY_STORE,Main,true

@@ -1,0 +1,28 @@
+{
+  "source": {
+    "file": "Special (5).pdf",
+    "extractedOn": "2026-12-10",
+    "priceBasis": "Printed menu price in LKR. No tax rate is known, so prices are treated as the displayed selling price.",
+    "costBasis": "ESTIMATED provisional Colombo restaurant purchasing rates observed 2026-12-10. Not supplier invoices."
+  },
+  "printedMenuEntries": 110,
+  "confirmedSellingPrices": 105,
+  "unpricedEntries": 5,
+  "sellableRecipes": 104,
+  "pricePendingRecipes": 1,
+  "reviewRequiredRecipes": 1,
+  "inventoryCategories": 23,
+  "inventoryItems": 79,
+  "subRecipes": 34,
+  "menuIngredientLines": 454,
+  "subIngredientLines": 142,
+  "ingredientMappings": 596,
+  "posCategories": 21,
+  "verifiedPurchasePrices": 0,
+  "estimatedPurchasePrices": 78,
+  "unavailablePurchasePrices": 1,
+  "recipesPendingChefApproval": 140,
+  "productionSeed": "NOT_RUN",
+  "generatedAt": "2026-12-10T14:55:12.412Z",
+  "databaseWrites": 0
+}

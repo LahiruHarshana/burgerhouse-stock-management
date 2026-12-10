@@ -1,0 +1,20 @@
+[
+  {
+    "from": "kg",
+    "to": "g",
+    "factor": 1000,
+    "note": "Weight. Do not use for liquids."
+  },
+  {
+    "from": "L",
+    "to": "ml",
+    "factor": 1000,
+    "note": "Volume. Do not convert ml to g without a product-specific density."
+  },
+  {
+    "from": "dozen",
+    "to": "pcs",
+    "factor": 12,
+    "note": "Eggs and similar counted goods."
+  }
+]

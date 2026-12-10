@@ -1,0 +1,107 @@
+[
+  {
+    "code": "BREAKFAST",
+    "name": "Breakfast",
+    "systemEnum": "BREAKFAST"
+  },
+  {
+    "code": "BURGERS",
+    "name": "Burgers",
+    "systemEnum": "BURGERS"
+  },
+  {
+    "code": "HOT_DOGS",
+    "name": "Hot Dogs",
+    "systemEnum": "HOT_DOGS"
+  },
+  {
+    "code": "SUBMARINES",
+    "name": "Submarines",
+    "systemEnum": "SUBMARINES"
+  },
+  {
+    "code": "SIDES",
+    "name": "Sides & Snacks",
+    "systemEnum": "SIDES"
+  },
+  {
+    "code": "SANDWICHES",
+    "name": "Sandwiches",
+    "systemEnum": "SANDWICHES"
+  },
+  {
+    "code": "DEVILLED",
+    "name": "Devilled Dishes",
+    "systemEnum": "DEVILLED"
+  },
+  {
+    "code": "ROTI",
+    "name": "Roti Varieties",
+    "systemEnum": "ROTI"
+  },
+  {
+    "code": "FRIED_RICE",
+    "name": "Fried Rice",
+    "systemEnum": "FRIED_RICE"
+  },
+  {
+    "code": "RICE_CURRY",
+    "name": "Rice & Curry",
+    "systemEnum": "RICE_CURRY"
+  },
+  {
+    "code": "POKE",
+    "name": "Poke Bowls",
+    "systemEnum": "POKE"
+  },
+  {
+    "code": "KOTTU",
+    "name": "Kottu",
+    "systemEnum": "KOTTU"
+  },
+  {
+    "code": "PASTA",
+    "name": "Pasta",
+    "systemEnum": "PASTA"
+  },
+  {
+    "code": "NOODLES",
+    "name": "Noodles",
+    "systemEnum": "NOODLES"
+  },
+  {
+    "code": "SOUP",
+    "name": "Soup",
+    "systemEnum": "SOUP"
+  },
+  {
+    "code": "GRILLED",
+    "name": "Grilled Dishes",
+    "systemEnum": "GRILLED"
+  },
+  {
+    "code": "TACOS",
+    "name": "Tacos",
+    "systemEnum": "TACOS"
+  },
+  {
+    "code": "OMELETTES",
+    "name": "Omelettes",
+    "systemEnum": "OMELETTES"
+  },
+  {
+    "code": "HOPPERS",
+    "name": "Hoppers",
+    "systemEnum": "HOPPERS"
+  },
+  {
+    "code": "SMOOTHIE",
+    "name": "Smoothie Bowls",
+    "systemEnum": "SMOOTHIE"
+  },
+  {
+    "code": "DESSERTS",
+    "name": "Desserts",
+    "systemEnum": "DESSERTS"
+  }
+]

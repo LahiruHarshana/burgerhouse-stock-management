@@ -1,0 +1,597 @@
+﻿recipeCode,recipeName,line,proposedIngredient,proposedCode,proposedQty,proposedUnit,approvedIngredient,approvedQty,approvalStatus,approvedBy,approvalDate,notes
+MN-COCONUT-ROTI,Coconut Roti,1,Coconut Roti Dough,SB-COCONUT-ROTI,1,pcs,,,PENDING,,,Sellable product with no printed price. Kept inactive.
+MN-AVO-TOAST,Avocado Toast,1,Bread Slice,BAK-004,2,pcs,,,PENDING,,,Portion sizes are chef drafts.
+MN-AVO-TOAST,Avocado Toast,2,Avocado,FRT-001,80,g,,,PENDING,,,Portion sizes are chef drafts.
+MN-AVO-TOAST,Avocado Toast,3,Salt,SPC-001,1,g,,,PENDING,,,Portion sizes are chef drafts.
+MN-AVO-TOAST,Avocado Toast,4,Black Pepper,SPC-002,0.5,g,,,PENDING,,,Portion sizes are chef drafts.
+MN-AVO-TOAST,Avocado Toast,5,Cooking Oil,OIL-001,5,ml,,,PENDING,,,Portion sizes are chef drafts.
+MN-BREAD-MEAL,Homemade Local Bread Meal,1,Bread Slice,BAK-004,3,pcs,,,PENDING,,,"Curry choice is not priced separately. Default draft uses dhal. Fish or chicken curry would change cost, not the menu price."
+MN-BREAD-MEAL,Homemade Local Bread Meal,2,Coconut Sambol,SB-SAMBOL,40,g,,,PENDING,,,"Curry choice is not priced separately. Default draft uses dhal. Fish or chicken curry would change cost, not the menu price."
+MN-BREAD-MEAL,Homemade Local Bread Meal,3,Dhal Curry,SB-DHAL,80,g,,,PENDING,,,"Curry choice is not priced separately. Default draft uses dhal. Fish or chicken curry would change cost, not the menu price."
+MN-CHK-BURGER,Chicken Burger,1,Burger Bun,BAK-001,1,pcs,,,PENDING,,,
+MN-CHK-BURGER,Chicken Burger,2,Chicken Burger Patty,SB-CHK-PATTY,1,pcs,,,PENDING,,,
+MN-CHK-BURGER,Chicken Burger,3,Lettuce,VEG-004,15,g,,,PENDING,,,
+MN-CHK-BURGER,Chicken Burger,4,Tomato,VEG-002,25,g,,,PENDING,,,
+MN-CHK-BURGER,Chicken Burger,5,Cheese Slice,CHE-001,1,pcs,,,PENDING,,,
+MN-CHK-BURGER,Chicken Burger,6,House Mayonnaise,SB-HOUSE-MAYO,20,g,,,PENDING,,,
+MN-CHK-BURGER,Chicken Burger,7,Burger Box,PKG-001,1,pcs,,,PENDING,,,
+MN-CHK-BURGER,Chicken Burger,8,Napkin,PKG-002,1,pcs,,,PENDING,,,
+MN-DEV-BURGER,Devilled Burger,1,Burger Bun,BAK-001,1,pcs,,,PENDING,,,
+MN-DEV-BURGER,Devilled Burger,2,Devilled Chicken Preparation,SB-DEV-CHICKEN,140,g,,,PENDING,,,
+MN-DEV-BURGER,Devilled Burger,3,Onion,VEG-001,15,g,,,PENDING,,,
+MN-DEV-BURGER,Devilled Burger,4,Capsicum,VEG-007,15,g,,,PENDING,,,
+MN-DEV-BURGER,Devilled Burger,5,House Mayonnaise,SB-HOUSE-MAYO,15,g,,,PENDING,,,
+MN-DEV-BURGER,Devilled Burger,6,Burger Box,PKG-001,1,pcs,,,PENDING,,,
+MN-CRISP-BURGER,Crispy Burger,1,Burger Bun,BAK-001,1,pcs,,,PENDING,,,
+MN-CRISP-BURGER,Crispy Burger,2,Crispy Chicken,SB-CRISP-CHICKEN,1,pcs,,,PENDING,,,
+MN-CRISP-BURGER,Crispy Burger,3,Lettuce,VEG-004,15,g,,,PENDING,,,
+MN-CRISP-BURGER,Crispy Burger,4,Burger Sauce,SB-BURGER-SAUCE,20,g,,,PENDING,,,
+MN-CRISP-BURGER,Crispy Burger,5,Burger Box,PKG-001,1,pcs,,,PENDING,,,
+MN-MUSH-BURGER,Mushroom Burger,1,Burger Bun,BAK-001,1,pcs,,,PENDING,,,
+MN-MUSH-BURGER,Mushroom Burger,2,Mushroom,VEG-009,80,g,,,PENDING,,,
+MN-MUSH-BURGER,Mushroom Burger,3,Mixed Herbs,HERB-001,2,g,,,PENDING,,,
+MN-MUSH-BURGER,Mushroom Burger,4,Grated Cheese,CHE-002,25,g,,,PENDING,,,
+MN-MUSH-BURGER,Mushroom Burger,5,Cooking Oil,OIL-001,8,ml,,,PENDING,,,
+MN-MUSH-BURGER,Mushroom Burger,6,Burger Box,PKG-001,1,pcs,,,PENDING,,,
+MN-BEF-BURGER,Beef Burger,1,Burger Bun,BAK-001,1,pcs,,,PENDING,,,
+MN-BEF-BURGER,Beef Burger,2,Beef Burger Patty,SB-BEF-PATTY,1,pcs,,,PENDING,,,
+MN-BEF-BURGER,Beef Burger,3,Cheese Slice,CHE-001,1,pcs,,,PENDING,,,
+MN-BEF-BURGER,Beef Burger,4,Lettuce,VEG-004,15,g,,,PENDING,,,
+MN-BEF-BURGER,Beef Burger,5,Tomato,VEG-002,25,g,,,PENDING,,,
+MN-BEF-BURGER,Beef Burger,6,Onion,VEG-001,15,g,,,PENDING,,,
+MN-BEF-BURGER,Beef Burger,7,House Mayonnaise,SB-HOUSE-MAYO,15,g,,,PENDING,,,
+MN-BEF-BURGER,Beef Burger,8,Burger Box,PKG-001,1,pcs,,,PENDING,,,
+MN-FISH-BURGER,Crispy Fish Burger,1,Burger Bun,BAK-001,1,pcs,,,PENDING,,,Fish variety is not printed.
+MN-FISH-BURGER,Crispy Fish Burger,2,Fish Fillet,FISH-002,120,g,,,PENDING,,,Fish variety is not printed.
+MN-FISH-BURGER,Crispy Fish Burger,3,Crispy Coating,SB-CRISP-COAT,25,g,,,PENDING,,,Fish variety is not printed.
+MN-FISH-BURGER,Crispy Fish Burger,4,Cooking Oil,OIL-001,10,ml,,,PENDING,,,Fish variety is not printed.
+MN-FISH-BURGER,Crispy Fish Burger,5,Lettuce,VEG-004,15,g,,,PENDING,,,Fish variety is not printed.
+MN-FISH-BURGER,Crispy Fish Burger,6,Cheese Slice,CHE-001,1,pcs,,,PENDING,,,Fish variety is not printed.
+MN-FISH-BURGER,Crispy Fish Burger,7,House Mayonnaise,SB-HOUSE-MAYO,15,g,,,PENDING,,,Fish variety is not printed.
+MN-FISH-BURGER,Crispy Fish Burger,8,Burger Box,PKG-001,1,pcs,,,PENDING,,,Fish variety is not printed.
+MN-VEG-BURGER,Vegetable Burger,1,Burger Bun,BAK-001,1,pcs,,,PENDING,,,
+MN-VEG-BURGER,Vegetable Burger,2,Vegetable Burger Patty,SB-VEG-PATTY,1,pcs,,,PENDING,,,
+MN-VEG-BURGER,Vegetable Burger,3,Lettuce,VEG-004,15,g,,,PENDING,,,
+MN-VEG-BURGER,Vegetable Burger,4,Tomato,VEG-002,20,g,,,PENDING,,,
+MN-VEG-BURGER,Vegetable Burger,5,House Mayonnaise,SB-HOUSE-MAYO,15,g,,,PENDING,,,
+MN-VEG-BURGER,Vegetable Burger,6,Burger Box,PKG-001,1,pcs,,,PENDING,,,
+MN-JACK-BURGER,Jackfruit Burger,1,Burger Bun,BAK-001,1,pcs,,,PENDING,,,
+MN-JACK-BURGER,Jackfruit Burger,2,Jackfruit Burger Patty,SB-JACK-PATTY,1,pcs,,,PENDING,,,
+MN-JACK-BURGER,Jackfruit Burger,3,Lettuce,VEG-004,15,g,,,PENDING,,,
+MN-JACK-BURGER,Jackfruit Burger,4,House Mayonnaise,SB-HOUSE-MAYO,15,g,,,PENDING,,,
+MN-JACK-BURGER,Jackfruit Burger,5,Burger Box,PKG-001,1,pcs,,,PENDING,,,
+MN-PACHCHI,Pachchi Burger,1,Burger Bun,BAK-001,1,pcs,,,PENDING,,,Filling is not fully specified. Draft uses a spiced vegetable patty.
+MN-PACHCHI,Pachchi Burger,2,Vegetable Burger Patty,SB-VEG-PATTY,1,pcs,,,PENDING,,,Filling is not fully specified. Draft uses a spiced vegetable patty.
+MN-PACHCHI,Pachchi Burger,3,Green Chilli,VEG-011,8,g,,,PENDING,,,Filling is not fully specified. Draft uses a spiced vegetable patty.
+MN-PACHCHI,Pachchi Burger,4,Onion,VEG-001,15,g,,,PENDING,,,Filling is not fully specified. Draft uses a spiced vegetable patty.
+MN-PACHCHI,Pachchi Burger,5,Devilled Sauce,SB-DEVIL-SAUCE,15,g,,,PENDING,,,Filling is not fully specified. Draft uses a spiced vegetable patty.
+MN-PACHCHI,Pachchi Burger,6,Burger Box,PKG-001,1,pcs,,,PENDING,,,Filling is not fully specified. Draft uses a spiced vegetable patty.
+MN-HOT-REG,Regular Hot Dog,1,Hot Dog Bun,BAK-002,1,pcs,,,PENDING,,,
+MN-HOT-REG,Regular Hot Dog,2,Pork Sausage,SAU-009,1,pcs,,,PENDING,,,
+MN-HOT-REG,Regular Hot Dog,3,Tomato Ketchup,SAU-002,15,g,,,PENDING,,,
+MN-HOT-REG,Regular Hot Dog,4,Mustard Sauce,SAU-003,10,g,,,PENDING,,,
+MN-HOT-SCRAM,Scrambled Hot Dog,1,Hot Dog Bun,BAK-002,1,pcs,,,PENDING,,,
+MN-HOT-SCRAM,Scrambled Hot Dog,2,Pork Sausage,SAU-009,1,pcs,,,PENDING,,,
+MN-HOT-SCRAM,Scrambled Hot Dog,3,Chicken Egg,EGG-001,1,pcs,,,PENDING,,,
+MN-HOT-SCRAM,Scrambled Hot Dog,4,Butter,DAIRY-003,5,g,,,PENDING,,,
+MN-HOT-SCRAM,Scrambled Hot Dog,5,Salt,SPC-001,1,g,,,PENDING,,,
+MN-HOT-CHK,Chicken & Cheese Hot Dog,1,Hot Dog Bun,BAK-002,1,pcs,,,PENDING,,,
+MN-HOT-CHK,Chicken & Cheese Hot Dog,2,Chicken Sausage,SAU-010,1,pcs,,,PENDING,,,
+MN-HOT-CHK,Chicken & Cheese Hot Dog,3,Grated Cheese,CHE-002,25,g,,,PENDING,,,
+MN-HOT-VEG,Vegetable Hot Dog,1,Hot Dog Bun,BAK-002,1,pcs,,,PENDING,,,No vegetable sausage is named. Draft uses a vegetable patty.
+MN-HOT-VEG,Vegetable Hot Dog,2,Vegetable Burger Patty,SB-VEG-PATTY,1,pcs,,,PENDING,,,No vegetable sausage is named. Draft uses a vegetable patty.
+MN-HOT-VEG,Vegetable Hot Dog,3,Lettuce,VEG-004,10,g,,,PENDING,,,No vegetable sausage is named. Draft uses a vegetable patty.
+MN-HOT-VEG,Vegetable Hot Dog,4,Burger Sauce,SB-BURGER-SAUCE,15,g,,,PENDING,,,No vegetable sausage is named. Draft uses a vegetable patty.
+MN-SUB-DEV,Devilled Chicken Submarine,1,Submarine Roll,BAK-003,1,pcs,,,PENDING,,,
+MN-SUB-DEV,Devilled Chicken Submarine,2,Devilled Chicken Preparation,SB-DEV-CHICKEN,150,g,,,PENDING,,,
+MN-SUB-DEV,Devilled Chicken Submarine,3,Onion,VEG-001,20,g,,,PENDING,,,
+MN-SUB-DEV,Devilled Chicken Submarine,4,Capsicum,VEG-007,20,g,,,PENDING,,,
+MN-SUB-CRISP,Crispy Chicken Submarine,1,Submarine Roll,BAK-003,1,pcs,,,PENDING,,,
+MN-SUB-CRISP,Crispy Chicken Submarine,2,Crispy Chicken,SB-CRISP-CHICKEN,1,pcs,,,PENDING,,,
+MN-SUB-CRISP,Crispy Chicken Submarine,3,Lettuce,VEG-004,20,g,,,PENDING,,,
+MN-SUB-CRISP,Crispy Chicken Submarine,4,House Mayonnaise,SB-HOUSE-MAYO,20,g,,,PENDING,,,
+MN-SUB-PORK,Pork Submarine,1,Submarine Roll,BAK-003,1,pcs,,,PENDING,,,
+MN-SUB-PORK,Pork Submarine,2,Pork,MEAT-003,140,g,,,PENDING,,,
+MN-SUB-PORK,Pork Submarine,3,Onion,VEG-001,40,g,,,PENDING,,,
+MN-SUB-PORK,Pork Submarine,4,Burger Sauce,SB-BURGER-SAUCE,20,g,,,PENDING,,,
+MN-SUB-PORK,Pork Submarine,5,Cooking Oil,OIL-001,8,ml,,,PENDING,,,
+MN-FRIES,French Fries,1,Potato,VEG-005,180,g,,,PENDING,,,
+MN-FRIES,French Fries,2,Cooking Oil,OIL-001,20,ml,,,PENDING,,,
+MN-FRIES,French Fries,3,Salt,SPC-001,2,g,,,PENDING,,,
+MN-SWEET-CHIP,Sweet Potato Chips,1,Sweet Potato,VEG-006,160,g,,,PENDING,,,
+MN-SWEET-CHIP,Sweet Potato Chips,2,Cooking Oil,OIL-001,20,ml,,,PENDING,,,
+MN-SWEET-CHIP,Sweet Potato Chips,3,Salt,SPC-001,1,g,,,PENDING,,,
+MN-PAPADAM,Papadam with Mango Chutney,1,Papadam,BAK-005,3,pcs,,,PENDING,,,
+MN-PAPADAM,Papadam with Mango Chutney,2,Mango Chutney,SAU-007,40,g,,,PENDING,,,
+MN-SW-EGG,Egg Sandwich,1,Bread Slice,BAK-004,2,pcs,,,PENDING,,,
+MN-SW-EGG,Egg Sandwich,2,Chicken Egg,EGG-001,2,pcs,,,PENDING,,,
+MN-SW-EGG,Egg Sandwich,3,House Mayonnaise,SB-HOUSE-MAYO,15,g,,,PENDING,,,
+MN-SW-EGG,Egg Sandwich,4,Salt,SPC-001,1,g,,,PENDING,,,
+MN-SW-CHK,Chicken Sandwich,1,Bread Slice,BAK-004,2,pcs,,,PENDING,,,
+MN-SW-CHK,Chicken Sandwich,2,Shredded Chicken,SB-SHRED-CHICKEN,80,g,,,PENDING,,,
+MN-SW-CHK,Chicken Sandwich,3,Lettuce,VEG-004,15,g,,,PENDING,,,
+MN-SW-CHK,Chicken Sandwich,4,House Mayonnaise,SB-HOUSE-MAYO,15,g,,,PENDING,,,
+MN-SW-EGG-CHK,Egg & Chicken Sandwich,1,Bread Slice,BAK-004,2,pcs,,,PENDING,,,
+MN-SW-EGG-CHK,Egg & Chicken Sandwich,2,Chicken Egg,EGG-001,1,pcs,,,PENDING,,,
+MN-SW-EGG-CHK,Egg & Chicken Sandwich,3,Shredded Chicken,SB-SHRED-CHICKEN,70,g,,,PENDING,,,
+MN-SW-EGG-CHK,Egg & Chicken Sandwich,4,House Mayonnaise,SB-HOUSE-MAYO,15,g,,,PENDING,,,
+MN-SW-CHE,Cheese Sandwich,1,Bread Slice,BAK-004,2,pcs,,,PENDING,,,
+MN-SW-CHE,Cheese Sandwich,2,Grated Cheese,CHE-002,40,g,,,PENDING,,,
+MN-SW-CHE,Cheese Sandwich,3,Butter,DAIRY-003,8,g,,,PENDING,,,
+MN-SW-TOAST-EGG,Toasted Bread with Fried Egg,1,Bread Slice,BAK-004,2,pcs,,,PENDING,,,
+MN-SW-TOAST-EGG,Toasted Bread with Fried Egg,2,Chicken Egg,EGG-001,1,pcs,,,PENDING,,,
+MN-SW-TOAST-EGG,Toasted Bread with Fried Egg,3,Cooking Oil,OIL-001,5,ml,,,PENDING,,,
+MN-SW-TOAST-EGG,Toasted Bread with Fried Egg,4,Salt,SPC-001,1,g,,,PENDING,,,
+MN-SW-EGG-CHE,Egg & Cheese Sandwich,1,Bread Slice,BAK-004,2,pcs,,,PENDING,,,
+MN-SW-EGG-CHE,Egg & Cheese Sandwich,2,Chicken Egg,EGG-001,1,pcs,,,PENDING,,,
+MN-SW-EGG-CHE,Egg & Cheese Sandwich,3,Grated Cheese,CHE-002,30,g,,,PENDING,,,
+MN-SW-EGG-SAU,Egg & Sausage Sandwich,1,Bread Slice,BAK-004,2,pcs,,,PENDING,,,Sausage type is not printed.
+MN-SW-EGG-SAU,Egg & Sausage Sandwich,2,Chicken Egg,EGG-001,1,pcs,,,PENDING,,,Sausage type is not printed.
+MN-SW-EGG-SAU,Egg & Sausage Sandwich,3,Pork Sausage,SAU-009,1,pcs,,,PENDING,,,Sausage type is not printed.
+MN-SW-EGG-SAU,Egg & Sausage Sandwich,4,Tomato Ketchup,SAU-002,10,g,,,PENDING,,,Sausage type is not printed.
+MN-SW-CHE-SAU,Cheese & Sausage Sandwich,1,Bread Slice,BAK-004,2,pcs,,,PENDING,,,
+MN-SW-CHE-SAU,Cheese & Sausage Sandwich,2,Pork Sausage,SAU-009,1,pcs,,,PENDING,,,
+MN-SW-CHE-SAU,Cheese & Sausage Sandwich,3,Grated Cheese,CHE-002,30,g,,,PENDING,,,
+MN-SW-SCRAM,Scrambled Egg Sandwich,1,Bread Slice,BAK-004,2,pcs,,,PENDING,,,
+MN-SW-SCRAM,Scrambled Egg Sandwich,2,Chicken Egg,EGG-001,2,pcs,,,PENDING,,,
+MN-SW-SCRAM,Scrambled Egg Sandwich,3,Butter,DAIRY-003,8,g,,,PENDING,,,
+MN-SW-SCRAM,Scrambled Egg Sandwich,4,Salt,SPC-001,1,g,,,PENDING,,,
+MN-SW-CLUB,Club Sandwich,1,Bread Slice,BAK-004,3,pcs,,,PENDING,,,
+MN-SW-CLUB,Club Sandwich,2,Shredded Chicken,SB-SHRED-CHICKEN,70,g,,,PENDING,,,
+MN-SW-CLUB,Club Sandwich,3,Chicken Egg,EGG-001,1,pcs,,,PENDING,,,
+MN-SW-CLUB,Club Sandwich,4,Cheese Slice,CHE-001,1,pcs,,,PENDING,,,
+MN-SW-CLUB,Club Sandwich,5,Tomato,VEG-002,30,g,,,PENDING,,,
+MN-SW-CLUB,Club Sandwich,6,Lettuce,VEG-004,15,g,,,PENDING,,,
+MN-SW-CLUB,Club Sandwich,7,House Mayonnaise,SB-HOUSE-MAYO,15,g,,,PENDING,,,
+MN-DEV-CHK,Devilled Chicken,1,Devilled Chicken Preparation,SB-DEV-CHICKEN,280,g,,,PENDING,,,
+MN-DEV-CHK,Devilled Chicken,2,Meal Box,PKG-003,1,pcs,,,PENDING,,,
+MN-DEV-FISH,Devilled Fish,1,Fish Fillet,FISH-002,180,g,,,PENDING,,,Fish variety is not printed.
+MN-DEV-FISH,Devilled Fish,2,Crispy Coating,SB-CRISP-COAT,30,g,,,PENDING,,,Fish variety is not printed.
+MN-DEV-FISH,Devilled Fish,3,Devilled Sauce,SB-DEVIL-SAUCE,80,g,,,PENDING,,,Fish variety is not printed.
+MN-DEV-FISH,Devilled Fish,4,Onion,VEG-001,30,g,,,PENDING,,,Fish variety is not printed.
+MN-DEV-FISH,Devilled Fish,5,Capsicum,VEG-007,25,g,,,PENDING,,,Fish variety is not printed.
+MN-DEV-FISH,Devilled Fish,6,Cooking Oil,OIL-001,12,ml,,,PENDING,,,Fish variety is not printed.
+MN-DEV-PRAWN,Devilled Prawns,1,Prawns,SEA-001,180,g,,,PENDING,,,
+MN-DEV-PRAWN,Devilled Prawns,2,Devilled Sauce,SB-DEVIL-SAUCE,80,g,,,PENDING,,,
+MN-DEV-PRAWN,Devilled Prawns,3,Onion,VEG-001,25,g,,,PENDING,,,
+MN-DEV-PRAWN,Devilled Prawns,4,Cooking Oil,OIL-001,10,ml,,,PENDING,,,
+MN-DEV-SAU,Devilled Sausages,1,Pork Sausage,SAU-009,3,pcs,,,PENDING,,,Count of sausages is a portion assumption.
+MN-DEV-SAU,Devilled Sausages,2,Devilled Sauce,SB-DEVIL-SAUCE,80,g,,,PENDING,,,Count of sausages is a portion assumption.
+MN-DEV-SAU,Devilled Sausages,3,Onion,VEG-001,30,g,,,PENDING,,,Count of sausages is a portion assumption.
+MN-ROTI-AVO,Avocado Roti,1,Roti Dough,SB-ROTI-DOUGH,1,pcs,,,PENDING,,,
+MN-ROTI-AVO,Avocado Roti,2,Avocado,FRT-001,70,g,,,PENDING,,,
+MN-ROTI-BAN,Banana Roti,1,Roti Dough,SB-ROTI-DOUGH,1,pcs,,,PENDING,,,
+MN-ROTI-BAN,Banana Roti,2,Banana,FRT-002,80,g,,,PENDING,,,
+MN-ROTI-BAN-CHO,Banana Chocolate Roti,1,Roti Dough,SB-ROTI-DOUGH,1,pcs,,,PENDING,,,
+MN-ROTI-BAN-CHO,Banana Chocolate Roti,2,Banana,FRT-002,60,g,,,PENDING,,,
+MN-ROTI-BAN-CHO,Banana Chocolate Roti,3,Cooking Chocolate,CHO-001,25,g,,,PENDING,,,
+MN-ROTI-CHO,Chocolate Roti,1,Roti Dough,SB-ROTI-DOUGH,1,pcs,,,PENDING,,,
+MN-ROTI-CHO,Chocolate Roti,2,Cooking Chocolate,CHO-001,30,g,,,PENDING,,,
+MN-ROTI-CHE,Cheese Roti,1,Roti Dough,SB-ROTI-DOUGH,1,pcs,,,PENDING,,,
+MN-ROTI-CHE,Cheese Roti,2,Grated Cheese,CHE-002,35,g,,,PENDING,,,
+MN-ROTI-EGG-CHE,Egg & Cheese Roti,1,Roti Dough,SB-ROTI-DOUGH,1,pcs,,,PENDING,,,
+MN-ROTI-EGG-CHE,Egg & Cheese Roti,2,Chicken Egg,EGG-001,1,pcs,,,PENDING,,,
+MN-ROTI-EGG-CHE,Egg & Cheese Roti,3,Grated Cheese,CHE-002,25,g,,,PENDING,,,
+MN-ROTI-EGG-CHK-CHE,"Egg, Chicken & Cheese Roti",1,Roti Dough,SB-ROTI-DOUGH,1,pcs,,,PENDING,,,
+MN-ROTI-EGG-CHK-CHE,"Egg, Chicken & Cheese Roti",2,Chicken Egg,EGG-001,1,pcs,,,PENDING,,,
+MN-ROTI-EGG-CHK-CHE,"Egg, Chicken & Cheese Roti",3,Shredded Chicken,SB-SHRED-CHICKEN,50,g,,,PENDING,,,
+MN-ROTI-EGG-CHK-CHE,"Egg, Chicken & Cheese Roti",4,Grated Cheese,CHE-002,20,g,,,PENDING,,,
+MN-PARATHA-2,Two Paratha,1,Paratha Dough,SB-PARATHA,2,pcs,,,PENDING,,,One sale is the advertised pair. Yield of the selling recipe stays 1 serving.
+MN-PARATHA-DHAL,Paratha with Dhal,1,Paratha Dough,SB-PARATHA,1,pcs,,,PENDING,,,
+MN-PARATHA-DHAL,Paratha with Dhal,2,Dhal Curry,SB-DHAL,120,g,,,PENDING,,,
+MN-ROTI-EGG,Egg Roti,1,Roti Dough,SB-ROTI-DOUGH,1,pcs,,,PENDING,,,
+MN-ROTI-EGG,Egg Roti,2,Chicken Egg,EGG-001,1,pcs,,,PENDING,,,
+MN-ROTI-EGG,Egg Roti,3,Salt,SPC-001,1,g,,,PENDING,,,
+MN-ROTI-EGG-CHK,Egg & Chicken Roti,1,Roti Dough,SB-ROTI-DOUGH,1,pcs,,,PENDING,,,
+MN-ROTI-EGG-CHK,Egg & Chicken Roti,2,Chicken Egg,EGG-001,1,pcs,,,PENDING,,,
+MN-ROTI-EGG-CHK,Egg & Chicken Roti,3,Shredded Chicken,SB-SHRED-CHICKEN,50,g,,,PENDING,,,
+MN-ROTI-EGG-CURRY,Egg Roti & Chicken Curry,1,Roti Dough,SB-ROTI-DOUGH,1,pcs,,,PENDING,,,
+MN-ROTI-EGG-CURRY,Egg Roti & Chicken Curry,2,Chicken Egg,EGG-001,1,pcs,,,PENDING,,,
+MN-ROTI-EGG-CURRY,Egg Roti & Chicken Curry,3,Chicken Curry,SB-CHK-CURRY,100,g,,,PENDING,,,
+MN-ROTI-MASALA,Chicken Masala Roti,1,Roti Dough,SB-ROTI-DOUGH,1,pcs,,,PENDING,,,
+MN-ROTI-MASALA,Chicken Masala Roti,2,Shredded Chicken,SB-SHRED-CHICKEN,70,g,,,PENDING,,,
+MN-ROTI-MASALA,Chicken Masala Roti,3,Curry Powder,SPC-004,2,g,,,PENDING,,,
+MN-ROTI-COC-HON,Coconut & Honey Roti,1,Roti Dough,SB-ROTI-DOUGH,1,pcs,,,PENDING,,,
+MN-ROTI-COC-HON,Coconut & Honey Roti,2,Coconut & Honey Filling,SB-COC-HONEY,50,g,,,PENDING,,,
+MN-SHAWARMA,Shawarma,1,Roti Dough,SB-ROTI-DOUGH,1,pcs,,,PENDING,,,Protein is not named. Draft assumes chicken. No extra charge is invented.
+MN-SHAWARMA,Shawarma,2,Shredded Chicken,SB-SHRED-CHICKEN,90,g,,,PENDING,,,Protein is not named. Draft assumes chicken. No extra charge is invented.
+MN-SHAWARMA,Shawarma,3,Lettuce,VEG-004,15,g,,,PENDING,,,Protein is not named. Draft assumes chicken. No extra charge is invented.
+MN-SHAWARMA,Shawarma,4,Tomato,VEG-002,20,g,,,PENDING,,,Protein is not named. Draft assumes chicken. No extra charge is invented.
+MN-SHAWARMA,Shawarma,5,Garlic Sauce,SB-GARLIC-SAUCE,25,g,,,PENDING,,,Protein is not named. Draft assumes chicken. No extra charge is invented.
+MN-ROTI-COC-2,Two Coconut Rotis,1,Coconut Roti Dough,SB-COCONUT-ROTI,2,pcs,,,PENDING,,,One sale includes two rotis plus the printed accompaniments.
+MN-ROTI-COC-2,Two Coconut Rotis,2,Chicken Curry,SB-CHK-CURRY,80,g,,,PENDING,,,One sale includes two rotis plus the printed accompaniments.
+MN-ROTI-COC-2,Two Coconut Rotis,3,Fish Curry,SB-FISH-CURRY,80,g,,,PENDING,,,One sale includes two rotis plus the printed accompaniments.
+MN-ROTI-COC-2,Two Coconut Rotis,4,Dhal Curry,SB-DHAL,60,g,,,PENDING,,,One sale includes two rotis plus the printed accompaniments.
+MN-ROTI-COC-2,Two Coconut Rotis,5,Coconut Sambol,SB-SAMBOL,30,g,,,PENDING,,,One sale includes two rotis plus the printed accompaniments.
+MN-ROTI-COC-2,Two Coconut Rotis,6,Seeni Sambol,SB-SEENI,30,g,,,PENDING,,,One sale includes two rotis plus the printed accompaniments.
+MN-FR-VEG,Vegetable Fried Rice,1,Cooked Rice,SB-COOKED-RICE,250,g,,,PENDING,,,
+MN-FR-VEG,Vegetable Fried Rice,2,Carrot,VEG-003,30,g,,,PENDING,,,
+MN-FR-VEG,Vegetable Fried Rice,3,Leek,VEG-008,25,g,,,PENDING,,,
+MN-FR-VEG,Vegetable Fried Rice,4,Onion,VEG-001,20,g,,,PENDING,,,
+MN-FR-VEG,Vegetable Fried Rice,5,Garlic,VEG-010,5,g,,,PENDING,,,
+MN-FR-VEG,Vegetable Fried Rice,6,Cooking Oil,OIL-001,15,ml,,,PENDING,,,
+MN-FR-VEG,Vegetable Fried Rice,7,Soy Sauce,SAU-004,10,ml,,,PENDING,,,
+MN-FR-VEG,Vegetable Fried Rice,8,Salt,SPC-001,2,g,,,PENDING,,,
+MN-FR-VEG,Vegetable Fried Rice,9,Black Pepper,SPC-002,1,g,,,PENDING,,,
+MN-FR-EGG,Egg Fried Rice,1,Cooked Rice,SB-COOKED-RICE,250,g,,,PENDING,,,
+MN-FR-EGG,Egg Fried Rice,2,Chicken Egg,EGG-001,1,pcs,,,PENDING,,,
+MN-FR-EGG,Egg Fried Rice,3,Onion,VEG-001,15,g,,,PENDING,,,
+MN-FR-EGG,Egg Fried Rice,4,Cooking Oil,OIL-001,12,ml,,,PENDING,,,
+MN-FR-EGG,Egg Fried Rice,5,Soy Sauce,SAU-004,8,ml,,,PENDING,,,
+MN-FR-EGG,Egg Fried Rice,6,Salt,SPC-001,2,g,,,PENDING,,,
+MN-FR-CHK,Chicken Fried Rice,1,Cooked Rice,SB-COOKED-RICE,250,g,,,PENDING,,,
+MN-FR-CHK,Chicken Fried Rice,2,Shredded Chicken,SB-SHRED-CHICKEN,80,g,,,PENDING,,,
+MN-FR-CHK,Chicken Fried Rice,3,Carrot,VEG-003,25,g,,,PENDING,,,
+MN-FR-CHK,Chicken Fried Rice,4,Leek,VEG-008,20,g,,,PENDING,,,
+MN-FR-CHK,Chicken Fried Rice,5,Onion,VEG-001,15,g,,,PENDING,,,
+MN-FR-CHK,Chicken Fried Rice,6,Garlic,VEG-010,5,g,,,PENDING,,,
+MN-FR-CHK,Chicken Fried Rice,7,Cooking Oil,OIL-001,15,ml,,,PENDING,,,
+MN-FR-CHK,Chicken Fried Rice,8,Soy Sauce,SAU-004,10,ml,,,PENDING,,,
+MN-FR-CHK,Chicken Fried Rice,9,Salt,SPC-001,2,g,,,PENDING,,,
+MN-FR-CHK,Chicken Fried Rice,10,Black Pepper,SPC-002,1,g,,,PENDING,,,
+MN-FR-EGG-SAU,Egg & Sausage Fried Rice,1,Cooked Rice,SB-COOKED-RICE,250,g,,,PENDING,,,
+MN-FR-EGG-SAU,Egg & Sausage Fried Rice,2,Chicken Egg,EGG-001,1,pcs,,,PENDING,,,
+MN-FR-EGG-SAU,Egg & Sausage Fried Rice,3,Pork Sausage,SAU-009,1,pcs,,,PENDING,,,
+MN-FR-EGG-SAU,Egg & Sausage Fried Rice,4,Onion,VEG-001,15,g,,,PENDING,,,
+MN-FR-EGG-SAU,Egg & Sausage Fried Rice,5,Cooking Oil,OIL-001,12,ml,,,PENDING,,,
+MN-FR-EGG-SAU,Egg & Sausage Fried Rice,6,Soy Sauce,SAU-004,8,ml,,,PENDING,,,
+MN-FR-EGG-SAU,Egg & Sausage Fried Rice,7,Salt,SPC-001,2,g,,,PENDING,,,
+MN-FR-MIX,Mixed Fried Rice,1,Cooked Rice,SB-COOKED-RICE,250,g,,,PENDING,,,Seafood mix is unspecified.
+MN-FR-MIX,Mixed Fried Rice,2,Shredded Chicken,SB-SHRED-CHICKEN,50,g,,,PENDING,,,Seafood mix is unspecified.
+MN-FR-MIX,Mixed Fried Rice,3,Chicken Egg,EGG-001,1,pcs,,,PENDING,,,Seafood mix is unspecified.
+MN-FR-MIX,Mixed Fried Rice,4,Mixed Seafood,SEA-002,50,g,,,PENDING,,,Seafood mix is unspecified.
+MN-FR-MIX,Mixed Fried Rice,5,Pork Sausage,SAU-009,1,pcs,,,PENDING,,,Seafood mix is unspecified.
+MN-FR-MIX,Mixed Fried Rice,6,Carrot,VEG-003,20,g,,,PENDING,,,Seafood mix is unspecified.
+MN-FR-MIX,Mixed Fried Rice,7,Cooking Oil,OIL-001,15,ml,,,PENDING,,,Seafood mix is unspecified.
+MN-FR-MIX,Mixed Fried Rice,8,Soy Sauce,SAU-004,10,ml,,,PENDING,,,Seafood mix is unspecified.
+MN-FR-MIX,Mixed Fried Rice,9,Salt,SPC-001,2,g,,,PENDING,,,Seafood mix is unspecified.
+MN-FR-SEA,Seafood Fried Rice,1,Cooked Rice,SB-COOKED-RICE,250,g,,,PENDING,,,Seafood selection is unspecified.
+MN-FR-SEA,Seafood Fried Rice,2,Mixed Seafood,SEA-002,100,g,,,PENDING,,,Seafood selection is unspecified.
+MN-FR-SEA,Seafood Fried Rice,3,Chicken Egg,EGG-001,1,pcs,,,PENDING,,,Seafood selection is unspecified.
+MN-FR-SEA,Seafood Fried Rice,4,Onion,VEG-001,15,g,,,PENDING,,,Seafood selection is unspecified.
+MN-FR-SEA,Seafood Fried Rice,5,Cooking Oil,OIL-001,12,ml,,,PENDING,,,Seafood selection is unspecified.
+MN-FR-SEA,Seafood Fried Rice,6,Soy Sauce,SAU-004,10,ml,,,PENDING,,,Seafood selection is unspecified.
+MN-FR-SEA,Seafood Fried Rice,7,Salt,SPC-001,2,g,,,PENDING,,,Seafood selection is unspecified.
+MN-RC-VEG,Vegetable Rice & Curry,1,Cooked Rice,SB-COOKED-RICE,250,g,,,PENDING,,,
+MN-RC-VEG,Vegetable Rice & Curry,2,Vegetable Curry,SB-VEG-CURRY,150,g,,,PENDING,,,
+MN-RC-VEG,Vegetable Rice & Curry,3,Coconut Sambol,SB-SAMBOL,25,g,,,PENDING,,,
+MN-RC-VEG,Vegetable Rice & Curry,4,Curry Leaves,HERB-002,1,g,,,PENDING,,,
+MN-RC-EGG,Egg Rice & Curry,1,Cooked Rice,SB-COOKED-RICE,250,g,,,PENDING,,,
+MN-RC-EGG,Egg Rice & Curry,2,Vegetable Curry,SB-VEG-CURRY,100,g,,,PENDING,,,
+MN-RC-EGG,Egg Rice & Curry,3,Chicken Egg,EGG-001,1,pcs,,,PENDING,,,
+MN-RC-EGG,Egg Rice & Curry,4,Coconut Sambol,SB-SAMBOL,25,g,,,PENDING,,,
+MN-RC-FISH,Fish Rice & Curry,1,Cooked Rice,SB-COOKED-RICE,250,g,,,PENDING,,,
+MN-RC-FISH,Fish Rice & Curry,2,Fish Curry,SB-FISH-CURRY,140,g,,,PENDING,,,
+MN-RC-FISH,Fish Rice & Curry,3,Dhal Curry,SB-DHAL,60,g,,,PENDING,,,
+MN-RC-FISH,Fish Rice & Curry,4,Coconut Sambol,SB-SAMBOL,25,g,,,PENDING,,,
+MN-RC-CHK,Chicken Rice & Curry,1,Cooked Rice,SB-COOKED-RICE,250,g,,,PENDING,,,
+MN-RC-CHK,Chicken Rice & Curry,2,Chicken Curry,SB-CHK-CURRY,140,g,,,PENDING,,,
+MN-RC-CHK,Chicken Rice & Curry,3,Dhal Curry,SB-DHAL,60,g,,,PENDING,,,
+MN-RC-CHK,Chicken Rice & Curry,4,Coconut Sambol,SB-SAMBOL,25,g,,,PENDING,,,
+MN-RC-PRAWN,Prawn Rice & Curry,1,Cooked Rice,SB-COOKED-RICE,250,g,,,PENDING,,,
+MN-RC-PRAWN,Prawn Rice & Curry,2,Prawn Curry,SB-PRAWN-CURRY,140,g,,,PENDING,,,
+MN-RC-PRAWN,Prawn Rice & Curry,3,Dhal Curry,SB-DHAL,50,g,,,PENDING,,,
+MN-RC-PRAWN,Prawn Rice & Curry,4,Coconut Sambol,SB-SAMBOL,25,g,,,PENDING,,,
+MN-POKE-TUNA,Grilled Tuna Poke Bowl,1,Cooked Rice,SB-COOKED-RICE,180,g,,,PENDING,,,
+MN-POKE-TUNA,Grilled Tuna Poke Bowl,2,Grilled Tuna,SB-GRILL-TUNA,120,g,,,PENDING,,,
+MN-POKE-TUNA,Grilled Tuna Poke Bowl,3,Cucumber,VEG-013,30,g,,,PENDING,,,
+MN-POKE-TUNA,Grilled Tuna Poke Bowl,4,Tomato,VEG-002,25,g,,,PENDING,,,
+MN-POKE-TUNA,Grilled Tuna Poke Bowl,5,Avocado,FRT-001,30,g,,,PENDING,,,
+MN-POKE-TUNA,Grilled Tuna Poke Bowl,6,Poke Bowl Dressing,SB-POKE-DRESS,25,ml,,,PENDING,,,
+MN-POKE-CHK,Grilled Chicken Poke Bowl,1,Cooked Rice,SB-COOKED-RICE,180,g,,,PENDING,,,
+MN-POKE-CHK,Grilled Chicken Poke Bowl,2,Marinated Chicken,SB-MAR-CHICKEN,120,g,,,PENDING,,,
+MN-POKE-CHK,Grilled Chicken Poke Bowl,3,Cucumber,VEG-013,30,g,,,PENDING,,,
+MN-POKE-CHK,Grilled Chicken Poke Bowl,4,Tomato,VEG-002,25,g,,,PENDING,,,
+MN-POKE-CHK,Grilled Chicken Poke Bowl,5,Poke Bowl Dressing,SB-POKE-DRESS,25,ml,,,PENDING,,,
+MN-POKE-PRAWN,Grilled Prawn Poke Bowl,1,Cooked Rice,SB-COOKED-RICE,180,g,,,PENDING,,,
+MN-POKE-PRAWN,Grilled Prawn Poke Bowl,2,Grilled Prawns,SB-GRILL-PRAWN,110,g,,,PENDING,,,
+MN-POKE-PRAWN,Grilled Prawn Poke Bowl,3,Cucumber,VEG-013,30,g,,,PENDING,,,
+MN-POKE-PRAWN,Grilled Prawn Poke Bowl,4,Tomato,VEG-002,25,g,,,PENDING,,,
+MN-POKE-PRAWN,Grilled Prawn Poke Bowl,5,Poke Bowl Dressing,SB-POKE-DRESS,25,ml,,,PENDING,,,
+MN-KOT-VEG,Vegetable Kottu,1,Roti Dough,SB-ROTI-DOUGH,2,pcs,,,PENDING,,,
+MN-KOT-VEG,Vegetable Kottu,2,Carrot,VEG-003,30,g,,,PENDING,,,
+MN-KOT-VEG,Vegetable Kottu,3,Leek,VEG-008,25,g,,,PENDING,,,
+MN-KOT-VEG,Vegetable Kottu,4,Onion,VEG-001,20,g,,,PENDING,,,
+MN-KOT-VEG,Vegetable Kottu,5,Cabbage,VEG-012,30,g,,,PENDING,,,
+MN-KOT-VEG,Vegetable Kottu,6,Cooking Oil,OIL-001,15,ml,,,PENDING,,,
+MN-KOT-VEG,Vegetable Kottu,7,Curry Powder,SPC-004,3,g,,,PENDING,,,
+MN-KOT-VEG,Vegetable Kottu,8,Salt,SPC-001,2,g,,,PENDING,,,
+MN-KOT-EGG,Egg Kottu,1,Roti Dough,SB-ROTI-DOUGH,2,pcs,,,PENDING,,,
+MN-KOT-EGG,Egg Kottu,2,Chicken Egg,EGG-001,1,pcs,,,PENDING,,,
+MN-KOT-EGG,Egg Kottu,3,Onion,VEG-001,20,g,,,PENDING,,,
+MN-KOT-EGG,Egg Kottu,4,Leek,VEG-008,20,g,,,PENDING,,,
+MN-KOT-EGG,Egg Kottu,5,Cooking Oil,OIL-001,15,ml,,,PENDING,,,
+MN-KOT-EGG,Egg Kottu,6,Curry Powder,SPC-004,3,g,,,PENDING,,,
+MN-KOT-EGG,Egg Kottu,7,Salt,SPC-001,2,g,,,PENDING,,,
+MN-KOT-CHK,Chicken Kottu,1,Roti Dough,SB-ROTI-DOUGH,2,pcs,,,PENDING,,,
+MN-KOT-CHK,Chicken Kottu,2,Shredded Chicken,SB-SHRED-CHICKEN,80,g,,,PENDING,,,
+MN-KOT-CHK,Chicken Kottu,3,Onion,VEG-001,20,g,,,PENDING,,,
+MN-KOT-CHK,Chicken Kottu,4,Leek,VEG-008,20,g,,,PENDING,,,
+MN-KOT-CHK,Chicken Kottu,5,Cooking Oil,OIL-001,15,ml,,,PENDING,,,
+MN-KOT-CHK,Chicken Kottu,6,Curry Powder,SPC-004,3,g,,,PENDING,,,
+MN-KOT-CHK,Chicken Kottu,7,Salt,SPC-001,2,g,,,PENDING,,,
+MN-KOT-CHE,Cheese Kottu,1,Roti Dough,SB-ROTI-DOUGH,2,pcs,,,PENDING,,,
+MN-KOT-CHE,Cheese Kottu,2,Grated Cheese,CHE-002,40,g,,,PENDING,,,
+MN-KOT-CHE,Cheese Kottu,3,Onion,VEG-001,20,g,,,PENDING,,,
+MN-KOT-CHE,Cheese Kottu,4,Leek,VEG-008,20,g,,,PENDING,,,
+MN-KOT-CHE,Cheese Kottu,5,Cooking Oil,OIL-001,12,ml,,,PENDING,,,
+MN-KOT-CHE,Cheese Kottu,6,Salt,SPC-001,2,g,,,PENDING,,,
+MN-KOT-SEA,Seafood Kottu,1,Roti Dough,SB-ROTI-DOUGH,2,pcs,,,PENDING,,,Seafood mix is unspecified.
+MN-KOT-SEA,Seafood Kottu,2,Mixed Seafood,SEA-002,90,g,,,PENDING,,,Seafood mix is unspecified.
+MN-KOT-SEA,Seafood Kottu,3,Onion,VEG-001,20,g,,,PENDING,,,Seafood mix is unspecified.
+MN-KOT-SEA,Seafood Kottu,4,Leek,VEG-008,20,g,,,PENDING,,,Seafood mix is unspecified.
+MN-KOT-SEA,Seafood Kottu,5,Cooking Oil,OIL-001,15,ml,,,PENDING,,,Seafood mix is unspecified.
+MN-KOT-SEA,Seafood Kottu,6,Curry Powder,SPC-004,3,g,,,PENDING,,,Seafood mix is unspecified.
+MN-KOT-SEA,Seafood Kottu,7,Salt,SPC-001,2,g,,,PENDING,,,Seafood mix is unspecified.
+MN-PAS-EGG,Egg Pasta,1,Pasta,PAS-001,100,g,,,PENDING,,,
+MN-PAS-EGG,Egg Pasta,2,Chicken Egg,EGG-001,1,pcs,,,PENDING,,,
+MN-PAS-EGG,Egg Pasta,3,Cooking Oil,OIL-001,10,ml,,,PENDING,,,
+MN-PAS-EGG,Egg Pasta,4,Onion,VEG-001,15,g,,,PENDING,,,
+MN-PAS-EGG,Egg Pasta,5,Salt,SPC-001,2,g,,,PENDING,,,
+MN-PAS-CHK,Chicken Pasta,1,Pasta,PAS-001,100,g,,,PENDING,,,
+MN-PAS-CHK,Chicken Pasta,2,Shredded Chicken,SB-SHRED-CHICKEN,80,g,,,PENDING,,,
+MN-PAS-CHK,Chicken Pasta,3,Tomato Pasta Sauce,SB-TOMATO-SAUCE,80,g,,,PENDING,,,
+MN-PAS-CHE,Cheese Pasta,1,Pasta,PAS-001,100,g,,,PENDING,,,
+MN-PAS-CHE,Cheese Pasta,2,Cheese Sauce,SB-CHEESE-SAUCE,90,g,,,PENDING,,,
+MN-NOO-VEG,Vegetable Noodles,1,Noodles,PAS-002,120,g,,,PENDING,,,
+MN-NOO-VEG,Vegetable Noodles,2,Carrot,VEG-003,30,g,,,PENDING,,,
+MN-NOO-VEG,Vegetable Noodles,3,Cabbage,VEG-012,30,g,,,PENDING,,,
+MN-NOO-VEG,Vegetable Noodles,4,Onion,VEG-001,15,g,,,PENDING,,,
+MN-NOO-VEG,Vegetable Noodles,5,Cooking Oil,OIL-001,12,ml,,,PENDING,,,
+MN-NOO-VEG,Vegetable Noodles,6,Soy Sauce,SAU-004,10,ml,,,PENDING,,,
+MN-NOO-VEG,Vegetable Noodles,7,Salt,SPC-001,2,g,,,PENDING,,,
+MN-NOO-EGG,Egg Noodles,1,Noodles,PAS-002,120,g,,,PENDING,,,
+MN-NOO-EGG,Egg Noodles,2,Chicken Egg,EGG-001,1,pcs,,,PENDING,,,
+MN-NOO-EGG,Egg Noodles,3,Cooking Oil,OIL-001,10,ml,,,PENDING,,,
+MN-NOO-EGG,Egg Noodles,4,Soy Sauce,SAU-004,8,ml,,,PENDING,,,
+MN-NOO-EGG,Egg Noodles,5,Salt,SPC-001,2,g,,,PENDING,,,
+MN-NOO-CHK,Chicken Noodles,1,Noodles,PAS-002,120,g,,,PENDING,,,
+MN-NOO-CHK,Chicken Noodles,2,Shredded Chicken,SB-SHRED-CHICKEN,80,g,,,PENDING,,,
+MN-NOO-CHK,Chicken Noodles,3,Carrot,VEG-003,20,g,,,PENDING,,,
+MN-NOO-CHK,Chicken Noodles,4,Onion,VEG-001,15,g,,,PENDING,,,
+MN-NOO-CHK,Chicken Noodles,5,Cooking Oil,OIL-001,12,ml,,,PENDING,,,
+MN-NOO-CHK,Chicken Noodles,6,Soy Sauce,SAU-004,10,ml,,,PENDING,,,
+MN-NOO-CHK,Chicken Noodles,7,Salt,SPC-001,2,g,,,PENDING,,,
+MN-SOUP-CHK-EGG,Chicken & Egg Soup,1,Marinated Chicken,SB-MAR-CHICKEN,60,g,,,PENDING,,,Stock water is not an inventory item. Chicken provides the body of the soup in this draft.
+MN-SOUP-CHK-EGG,Chicken & Egg Soup,2,Chicken Egg,EGG-001,1,pcs,,,PENDING,,,Stock water is not an inventory item. Chicken provides the body of the soup in this draft.
+MN-SOUP-CHK-EGG,Chicken & Egg Soup,3,Onion,VEG-001,15,g,,,PENDING,,,Stock water is not an inventory item. Chicken provides the body of the soup in this draft.
+MN-SOUP-CHK-EGG,Chicken & Egg Soup,4,Salt,SPC-001,3,g,,,PENDING,,,Stock water is not an inventory item. Chicken provides the body of the soup in this draft.
+MN-SOUP-CHK-EGG,Chicken & Egg Soup,5,Black Pepper,SPC-002,1,g,,,PENDING,,,Stock water is not an inventory item. Chicken provides the body of the soup in this draft.
+MN-SOUP-ONION,Onion / Brown Soup,1,Onion,VEG-001,150,g,,,PENDING,,,"Printed as one item with a slash. Treated as a single product, not two prices."
+MN-SOUP-ONION,Onion / Brown Soup,2,Butter,DAIRY-003,10,g,,,PENDING,,,"Printed as one item with a slash. Treated as a single product, not two prices."
+MN-SOUP-ONION,Onion / Brown Soup,3,Wheat Flour,FLR-001,8,g,,,PENDING,,,"Printed as one item with a slash. Treated as a single product, not two prices."
+MN-SOUP-ONION,Onion / Brown Soup,4,Salt,SPC-001,2,g,,,PENDING,,,"Printed as one item with a slash. Treated as a single product, not two prices."
+MN-SOUP-VEG,Vegetable Soup,1,Carrot,VEG-003,40,g,,,PENDING,,,
+MN-SOUP-VEG,Vegetable Soup,2,Potato,VEG-005,40,g,,,PENDING,,,
+MN-SOUP-VEG,Vegetable Soup,3,Leek,VEG-008,20,g,,,PENDING,,,
+MN-SOUP-VEG,Vegetable Soup,4,Onion,VEG-001,20,g,,,PENDING,,,
+MN-SOUP-VEG,Vegetable Soup,5,Salt,SPC-001,2,g,,,PENDING,,,
+MN-SOUP-MUSH,Mushroom Soup,1,Mushroom,VEG-009,100,g,,,PENDING,,,
+MN-SOUP-MUSH,Mushroom Soup,2,Milk,DAIRY-002,80,ml,,,PENDING,,,
+MN-SOUP-MUSH,Mushroom Soup,3,Onion,VEG-001,20,g,,,PENDING,,,
+MN-SOUP-MUSH,Mushroom Soup,4,Mixed Herbs,HERB-001,2,g,,,PENDING,,,
+MN-SOUP-MUSH,Mushroom Soup,5,Butter,DAIRY-003,8,g,,,PENDING,,,
+MN-SOUP-MUSH,Mushroom Soup,6,Salt,SPC-001,2,g,,,PENDING,,,
+MN-GRILL-CHK,Grilled Chicken,1,Marinated Chicken,SB-MAR-CHICKEN,220,g,,,PENDING,,,
+MN-GRILL-CHK,Grilled Chicken,2,Cooking Oil,OIL-001,8,ml,,,PENDING,,,
+MN-GRILL-CHK,Grilled Chicken,3,Mixed Herbs,HERB-001,2,g,,,PENDING,,,
+MN-GRILL-TUNA,Grilled Tuna,1,Grilled Tuna,SB-GRILL-TUNA,180,g,,,PENDING,,,
+MN-GRILL-VEG,Grilled Vegetables,1,Capsicum,VEG-007,50,g,,,PENDING,,,Seasonal mix is not specified.
+MN-GRILL-VEG,Grilled Vegetables,2,Mushroom,VEG-009,40,g,,,PENDING,,,Seasonal mix is not specified.
+MN-GRILL-VEG,Grilled Vegetables,3,Onion,VEG-001,40,g,,,PENDING,,,Seasonal mix is not specified.
+MN-GRILL-VEG,Grilled Vegetables,4,Tomato,VEG-002,40,g,,,PENDING,,,Seasonal mix is not specified.
+MN-GRILL-VEG,Grilled Vegetables,5,BBQ Sauce,SAU-005,25,g,,,PENDING,,,Seasonal mix is not specified.
+MN-GRILL-VEG,Grilled Vegetables,6,Mixed Herbs,HERB-001,2,g,,,PENDING,,,Seasonal mix is not specified.
+MN-GRILL-VEG,Grilled Vegetables,7,Cooking Oil,OIL-001,8,ml,,,PENDING,,,Seasonal mix is not specified.
+MN-TACO-CHK,Chicken & Cheese Taco,1,Taco Tortilla,BAK-006,1,pcs,,,PENDING,,,
+MN-TACO-CHK,Chicken & Cheese Taco,2,Shredded Chicken,SB-SHRED-CHICKEN,80,g,,,PENDING,,,
+MN-TACO-CHK,Chicken & Cheese Taco,3,Grated Cheese,CHE-002,25,g,,,PENDING,,,
+MN-TACO-VEG,Vegetable & Cheese Taco,1,Taco Tortilla,BAK-006,1,pcs,,,PENDING,,,
+MN-TACO-VEG,Vegetable & Cheese Taco,2,Capsicum,VEG-007,25,g,,,PENDING,,,
+MN-TACO-VEG,Vegetable & Cheese Taco,3,Tomato,VEG-002,25,g,,,PENDING,,,
+MN-TACO-VEG,Vegetable & Cheese Taco,4,Onion,VEG-001,15,g,,,PENDING,,,
+MN-TACO-VEG,Vegetable & Cheese Taco,5,Grated Cheese,CHE-002,25,g,,,PENDING,,,
+MN-TACO-VEG,Vegetable & Cheese Taco,6,Burger Sauce,SB-BURGER-SAUCE,15,g,,,PENDING,,,
+MN-TACO-PRAWN,Prawn & Cheese Taco,1,Taco Tortilla,BAK-006,1,pcs,,,PENDING,,,
+MN-TACO-PRAWN,Prawn & Cheese Taco,2,Grilled Prawns,SB-GRILL-PRAWN,80,g,,,PENDING,,,
+MN-TACO-PRAWN,Prawn & Cheese Taco,3,Grated Cheese,CHE-002,25,g,,,PENDING,,,
+MN-OME-SL,Sri Lankan Omelette,1,Chicken Egg,EGG-001,2,pcs,,,PENDING,,,
+MN-OME-SL,Sri Lankan Omelette,2,Onion,VEG-001,20,g,,,PENDING,,,
+MN-OME-SL,Sri Lankan Omelette,3,Green Chilli,VEG-011,8,g,,,PENDING,,,
+MN-OME-SL,Sri Lankan Omelette,4,Cooking Oil,OIL-001,8,ml,,,PENDING,,,
+MN-OME-SL,Sri Lankan Omelette,5,Salt,SPC-001,1,g,,,PENDING,,,
+MN-OME-CHK,Chicken Omelette,1,Chicken Egg,EGG-001,2,pcs,,,PENDING,,,
+MN-OME-CHK,Chicken Omelette,2,Shredded Chicken,SB-SHRED-CHICKEN,50,g,,,PENDING,,,
+MN-OME-CHK,Chicken Omelette,3,Cooking Oil,OIL-001,8,ml,,,PENDING,,,
+MN-OME-CHK,Chicken Omelette,4,Salt,SPC-001,1,g,,,PENDING,,,
+MN-OME-CHE-TOM,Cheese & Tomato Omelette,1,Chicken Egg,EGG-001,2,pcs,,,PENDING,,,
+MN-OME-CHE-TOM,Cheese & Tomato Omelette,2,Grated Cheese,CHE-002,25,g,,,PENDING,,,
+MN-OME-CHE-TOM,Cheese & Tomato Omelette,3,Tomato,VEG-002,30,g,,,PENDING,,,
+MN-OME-CHE-TOM,Cheese & Tomato Omelette,4,Cooking Oil,OIL-001,8,ml,,,PENDING,,,
+MN-OME-CHK-CHE,Chicken & Cheese Omelette,1,Chicken Egg,EGG-001,2,pcs,,,PENDING,,,
+MN-OME-CHK-CHE,Chicken & Cheese Omelette,2,Shredded Chicken,SB-SHRED-CHICKEN,50,g,,,PENDING,,,
+MN-OME-CHK-CHE,Chicken & Cheese Omelette,3,Grated Cheese,CHE-002,25,g,,,PENDING,,,
+MN-OME-CHK-CHE,Chicken & Cheese Omelette,4,Cooking Oil,OIL-001,8,ml,,,PENDING,,,
+MN-HOP-PLAIN,Plain Hopper,1,Hopper Batter,SB-HOPPER,1,pcs,,,PENDING,,,
+MN-HOP-EGG,Egg Hopper,1,Hopper Batter,SB-HOPPER,1,pcs,,,PENDING,,,
+MN-HOP-EGG,Egg Hopper,2,Chicken Egg,EGG-001,1,pcs,,,PENDING,,,
+MN-HOP-EGG,Egg Hopper,3,Salt,SPC-001,0.5,g,,,PENDING,,,
+MN-HOP-EGG,Egg Hopper,4,Black Pepper,SPC-002,0.2,g,,,PENDING,,,
+MN-HOP-CHE,Cheese Hopper,1,Hopper Batter,SB-HOPPER,1,pcs,,,PENDING,,,
+MN-HOP-CHE,Cheese Hopper,2,Grated Cheese,CHE-002,25,g,,,PENDING,,,
+MN-HOP-CHO,Chocolate Hopper,1,Hopper Batter,SB-HOPPER,1,pcs,,,PENDING,,,
+MN-HOP-CHO,Chocolate Hopper,2,Cooking Chocolate,CHO-001,20,g,,,PENDING,,,
+MN-HOP-EGG-CHE,Egg & Cheese Hopper,1,Hopper Batter,SB-HOPPER,1,pcs,,,PENDING,,,
+MN-HOP-EGG-CHE,Egg & Cheese Hopper,2,Chicken Egg,EGG-001,1,pcs,,,PENDING,,,
+MN-HOP-EGG-CHE,Egg & Cheese Hopper,3,Grated Cheese,CHE-002,25,g,,,PENDING,,,
+MN-HOP-HONEY,Honey Hopper (Pani Appa),1,Hopper Batter,SB-HOPPER,1,pcs,,,PENDING,,,
+MN-HOP-HONEY,Honey Hopper (Pani Appa),2,Kithul Treacle,SW-004,30,ml,,,PENDING,,,
+MN-HOP-MASALA,Masala Hopper,1,Hopper Batter,SB-HOPPER,1,pcs,,,PENDING,,,
+MN-HOP-MASALA,Masala Hopper,2,Onion,VEG-001,15,g,,,PENDING,,,
+MN-HOP-MASALA,Masala Hopper,3,Green Chilli,VEG-011,5,g,,,PENDING,,,
+MN-HOP-MASALA,Masala Hopper,4,Tomato,VEG-002,15,g,,,PENDING,,,
+MN-HOP-MASALA,Masala Hopper,5,Curry Powder,SPC-004,1,g,,,PENDING,,,
+MN-SM-MANGO,Mango Jack (Vegan),1,Mango,FRT-003,120,g,,,PENDING,,,
+MN-SM-MANGO,Mango Jack (Vegan),2,Ripe Jackfruit,FRT-004,60,g,,,PENDING,,,
+MN-SM-MANGO,Mango Jack (Vegan),3,Banana,FRT-002,50,g,,,PENDING,,,
+MN-SM-MANGO,Mango Jack (Vegan),4,Granola,NUT-001,30,g,,,PENDING,,,
+MN-SM-BEET,Beet Berry (Vegan),1,Mixed Berries,FRT-005,80,g,,,PENDING,,,
+MN-SM-BEET,Beet Berry (Vegan),2,Beetroot,FRT-006,60,g,,,PENDING,,,
+MN-SM-BEET,Beet Berry (Vegan),3,Banana,FRT-002,50,g,,,PENDING,,,
+MN-SM-BEET,Beet Berry (Vegan),4,Granola,NUT-001,30,g,,,PENDING,,,
+MN-SM-CHO,Chocolate Bowl,1,Milk,DAIRY-002,150,ml,,,PENDING,,,"Uses milk, so this bowl is not marked vegan."
+MN-SM-CHO,Chocolate Bowl,2,Cocoa Powder,CHO-002,15,g,,,PENDING,,,"Uses milk, so this bowl is not marked vegan."
+MN-SM-CHO,Chocolate Bowl,3,Banana,FRT-002,50,g,,,PENDING,,,"Uses milk, so this bowl is not marked vegan."
+MN-SM-CHO,Chocolate Bowl,4,Granola,NUT-001,25,g,,,PENDING,,,"Uses milk, so this bowl is not marked vegan."
+MN-DES-CURD,Curd & Honey,1,Curd,DAIRY-001,150,g,,,PENDING,,,
+MN-DES-CURD,Curd & Honey,2,Honey,SW-002,25,g,,,PENDING,,,
+MN-DES-ICE,Ice Cream,1,Ice Cream Scoop,RDY-001,2,pcs,,,PENDING,,,Flavour and scoop count are assumptions. Purchased ready-made.
+MN-DES-PAN,Coconut & Honey Pancake,1,Pancake Batter,SB-PANCAKE,1,pcs,,,PENDING,,,
+MN-DES-PAN,Coconut & Honey Pancake,2,Coconut & Honey Filling,SB-COC-HONEY,40,g,,,PENDING,,,
+MN-DES-PLATTER,Food Platter,1,Roti Dough,SB-ROTI-DOUGH,1,pcs,,,PENDING,,,Contents are not printed. Draft only. One hopper and one roti are assumptions and must not be sold until the chef confirms the platter.
+MN-DES-PLATTER,Food Platter,2,Hopper Batter,SB-HOPPER,1,pcs,,,PENDING,,,Contents are not printed. Draft only. One hopper and one roti are assumptions and must not be sold until the chef confirms the platter.
+MN-DES-PLATTER,Food Platter,3,Coconut Sambol,SB-SAMBOL,20,g,,,PENDING,,,Contents are not printed. Draft only. One hopper and one roti are assumptions and must not be sold until the chef confirms the platter.
+MN-DES-PLATTER,Food Platter,4,Banana,FRT-002,40,g,,,PENDING,,,Contents are not printed. Draft only. One hopper and one roti are assumptions and must not be sold until the chef confirms the platter.
+MN-WATALAPPAN,Watalappan,1,Watalappan Mixture,SB-WATALAPPAN,1,pcs,,,PENDING,,,
+SB-HOUSE-MAYO,House Mayonnaise,1,Mayonnaise,SAU-001,420,g,,,PENDING,,,Purchased mayo seasoned in house. Not a from-scratch emulsion.
+SB-HOUSE-MAYO,House Mayonnaise,2,Garlic,VEG-010,25,g,,,PENDING,,,Purchased mayo seasoned in house. Not a from-scratch emulsion.
+SB-HOUSE-MAYO,House Mayonnaise,3,Salt,SPC-001,4,g,,,PENDING,,,Purchased mayo seasoned in house. Not a from-scratch emulsion.
+SB-HOUSE-MAYO,House Mayonnaise,4,Black Pepper,SPC-002,2,g,,,PENDING,,,Purchased mayo seasoned in house. Not a from-scratch emulsion.
+SB-BURGER-SAUCE,Burger Sauce,1,Mayonnaise,SAU-001,220,g,,,PENDING,,,House special sauce assumption.
+SB-BURGER-SAUCE,Burger Sauce,2,Tomato Ketchup,SAU-002,100,g,,,PENDING,,,House special sauce assumption.
+SB-BURGER-SAUCE,Burger Sauce,3,Chilli Sauce,SAU-006,40,g,,,PENDING,,,House special sauce assumption.
+SB-BURGER-SAUCE,Burger Sauce,4,Salt,SPC-001,3,g,,,PENDING,,,House special sauce assumption.
+SB-GARLIC-SAUCE,Garlic Sauce,1,Mayonnaise,SAU-001,300,g,,,PENDING,,,Used for shawarma. Recipe is a draft.
+SB-GARLIC-SAUCE,Garlic Sauce,2,Garlic,VEG-010,40,g,,,PENDING,,,Used for shawarma. Recipe is a draft.
+SB-GARLIC-SAUCE,Garlic Sauce,3,Cooking Oil,OIL-001,20,ml,,,PENDING,,,Used for shawarma. Recipe is a draft.
+SB-GARLIC-SAUCE,Garlic Sauce,4,Salt,SPC-001,3,g,,,PENDING,,,Used for shawarma. Recipe is a draft.
+SB-DEVIL-SAUCE,Devilled Sauce,1,Chilli Sauce,SAU-006,180,g,,,PENDING,,,Shared hot-sweet chilli sauce.
+SB-DEVIL-SAUCE,Devilled Sauce,2,Tomato Ketchup,SAU-002,80,g,,,PENDING,,,Shared hot-sweet chilli sauce.
+SB-DEVIL-SAUCE,Devilled Sauce,3,Onion,VEG-001,80,g,,,PENDING,,,Shared hot-sweet chilli sauce.
+SB-DEVIL-SAUCE,Devilled Sauce,4,Capsicum,VEG-007,60,g,,,PENDING,,,Shared hot-sweet chilli sauce.
+SB-DEVIL-SAUCE,Devilled Sauce,5,Sugar,SW-001,20,g,,,PENDING,,,Shared hot-sweet chilli sauce.
+SB-DEVIL-SAUCE,Devilled Sauce,6,Soy Sauce,SAU-004,30,ml,,,PENDING,,,Shared hot-sweet chilli sauce.
+SB-DEVIL-SAUCE,Devilled Sauce,7,Cooking Oil,OIL-001,30,ml,,,PENDING,,,Shared hot-sweet chilli sauce.
+SB-TOMATO-SAUCE,Tomato Pasta Sauce,1,Tomato Paste,SAU-008,200,g,,,PENDING,,,Batch sauce for pasta.
+SB-TOMATO-SAUCE,Tomato Pasta Sauce,2,Tomato,VEG-002,200,g,,,PENDING,,,Batch sauce for pasta.
+SB-TOMATO-SAUCE,Tomato Pasta Sauce,3,Onion,VEG-001,80,g,,,PENDING,,,Batch sauce for pasta.
+SB-TOMATO-SAUCE,Tomato Pasta Sauce,4,Garlic,VEG-010,20,g,,,PENDING,,,Batch sauce for pasta.
+SB-TOMATO-SAUCE,Tomato Pasta Sauce,5,Cooking Oil,OIL-001,30,ml,,,PENDING,,,Batch sauce for pasta.
+SB-TOMATO-SAUCE,Tomato Pasta Sauce,6,Salt,SPC-001,6,g,,,PENDING,,,Batch sauce for pasta.
+SB-TOMATO-SAUCE,Tomato Pasta Sauce,7,Mixed Herbs,HERB-001,4,g,,,PENDING,,,Batch sauce for pasta.
+SB-CHEESE-SAUCE,Cheese Sauce,1,Milk,DAIRY-002,250,ml,,,PENDING,,,White sauce base plus cheese.
+SB-CHEESE-SAUCE,Cheese Sauce,2,Grated Cheese,CHE-002,150,g,,,PENDING,,,White sauce base plus cheese.
+SB-CHEESE-SAUCE,Cheese Sauce,3,Butter,DAIRY-003,30,g,,,PENDING,,,White sauce base plus cheese.
+SB-CHEESE-SAUCE,Cheese Sauce,4,Salt,SPC-001,3,g,,,PENDING,,,White sauce base plus cheese.
+SB-POKE-DRESS,Poke Bowl Dressing,1,Soy Sauce,SAU-004,120,ml,,,PENDING,,,House dressing. Volume treated as ml.
+SB-POKE-DRESS,Poke Bowl Dressing,2,Cooking Oil,OIL-001,80,ml,,,PENDING,,,House dressing. Volume treated as ml.
+SB-POKE-DRESS,Poke Bowl Dressing,3,Honey,SW-002,40,g,,,PENDING,,,House dressing. Volume treated as ml.
+SB-POKE-DRESS,Poke Bowl Dressing,4,Black Pepper,SPC-002,4,g,,,PENDING,,,House dressing. Volume treated as ml.
+SB-SALAD-DRESS,Salad Dressing,1,Mayonnaise,SAU-001,150,g,,,PENDING,,,Light dressing for sandwiches and bowls.
+SB-SALAD-DRESS,Salad Dressing,2,Cooking Oil,OIL-001,40,ml,,,PENDING,,,Light dressing for sandwiches and bowls.
+SB-SALAD-DRESS,Salad Dressing,3,Salt,SPC-001,3,g,,,PENDING,,,Light dressing for sandwiches and bowls.
+SB-SALAD-DRESS,Salad Dressing,4,Mixed Herbs,HERB-001,3,g,,,PENDING,,,Light dressing for sandwiches and bowls.
+SB-ROTI-DOUGH,Roti Dough,1,Wheat Flour,FLR-001,800,g,,,PENDING,,,One piece is one roti. Water is not inventoried.
+SB-ROTI-DOUGH,Roti Dough,2,Cooking Oil,OIL-001,40,ml,,,PENDING,,,One piece is one roti. Water is not inventoried.
+SB-ROTI-DOUGH,Roti Dough,3,Salt,SPC-001,10,g,,,PENDING,,,One piece is one roti. Water is not inventoried.
+SB-ROTI-DOUGH,Roti Dough,4,Milk,DAIRY-002,200,ml,,,PENDING,,,One piece is one roti. Water is not inventoried.
+SB-COCONUT-ROTI,Coconut Roti Dough,1,Wheat Flour,FLR-001,500,g,,,PENDING,,,In-house coconut roti. Selling price is not on the menu.
+SB-COCONUT-ROTI,Coconut Roti Dough,2,Grated Coconut,COC-001,200,g,,,PENDING,,,In-house coconut roti. Selling price is not on the menu.
+SB-COCONUT-ROTI,Coconut Roti Dough,3,Salt,SPC-001,8,g,,,PENDING,,,In-house coconut roti. Selling price is not on the menu.
+SB-COCONUT-ROTI,Coconut Roti Dough,4,Cooking Oil,OIL-001,20,ml,,,PENDING,,,In-house coconut roti. Selling price is not on the menu.
+SB-PARATHA,Paratha Dough,1,Wheat Flour,FLR-001,600,g,,,PENDING,,,Flaky paratha. One sale of Two Paratha uses 2 pieces.
+SB-PARATHA,Paratha Dough,2,Cooking Oil,OIL-001,80,ml,,,PENDING,,,Flaky paratha. One sale of Two Paratha uses 2 pieces.
+SB-PARATHA,Paratha Dough,3,Salt,SPC-001,8,g,,,PENDING,,,Flaky paratha. One sale of Two Paratha uses 2 pieces.
+SB-HOPPER,Hopper Batter,1,Rice Flour,FLR-002,500,g,,,PENDING,,,One piece is one hopper. Fermentation loss is not measured.
+SB-HOPPER,Hopper Batter,2,Coconut Milk,COC-002,400,ml,,,PENDING,,,One piece is one hopper. Fermentation loss is not measured.
+SB-HOPPER,Hopper Batter,3,Salt,SPC-001,8,g,,,PENDING,,,One piece is one hopper. Fermentation loss is not measured.
+SB-HOPPER,Hopper Batter,4,Sugar,SW-001,10,g,,,PENDING,,,One piece is one hopper. Fermentation loss is not measured.
+SB-PANCAKE,Pancake Batter,1,Wheat Flour,FLR-001,300,g,,,PENDING,,,One piece is one pancake.
+SB-PANCAKE,Pancake Batter,2,Milk,DAIRY-002,250,ml,,,PENDING,,,One piece is one pancake.
+SB-PANCAKE,Pancake Batter,3,Chicken Egg,EGG-001,2,pcs,,,PENDING,,,One piece is one pancake.
+SB-PANCAKE,Pancake Batter,4,Sugar,SW-001,30,g,,,PENDING,,,One piece is one pancake.
+SB-CRISP-COAT,Crispy Coating,1,Breadcrumbs,FLR-003,250,g,,,PENDING,,,Shared coating for crispy chicken and fish.
+SB-CRISP-COAT,Crispy Coating,2,Wheat Flour,FLR-001,100,g,,,PENDING,,,Shared coating for crispy chicken and fish.
+SB-CRISP-COAT,Crispy Coating,3,Salt,SPC-001,6,g,,,PENDING,,,Shared coating for crispy chicken and fish.
+SB-CRISP-COAT,Crispy Coating,4,Black Pepper,SPC-002,4,g,,,PENDING,,,Shared coating for crispy chicken and fish.
+SB-MAR-CHICKEN,Marinated Chicken,1,Chicken Breast,MEAT-001,900,g,,,PENDING,,,Usable grams after marinade. Do not also deduct raw chicken on the menu recipe.
+SB-MAR-CHICKEN,Marinated Chicken,2,Curry Powder,SPC-004,12,g,,,PENDING,,,Usable grams after marinade. Do not also deduct raw chicken on the menu recipe.
+SB-MAR-CHICKEN,Marinated Chicken,3,Chilli Powder,SPC-003,6,g,,,PENDING,,,Usable grams after marinade. Do not also deduct raw chicken on the menu recipe.
+SB-MAR-CHICKEN,Marinated Chicken,4,Salt,SPC-001,8,g,,,PENDING,,,Usable grams after marinade. Do not also deduct raw chicken on the menu recipe.
+SB-MAR-CHICKEN,Marinated Chicken,5,Cooking Oil,OIL-001,20,ml,,,PENDING,,,Usable grams after marinade. Do not also deduct raw chicken on the menu recipe.
+SB-SHRED-CHICKEN,Shredded Chicken,1,Marinated Chicken,SB-MAR-CHICKEN,800,g,,,PENDING,,,Nested preparation. Yield is cooked shredded weight.
+SB-SHRED-CHICKEN,Shredded Chicken,2,Salt,SPC-001,4,g,,,PENDING,,,Nested preparation. Yield is cooked shredded weight.
+SB-CRISP-CHICKEN,Crispy Chicken,1,Marinated Chicken,SB-MAR-CHICKEN,1200,g,,,PENDING,,,"One piece is one fillet portion. Fry oil is a draft consumption allowance, not absorbed-oil science."
+SB-CRISP-CHICKEN,Crispy Chicken,2,Crispy Coating,SB-CRISP-COAT,200,g,,,PENDING,,,"One piece is one fillet portion. Fry oil is a draft consumption allowance, not absorbed-oil science."
+SB-CRISP-CHICKEN,Crispy Chicken,3,Cooking Oil,OIL-001,80,ml,,,PENDING,,,"One piece is one fillet portion. Fry oil is a draft consumption allowance, not absorbed-oil science."
+SB-DEV-CHICKEN,Devilled Chicken Preparation,1,Marinated Chicken,SB-MAR-CHICKEN,700,g,,,PENDING,,,Finished devilled chicken mixture.
+SB-DEV-CHICKEN,Devilled Chicken Preparation,2,Devilled Sauce,SB-DEVIL-SAUCE,250,g,,,PENDING,,,Finished devilled chicken mixture.
+SB-DEV-CHICKEN,Devilled Chicken Preparation,3,Onion,VEG-001,40,g,,,PENDING,,,Finished devilled chicken mixture.
+SB-CHK-PATTY,Chicken Burger Patty,1,Marinated Chicken,SB-MAR-CHICKEN,1200,g,,,PENDING,,,One patty per chicken-style burger.
+SB-CHK-PATTY,Chicken Burger Patty,2,Onion,VEG-001,50,g,,,PENDING,,,One patty per chicken-style burger.
+SB-CHK-PATTY,Chicken Burger Patty,3,Salt,SPC-001,6,g,,,PENDING,,,One patty per chicken-style burger.
+SB-BEF-PATTY,Beef Burger Patty,1,Beef,MEAT-002,1400,g,,,PENDING,,,"Premium beef patty assumption, about 140 g raw beef each before cook loss inside the batch."
+SB-BEF-PATTY,Beef Burger Patty,2,Onion,VEG-001,40,g,,,PENDING,,,"Premium beef patty assumption, about 140 g raw beef each before cook loss inside the batch."
+SB-BEF-PATTY,Beef Burger Patty,3,Salt,SPC-001,8,g,,,PENDING,,,"Premium beef patty assumption, about 140 g raw beef each before cook loss inside the batch."
+SB-BEF-PATTY,Beef Burger Patty,4,Black Pepper,SPC-002,4,g,,,PENDING,,,"Premium beef patty assumption, about 140 g raw beef each before cook loss inside the batch."
+SB-VEG-PATTY,Vegetable Burger Patty,1,Vegetable Patty Mix,RDY-002,600,g,,,PENDING,,,House vegetable patty.
+SB-VEG-PATTY,Vegetable Burger Patty,2,Carrot,VEG-003,100,g,,,PENDING,,,House vegetable patty.
+SB-VEG-PATTY,Vegetable Burger Patty,3,Onion,VEG-001,50,g,,,PENDING,,,House vegetable patty.
+SB-VEG-PATTY,Vegetable Burger Patty,4,Salt,SPC-001,5,g,,,PENDING,,,House vegetable patty.
+SB-JACK-PATTY,Jackfruit Burger Patty,1,Young Jackfruit,MEAT-004,800,g,,,PENDING,,,Seasoned young jackfruit patty.
+SB-JACK-PATTY,Jackfruit Burger Patty,2,Onion,VEG-001,40,g,,,PENDING,,,Seasoned young jackfruit patty.
+SB-JACK-PATTY,Jackfruit Burger Patty,3,Curry Powder,SPC-004,8,g,,,PENDING,,,Seasoned young jackfruit patty.
+SB-JACK-PATTY,Jackfruit Burger Patty,4,Salt,SPC-001,5,g,,,PENDING,,,Seasoned young jackfruit patty.
+SB-GRILL-TUNA,Grilled Tuna,1,Tuna,FISH-001,800,g,,,PENDING,,,Cooked tuna weight approximately equal to usable raw weight in this draft.
+SB-GRILL-TUNA,Grilled Tuna,2,Mixed Herbs,HERB-001,6,g,,,PENDING,,,Cooked tuna weight approximately equal to usable raw weight in this draft.
+SB-GRILL-TUNA,Grilled Tuna,3,Cooking Oil,OIL-001,20,ml,,,PENDING,,,Cooked tuna weight approximately equal to usable raw weight in this draft.
+SB-GRILL-TUNA,Grilled Tuna,4,Salt,SPC-001,6,g,,,PENDING,,,Cooked tuna weight approximately equal to usable raw weight in this draft.
+SB-GRILL-PRAWN,Grilled Prawns,1,Prawns,SEA-001,700,g,,,PENDING,,,Seasoned prawn preparation.
+SB-GRILL-PRAWN,Grilled Prawns,2,Garlic,VEG-010,15,g,,,PENDING,,,Seasoned prawn preparation.
+SB-GRILL-PRAWN,Grilled Prawns,3,Cooking Oil,OIL-001,15,ml,,,PENDING,,,Seasoned prawn preparation.
+SB-GRILL-PRAWN,Grilled Prawns,4,Salt,SPC-001,4,g,,,PENDING,,,Seasoned prawn preparation.
+SB-COOKED-RICE,Cooked Rice,1,Raw Rice,RICE-001,500,g,,,PENDING,,,"500 g raw rice assumed to yield 1,500 g cooked rice. Water is not inventoried."
+SB-COOKED-RICE,Cooked Rice,2,Salt,SPC-001,6,g,,,PENDING,,,"500 g raw rice assumed to yield 1,500 g cooked rice. Water is not inventoried."
+SB-DHAL,Dhal Curry,1,Red Lentils,PUL-001,250,g,,,PENDING,,,Shared lentil curry.
+SB-DHAL,Dhal Curry,2,Coconut Milk,COC-002,200,ml,,,PENDING,,,Shared lentil curry.
+SB-DHAL,Dhal Curry,3,Onion,VEG-001,40,g,,,PENDING,,,Shared lentil curry.
+SB-DHAL,Dhal Curry,4,Curry Powder,SPC-004,8,g,,,PENDING,,,Shared lentil curry.
+SB-DHAL,Dhal Curry,5,Turmeric,SPC-005,3,g,,,PENDING,,,Shared lentil curry.
+SB-DHAL,Dhal Curry,6,Salt,SPC-001,5,g,,,PENDING,,,Shared lentil curry.
+SB-CHK-CURRY,Chicken Curry,1,Marinated Chicken,SB-MAR-CHICKEN,600,g,,,PENDING,,,"Uses curry leaves, which have no purchase price, so this batch cost stays incomplete."
+SB-CHK-CURRY,Chicken Curry,2,Coconut Milk,COC-002,150,ml,,,PENDING,,,"Uses curry leaves, which have no purchase price, so this batch cost stays incomplete."
+SB-CHK-CURRY,Chicken Curry,3,Onion,VEG-001,40,g,,,PENDING,,,"Uses curry leaves, which have no purchase price, so this batch cost stays incomplete."
+SB-CHK-CURRY,Chicken Curry,4,Curry Powder,SPC-004,8,g,,,PENDING,,,"Uses curry leaves, which have no purchase price, so this batch cost stays incomplete."
+SB-CHK-CURRY,Chicken Curry,5,Curry Leaves,HERB-002,3,g,,,PENDING,,,"Uses curry leaves, which have no purchase price, so this batch cost stays incomplete."
+SB-FISH-CURRY,Fish Curry,1,Fish Fillet,FISH-002,500,g,,,PENDING,,,Fish variety is unspecified.
+SB-FISH-CURRY,Fish Curry,2,Coconut Milk,COC-002,150,ml,,,PENDING,,,Fish variety is unspecified.
+SB-FISH-CURRY,Fish Curry,3,Onion,VEG-001,30,g,,,PENDING,,,Fish variety is unspecified.
+SB-FISH-CURRY,Fish Curry,4,Curry Powder,SPC-004,8,g,,,PENDING,,,Fish variety is unspecified.
+SB-FISH-CURRY,Fish Curry,5,Salt,SPC-001,4,g,,,PENDING,,,Fish variety is unspecified.
+SB-PRAWN-CURRY,Prawn Curry,1,Prawns,SEA-001,450,g,,,PENDING,,,Draft prawn curry.
+SB-PRAWN-CURRY,Prawn Curry,2,Coconut Milk,COC-002,150,ml,,,PENDING,,,Draft prawn curry.
+SB-PRAWN-CURRY,Prawn Curry,3,Onion,VEG-001,30,g,,,PENDING,,,Draft prawn curry.
+SB-PRAWN-CURRY,Prawn Curry,4,Chilli Powder,SPC-003,6,g,,,PENDING,,,Draft prawn curry.
+SB-PRAWN-CURRY,Prawn Curry,5,Salt,SPC-001,4,g,,,PENDING,,,Draft prawn curry.
+SB-VEG-CURRY,Vegetable Curry,1,Carrot,VEG-003,150,g,,,PENDING,,,Generic vegetable curry for rice plates. Exact curry selection is not printed.
+SB-VEG-CURRY,Vegetable Curry,2,Beans,VEG-014,100,g,,,PENDING,,,Generic vegetable curry for rice plates. Exact curry selection is not printed.
+SB-VEG-CURRY,Vegetable Curry,3,Potato,VEG-005,150,g,,,PENDING,,,Generic vegetable curry for rice plates. Exact curry selection is not printed.
+SB-VEG-CURRY,Vegetable Curry,4,Coconut Milk,COC-002,150,ml,,,PENDING,,,Generic vegetable curry for rice plates. Exact curry selection is not printed.
+SB-VEG-CURRY,Vegetable Curry,5,Curry Powder,SPC-004,8,g,,,PENDING,,,Generic vegetable curry for rice plates. Exact curry selection is not printed.
+SB-VEG-CURRY,Vegetable Curry,6,Salt,SPC-001,5,g,,,PENDING,,,Generic vegetable curry for rice plates. Exact curry selection is not printed.
+SB-SAMBOL,Coconut Sambol,1,Grated Coconut,COC-001,250,g,,,PENDING,,,Pol sambol.
+SB-SAMBOL,Coconut Sambol,2,Green Chilli,VEG-011,20,g,,,PENDING,,,Pol sambol.
+SB-SAMBOL,Coconut Sambol,3,Onion,VEG-001,30,g,,,PENDING,,,Pol sambol.
+SB-SAMBOL,Coconut Sambol,4,Salt,SPC-001,6,g,,,PENDING,,,Pol sambol.
+SB-SEENI,Seeni Sambol,1,Onion,VEG-001,250,g,,,PENDING,,,Caramelised onion sambol.
+SB-SEENI,Seeni Sambol,2,Sugar,SW-001,40,g,,,PENDING,,,Caramelised onion sambol.
+SB-SEENI,Seeni Sambol,3,Chilli Powder,SPC-003,8,g,,,PENDING,,,Caramelised onion sambol.
+SB-SEENI,Seeni Sambol,4,Cooking Oil,OIL-001,30,ml,,,PENDING,,,Caramelised onion sambol.
+SB-SEENI,Seeni Sambol,5,Salt,SPC-001,4,g,,,PENDING,,,Caramelised onion sambol.
+SB-COC-HONEY,Coconut & Honey Filling,1,Grated Coconut,COC-001,220,g,,,PENDING,,,Shared sweet filling.
+SB-COC-HONEY,Coconut & Honey Filling,2,Honey,SW-002,120,g,,,PENDING,,,Shared sweet filling.
+SB-COC-HONEY,Coconut & Honey Filling,3,Sugar,SW-001,20,g,,,PENDING,,,Shared sweet filling.
+SB-WATALAPPAN,Watalappan Mixture,1,Coconut Milk,COC-002,400,ml,,,PENDING,,,One piece is one dessert portion. Spice blend is simplified to pepper.
+SB-WATALAPPAN,Watalappan Mixture,2,Chicken Egg,EGG-001,6,pcs,,,PENDING,,,One piece is one dessert portion. Spice blend is simplified to pepper.
+SB-WATALAPPAN,Watalappan Mixture,3,Jaggery,SW-003,180,g,,,PENDING,,,One piece is one dessert portion. Spice blend is simplified to pepper.
+SB-WATALAPPAN,Watalappan Mixture,4,Black Pepper,SPC-002,2,g,,,PENDING,,,One piece is one dessert portion. Spice blend is simplified to pepper.

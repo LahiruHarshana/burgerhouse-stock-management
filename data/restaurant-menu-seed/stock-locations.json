@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Main Store",
+    "type": "MAIN_STORE",
+    "branch": "Main",
+    "proposed": false
+  },
+  {
+    "name": "Dry Store",
+    "type": "DRY_STORE",
+    "branch": "Main",
+    "proposed": true
+  },
+  {
+    "name": "Main Kitchen",
+    "type": "KITCHEN",
+    "branch": "Main",
+    "proposed": true
+  },
+  {
+    "name": "Chiller",
+    "type": "CHILLER",
+    "branch": "Main",
+    "proposed": true
+  },
+  {
+    "name": "Freezer",
+    "type": "FREEZER",
+    "branch": "Main",
+    "proposed": true
+  },
+  {
+    "name": "Vegetable Store",
+    "type": "DRY_STORE",
+    "branch": "Main",
+    "proposed": true
+  },
+  {
+    "name": "Bakery Storage",
+    "type": "DRY_STORE",
+    "branch": "Main",
+    "proposed": true
+  },
+  {
+    "name": "Sauce & Condiment Storage",
+    "type": "DRY_STORE",
+    "branch": "Main",
+    "proposed": true
+  },
+  {
+    "name": "Preparation Area",
+    "type": "KITCHEN",
+    "branch": "Main",
+    "proposed": true
+  },
+  {
+    "name": "Packaging Store",
+    "type": "DRY_STORE",
+    "branch": "Main",
+    "proposed": true
+  }
+]

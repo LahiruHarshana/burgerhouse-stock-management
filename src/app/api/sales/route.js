@@ -6,6 +6,7 @@ import { moveStock } from '@/lib/stock';
 import { explode, recipeCost } from '@/lib/recipe';
 import { nextRef } from '@/lib/ref';
 import { DEFAULT_LOCALE } from '@/lib/i18n';
+import { resolveEnabled } from '@/lib/modules';
 
 
 // මේවා හැම request එකකදිම අලුතෙන් run වෙන්න ඕන (cache වෙන්න බෑ)
@@ -47,20 +48,27 @@ export async function POST(req) {
   const lines = (b.lines || []).filter((l) => l.recipe && Number(l.qty) > 0);
   if (!lines.length) return badKey(locale, 'errors.saleLinesRequired');
 
-  const location = b.location || (await Location.findOne({ active: true }).select('_id').lean())?._id;
+  const settings = await getSettings();
+  const trackStock = resolveEnabled(settings.enabledModules || []).includes('stock');
+  const location = trackStock
+    ? (b.location || (await Location.findOne({ active: true }).select('_id').lean())?._id)
+    : null;
   const built = []; let total = 0, totalCost = 0;
 
   for (const l of lines) {
-    const r = await Recipe.findById(l.recipe).select('name sellPrice cachedCost yieldQty').lean();
-    if (!r) continue;
+    const r = await Recipe.findById(l.recipe).select('name sellPrice cachedCost yieldQty active').lean();
+    if (!r || r.active === false) continue;
     const qty = Number(l.qty);
     const price = l.price != null ? Number(l.price) : (r.sellPrice || 0);
-    const cost = (r.cachedCost || await recipeCost(l.recipe)) / (r.yieldQty || 1);
+    const cost = trackStock
+      ? (r.cachedCost || await recipeCost(l.recipe)) / (r.yieldQty || 1)
+      : 0;
 
-    const needs = await explode(l.recipe, qty);
-    for (const nd of needs) {
-      // තොගය මයිනස් වුණත් විකුණුම නවත්තන්නේ නෑ — ඒත් movement එකේ ලියැවෙනවා
-      await moveStock({ item: nd.item, location, qty: -nd.qty, reason: 'SALE', refType: 'Sale', user });
+    if (trackStock && location) {
+      const needs = await explode(l.recipe, qty);
+      for (const nd of needs) {
+        await moveStock({ item: nd.item, location, qty: -nd.qty, reason: 'SALE', refType: 'Sale', user });
+      }
     }
     built.push({ recipe: r._id, name: r.name, qty, price, cost });
     total += price * qty; totalCost += cost * qty;

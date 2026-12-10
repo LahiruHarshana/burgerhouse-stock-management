@@ -149,10 +149,27 @@
       "TAKEAWAY": "Takeaway"
     },
     "posCategory": {
+      "BREAKFAST": "Breakfast",
       "BURGERS": "Burgers",
       "HOT_DOGS": "Hot Dogs",
       "SUBMARINES": "Submarines",
-      "SIDES": "Sides",
+      "SIDES": "Sides & Snacks",
+      "SANDWICHES": "Sandwiches",
+      "DEVILLED": "Devilled Dishes",
+      "ROTI": "Roti Varieties",
+      "FRIED_RICE": "Fried Rice",
+      "RICE_CURRY": "Rice & Curry",
+      "POKE": "Poke Bowls",
+      "KOTTU": "Kottu",
+      "PASTA": "Pasta",
+      "NOODLES": "Noodles",
+      "SOUP": "Soup",
+      "GRILLED": "Grilled Dishes",
+      "TACOS": "Tacos",
+      "OMELETTES": "Omelettes",
+      "HOPPERS": "Hoppers",
+      "SMOOTHIE": "Smoothie Bowls",
+      "DESSERTS": "Desserts",
       "DRINKS": "Drinks",
       "OTHER": "Other"
     }

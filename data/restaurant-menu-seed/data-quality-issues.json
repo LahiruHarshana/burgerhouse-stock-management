@@ -1,0 +1,1268 @@
+[
+  {
+    "type": "MISSING_PRICE",
+    "code": "MN-POKE-REF",
+    "name": "Poke Bowl",
+    "detail": "CATEGORY_REFERENCE"
+  },
+  {
+    "type": "NOT_ACTIVATED",
+    "code": "MN-POKE-REF",
+    "name": "Poke Bowl",
+    "detail": "Do not sell. See Poke Bowls."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "MN-POKE-REF",
+    "name": "Poke Bowl",
+    "detail": "Do not sell. See Poke Bowls."
+  },
+  {
+    "type": "MISSING_PRICE",
+    "code": "MN-COCONUT-ROTI",
+    "name": "Coconut Roti",
+    "detail": "PRICE_PENDING"
+  },
+  {
+    "type": "NOT_ACTIVATED",
+    "code": "MN-COCONUT-ROTI",
+    "name": "Coconut Roti",
+    "detail": "Sellable product with no printed price. Kept inactive."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "MN-COCONUT-ROTI",
+    "name": "Coconut Roti",
+    "detail": "Sellable product with no printed price. Kept inactive."
+  },
+  {
+    "type": "MISSING_PRICE",
+    "code": "MN-SMOOTHIE-REF",
+    "name": "Smoothie Bowl",
+    "detail": "CATEGORY_REFERENCE"
+  },
+  {
+    "type": "NOT_ACTIVATED",
+    "code": "MN-SMOOTHIE-REF",
+    "name": "Smoothie Bowl",
+    "detail": "Generic breakfast pointer. Priced bowls are on side 02."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "MN-SMOOTHIE-REF",
+    "name": "Smoothie Bowl",
+    "detail": "Generic breakfast pointer. Priced bowls are on side 02."
+  },
+  {
+    "type": "MISSING_PRICE",
+    "code": "MN-SANDWICH-REF",
+    "name": "Sandwich",
+    "detail": "GENERIC_REFERENCE"
+  },
+  {
+    "type": "NOT_ACTIVATED",
+    "code": "MN-SANDWICH-REF",
+    "name": "Sandwich",
+    "detail": "Generic pointer. Priced sandwiches are listed separately."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "MN-SANDWICH-REF",
+    "name": "Sandwich",
+    "detail": "Generic pointer. Priced sandwiches are listed separately."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "MN-AVO-TOAST",
+    "name": "Avocado Toast",
+    "detail": "Portion sizes are chef drafts."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "MN-BREAD-MEAL",
+    "name": "Homemade Local Bread Meal",
+    "detail": "Curry choice is not priced separately. Default draft uses dhal. Fish or chicken curry would change cost, not the menu price."
+  },
+  {
+    "type": "MISSING_PRICE",
+    "code": "MN-MORE-ROTI",
+    "name": "More Roti Varieties",
+    "detail": "CATEGORY_REFERENCE"
+  },
+  {
+    "type": "NOT_ACTIVATED",
+    "code": "MN-MORE-ROTI",
+    "name": "More Roti Varieties",
+    "detail": "Not an independent product."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "MN-MORE-ROTI",
+    "name": "More Roti Varieties",
+    "detail": "Not an independent product."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "MN-FISH-BURGER",
+    "name": "Crispy Fish Burger",
+    "detail": "Fish variety is not printed."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "MN-PACHCHI",
+    "name": "Pachchi Burger",
+    "detail": "Filling is not fully specified. Draft uses a spiced vegetable patty."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "MN-HOT-VEG",
+    "name": "Vegetable Hot Dog",
+    "detail": "No vegetable sausage is named. Draft uses a vegetable patty."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "MN-SW-EGG-SAU",
+    "name": "Egg & Sausage Sandwich",
+    "detail": "Sausage type is not printed."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "MN-DEV-FISH",
+    "name": "Devilled Fish",
+    "detail": "Fish variety is not printed."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "MN-DEV-SAU",
+    "name": "Devilled Sausages",
+    "detail": "Count of sausages is a portion assumption."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "MN-PARATHA-2",
+    "name": "Two Paratha",
+    "detail": "One sale is the advertised pair. Yield of the selling recipe stays 1 serving."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "MN-SHAWARMA",
+    "name": "Shawarma",
+    "detail": "Protein is not named. Draft assumes chicken. No extra charge is invented."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "MN-ROTI-COC-2",
+    "name": "Two Coconut Rotis",
+    "detail": "One sale includes two rotis plus the printed accompaniments."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "MN-FR-MIX",
+    "name": "Mixed Fried Rice",
+    "detail": "Seafood mix is unspecified."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "MN-FR-SEA",
+    "name": "Seafood Fried Rice",
+    "detail": "Seafood selection is unspecified."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "MN-KOT-SEA",
+    "name": "Seafood Kottu",
+    "detail": "Seafood mix is unspecified."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "MN-SOUP-CHK-EGG",
+    "name": "Chicken & Egg Soup",
+    "detail": "Stock water is not an inventory item. Chicken provides the body of the soup in this draft."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "MN-SOUP-ONION",
+    "name": "Onion / Brown Soup",
+    "detail": "Printed as one item with a slash. Treated as a single product, not two prices."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "MN-GRILL-VEG",
+    "name": "Grilled Vegetables",
+    "detail": "Seasonal mix is not specified."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "MN-SM-CHO",
+    "name": "Chocolate Bowl",
+    "detail": "Uses milk, so this bowl is not marked vegan."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "MN-DES-ICE",
+    "name": "Ice Cream",
+    "detail": "Flavour and scoop count are assumptions. Purchased ready-made."
+  },
+  {
+    "type": "NOT_ACTIVATED",
+    "code": "MN-DES-PLATTER",
+    "name": "Food Platter",
+    "detail": "Contents are not printed. Draft only. One hopper and one roti are assumptions and must not be sold until the chef confirms the platter."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "MN-DES-PLATTER",
+    "name": "Food Platter",
+    "detail": "Contents are not printed. Draft only. One hopper and one roti are assumptions and must not be sold until the chef confirms the platter."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "MEAT-001",
+    "name": "Chicken Breast",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "MEAT-001",
+    "name": "Chicken Breast",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "MEAT-001",
+    "name": "Chicken Breast",
+    "detail": "Boneless chicken planning yield 90%."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "MEAT-002",
+    "name": "Beef",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "MEAT-002",
+    "name": "Beef",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "MEAT-003",
+    "name": "Pork",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "MEAT-003",
+    "name": "Pork",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "MEAT-004",
+    "name": "Young Jackfruit",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "MEAT-004",
+    "name": "Young Jackfruit",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "FISH-001",
+    "name": "Tuna",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "FISH-001",
+    "name": "Tuna",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "FISH-001",
+    "name": "Tuna",
+    "detail": "Variety not specified on the menu. Assumed tuna steak."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "FISH-002",
+    "name": "Fish Fillet",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "FISH-002",
+    "name": "Fish Fillet",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "FISH-002",
+    "name": "Fish Fillet",
+    "detail": "Fish variety is not printed. Generic fillet assumption."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "SEA-001",
+    "name": "Prawns",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "SEA-001",
+    "name": "Prawns",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "SEA-001",
+    "name": "Prawns",
+    "detail": "Assumed cleaned prawns. Whole prawns would have a lower yield."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "SEA-002",
+    "name": "Mixed Seafood",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "SEA-002",
+    "name": "Mixed Seafood",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "SEA-002",
+    "name": "Mixed Seafood",
+    "detail": "Menu does not name the seafood mix."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "EGG-001",
+    "name": "Chicken Egg",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "EGG-001",
+    "name": "Chicken Egg",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "EGG-001",
+    "name": "Chicken Egg",
+    "detail": "Purchased by the dozen. 1 dozen = 12 pcs."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "DAIRY-001",
+    "name": "Curd",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "DAIRY-001",
+    "name": "Curd",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "DAIRY-002",
+    "name": "Milk",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "DAIRY-002",
+    "name": "Milk",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "DAIRY-003",
+    "name": "Butter",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "DAIRY-003",
+    "name": "Butter",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "CHE-001",
+    "name": "Cheese Slice",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "CHE-001",
+    "name": "Cheese Slice",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "CHE-002",
+    "name": "Grated Cheese",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "CHE-002",
+    "name": "Grated Cheese",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "VEG-001",
+    "name": "Onion",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "VEG-001",
+    "name": "Onion",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "VEG-002",
+    "name": "Tomato",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "VEG-002",
+    "name": "Tomato",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "VEG-003",
+    "name": "Carrot",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "VEG-003",
+    "name": "Carrot",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "VEG-004",
+    "name": "Lettuce",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "VEG-004",
+    "name": "Lettuce",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "VEG-005",
+    "name": "Potato",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "VEG-005",
+    "name": "Potato",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "VEG-006",
+    "name": "Sweet Potato",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "VEG-006",
+    "name": "Sweet Potato",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "VEG-007",
+    "name": "Capsicum",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "VEG-007",
+    "name": "Capsicum",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "VEG-008",
+    "name": "Leek",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "VEG-008",
+    "name": "Leek",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "VEG-009",
+    "name": "Mushroom",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "VEG-009",
+    "name": "Mushroom",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "VEG-010",
+    "name": "Garlic",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "VEG-010",
+    "name": "Garlic",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "VEG-011",
+    "name": "Green Chilli",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "VEG-011",
+    "name": "Green Chilli",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "VEG-012",
+    "name": "Cabbage",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "VEG-012",
+    "name": "Cabbage",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "VEG-013",
+    "name": "Cucumber",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "VEG-013",
+    "name": "Cucumber",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "VEG-014",
+    "name": "Beans",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "VEG-014",
+    "name": "Beans",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "HERB-001",
+    "name": "Mixed Herbs",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "HERB-001",
+    "name": "Mixed Herbs",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "HERB-002",
+    "name": "Curry Leaves",
+    "detail": "NOT_AVAILABLE"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "HERB-002",
+    "name": "Curry Leaves",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "HERB-002",
+    "name": "Curry Leaves",
+    "detail": "No verified or estimated purchase price. Recipes using this stay cost-incomplete."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "FRT-001",
+    "name": "Avocado",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "FRT-001",
+    "name": "Avocado",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "FRT-002",
+    "name": "Banana",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "FRT-002",
+    "name": "Banana",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "FRT-003",
+    "name": "Mango",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "FRT-003",
+    "name": "Mango",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "FRT-004",
+    "name": "Ripe Jackfruit",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "FRT-004",
+    "name": "Ripe Jackfruit",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "FRT-005",
+    "name": "Mixed Berries",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "FRT-005",
+    "name": "Mixed Berries",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "FRT-006",
+    "name": "Beetroot",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "FRT-006",
+    "name": "Beetroot",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "RICE-001",
+    "name": "Raw Rice",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "RICE-001",
+    "name": "Raw Rice",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "RICE-001",
+    "name": "Raw Rice",
+    "detail": "Cooked yield is handled by the cooked-rice sub-recipe, not by this yield."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "BAK-001",
+    "name": "Burger Bun",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "BAK-001",
+    "name": "Burger Bun",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "BAK-002",
+    "name": "Hot Dog Bun",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "BAK-002",
+    "name": "Hot Dog Bun",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "BAK-003",
+    "name": "Submarine Roll",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "BAK-003",
+    "name": "Submarine Roll",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "BAK-004",
+    "name": "Bread Slice",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "BAK-004",
+    "name": "Bread Slice",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "BAK-005",
+    "name": "Papadam",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "BAK-005",
+    "name": "Papadam",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "BAK-006",
+    "name": "Taco Tortilla",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "BAK-006",
+    "name": "Taco Tortilla",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "BAK-006",
+    "name": "Taco Tortilla",
+    "detail": "Purchased ready-made wrap. Not produced from the roti dough."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "FLR-001",
+    "name": "Wheat Flour",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "FLR-001",
+    "name": "Wheat Flour",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "FLR-002",
+    "name": "Rice Flour",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "FLR-002",
+    "name": "Rice Flour",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "FLR-003",
+    "name": "Breadcrumbs",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "FLR-003",
+    "name": "Breadcrumbs",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "PAS-001",
+    "name": "Pasta",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "PAS-001",
+    "name": "Pasta",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "PAS-002",
+    "name": "Noodles",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "PAS-002",
+    "name": "Noodles",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "PUL-001",
+    "name": "Red Lentils",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "PUL-001",
+    "name": "Red Lentils",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "SAU-001",
+    "name": "Mayonnaise",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "SAU-001",
+    "name": "Mayonnaise",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "SAU-002",
+    "name": "Tomato Ketchup",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "SAU-002",
+    "name": "Tomato Ketchup",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "SAU-003",
+    "name": "Mustard Sauce",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "SAU-003",
+    "name": "Mustard Sauce",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "SAU-004",
+    "name": "Soy Sauce",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "SAU-004",
+    "name": "Soy Sauce",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "SAU-005",
+    "name": "BBQ Sauce",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "SAU-005",
+    "name": "BBQ Sauce",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "SAU-005",
+    "name": "BBQ Sauce",
+    "detail": "Purchased ready-made. No house BBQ production recipe."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "SAU-006",
+    "name": "Chilli Sauce",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "SAU-006",
+    "name": "Chilli Sauce",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "SAU-007",
+    "name": "Mango Chutney",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "SAU-007",
+    "name": "Mango Chutney",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "SAU-007",
+    "name": "Mango Chutney",
+    "detail": "Purchased ready-made chutney."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "SAU-008",
+    "name": "Tomato Paste",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "SAU-008",
+    "name": "Tomato Paste",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "OIL-001",
+    "name": "Cooking Oil",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "OIL-001",
+    "name": "Cooking Oil",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "SPC-001",
+    "name": "Salt",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "SPC-001",
+    "name": "Salt",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "SPC-002",
+    "name": "Black Pepper",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "SPC-002",
+    "name": "Black Pepper",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "SPC-003",
+    "name": "Chilli Powder",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "SPC-003",
+    "name": "Chilli Powder",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "SPC-004",
+    "name": "Curry Powder",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "SPC-004",
+    "name": "Curry Powder",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "SPC-005",
+    "name": "Turmeric",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "SPC-005",
+    "name": "Turmeric",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "SW-001",
+    "name": "Sugar",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "SW-001",
+    "name": "Sugar",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "SW-002",
+    "name": "Honey",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "SW-002",
+    "name": "Honey",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "SW-003",
+    "name": "Jaggery",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "SW-003",
+    "name": "Jaggery",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "SW-004",
+    "name": "Kithul Treacle",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "SW-004",
+    "name": "Kithul Treacle",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "COC-001",
+    "name": "Grated Coconut",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "COC-001",
+    "name": "Grated Coconut",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "COC-002",
+    "name": "Coconut Milk",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "COC-002",
+    "name": "Coconut Milk",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "CHO-001",
+    "name": "Cooking Chocolate",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "CHO-001",
+    "name": "Cooking Chocolate",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "CHO-002",
+    "name": "Cocoa Powder",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "CHO-002",
+    "name": "Cocoa Powder",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "NUT-001",
+    "name": "Granola",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "NUT-001",
+    "name": "Granola",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "NUT-001",
+    "name": "Granola",
+    "detail": "Purchased ready-made. No production recipe."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "SAU-009",
+    "name": "Pork Sausage",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "SAU-009",
+    "name": "Pork Sausage",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "SAU-009",
+    "name": "Pork Sausage",
+    "detail": "Sausage type is not printed. Assumed one grilled pork sausage per hot dog or sandwich."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "SAU-010",
+    "name": "Chicken Sausage",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "SAU-010",
+    "name": "Chicken Sausage",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "RDY-001",
+    "name": "Ice Cream Scoop",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "RDY-001",
+    "name": "Ice Cream Scoop",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "RDY-001",
+    "name": "Ice Cream Scoop",
+    "detail": "Purchased ready-made. Flavour is not specified on the menu."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "RDY-002",
+    "name": "Vegetable Patty Mix",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "RDY-002",
+    "name": "Vegetable Patty Mix",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "ASSUMPTION",
+    "code": "RDY-002",
+    "name": "Vegetable Patty Mix",
+    "detail": "House vegetable patty is prepared from this mix plus vegetables."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "PKG-001",
+    "name": "Burger Box",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "PKG-001",
+    "name": "Burger Box",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "PKG-002",
+    "name": "Napkin",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "PKG-002",
+    "name": "Napkin",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "UNCONFIRMED_COST",
+    "code": "PKG-003",
+    "name": "Meal Box",
+    "detail": "ESTIMATED"
+  },
+  {
+    "type": "OPENING_STOCK_UNKNOWN",
+    "code": "PKG-003",
+    "name": "Meal Box",
+    "detail": "No physical count. Opening quantity is not fabricated."
+  },
+  {
+    "type": "STOCK_LOCATION",
+    "code": "",
+    "name": "",
+    "detail": "Locations other than Main Store are proposed and need confirmation before they are treated as real rooms."
+  },
+  {
+    "type": "YIELD",
+    "code": "",
+    "name": "",
+    "detail": "Usable yield percentages are planning assumptions, not a kitchen yield study."
+  }
+]

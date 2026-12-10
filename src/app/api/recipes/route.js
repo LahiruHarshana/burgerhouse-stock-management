@@ -13,7 +13,7 @@ export async function GET(req) {
   const s = new URL(req.url).searchParams;
   const f = { active: true };
   if (s.get('kind')) f.kind = s.get('kind');
-  const recipes = await Recipe.find(f).sort({ name: 1 }).limit(300).lean();
+  const recipes = await Recipe.find(f).sort({ name: 1 }).limit(500).lean();
   return ok({ recipes });
 }
 

@@ -1,0 +1,111 @@
+﻿page,category,code,name,nameSi,description,sellPriceLkr,classification,posEligible,priceConfirmed,reviewNotes
+1,Breakfast,MN-POKE-REF,Poke Bowl,පෝක් බෝල්,Navigational breakfast entry. Priced poke bowls are on side 02.,,CATEGORY_REFERENCE,false,false,Do not sell. See Poke Bowls.
+1,Breakfast,MN-COCONUT-ROTI,Coconut Roti,පොල් රොටි,Traditional coconut roti served warm.,,PRICE_PENDING,false,false,Sellable product with no printed price. Kept inactive.
+1,Breakfast,MN-SMOOTHIE-REF,Smoothie Bowl,ස්මූති බෝල්,Chilled fruit blend topped with wholesome ingredients.,,CATEGORY_REFERENCE,false,false,Generic breakfast pointer. Priced bowls are on side 02.
+1,Breakfast,MN-SANDWICH-REF,Sandwich,සැන්ඩ්විච්,Freshly prepared sandwich with a house filling.,,GENERIC_REFERENCE,false,false,Generic pointer. Priced sandwiches are listed separately.
+1,Breakfast,MN-AVO-TOAST,Avocado Toast,අලිගැටපේර ටෝස්ට්,Toasted bread topped with creamy seasoned avocado.,1650,SELLABLE,true,true,Portion sizes are chef drafts.
+1,Breakfast,MN-BREAD-MEAL,Homemade Local Bread Meal,දේශීය පාන් ආහාරය,"Bread with sambol and fish, chicken or dhal curry.",1300,SELLABLE,true,true,"Curry choice is not priced separately. Default draft uses dhal. Fish or chicken curry would change cost, not the menu price."
+1,Breakfast,MN-MORE-ROTI,More Roti Varieties,තවත් රොටි,Ask our team about today's additional roti selections.,,CATEGORY_REFERENCE,false,false,Not an independent product.
+1,Burgers,MN-CHK-BURGER,Chicken Burger,කුකුල් බර්ගර්,"Seasoned chicken, lettuce, tomato, cheese and house mayo.",1800,SELLABLE,true,true,
+1,Burgers,MN-DEV-BURGER,Devilled Burger,දෙවල් බර්ගර්,"Spicy devilled chicken with onions, peppers and creamy sauce.",1550,SELLABLE,true,true,
+1,Burgers,MN-CRISP-BURGER,Crispy Burger,ක්‍රිස්පි බර්ගර්,Golden crispy chicken with fresh salad and special sauce.,1650,SELLABLE,true,true,
+1,Burgers,MN-MUSH-BURGER,Mushroom Burger,බිම්මල් බර්ගර්,"Sauteed mushrooms, herbs and melted cheese in a soft bun.",1300,SELLABLE,true,true,
+1,Burgers,MN-BEF-BURGER,Beef Burger,හරක් මස් බර්ගර්,Premium grilled beef patty with cheese and garden vegetables.,2800,SELLABLE,true,true,
+1,Burgers,MN-FISH-BURGER,Crispy Fish Burger,ක්‍රිස්පි මාළු බර්ගර්,"Crispy fish fillet with lettuce, cheese and creamy sauce.",1650,SELLABLE,true,true,Fish variety is not printed.
+1,Burgers,MN-VEG-BURGER,Vegetable Burger,එළවළු බර්ගර්,Garden vegetable patty with mild spices and fresh salad.,1200,SELLABLE,true,true,
+1,Burgers,MN-JACK-BURGER,Jackfruit Burger,කොස් බර්ගර්,Seasoned jackfruit patty with fresh salad and house sauce.,1500,SELLABLE,true,true,
+1,Burgers,MN-PACHCHI,Pachchi Burger,පච්චි බර්ගර්,Pressed pachchi burger with savoury filling.,1200,SELLABLE,true,true,Filling is not fully specified. Draft uses a spiced vegetable patty.
+1,Hot Dogs,MN-HOT-REG,Regular Hot Dog,සාමාන්‍ය හොට් ඩොග්,Grilled sausage with ketchup and mustard in a soft bun.,1000,SELLABLE,true,true,
+1,Hot Dogs,MN-HOT-SCRAM,Scrambled Hot Dog,ස්ක්‍රැම්බල් හොට් ඩොග්,Classic hot dog topped with fluffy scrambled egg.,1100,SELLABLE,true,true,
+1,Hot Dogs,MN-HOT-CHK,Chicken & Cheese Hot Dog,කුකුල් චීස් හොට් ඩොග්,Chicken sausage finished with rich melted cheese.,1350,SELLABLE,true,true,
+1,Hot Dogs,MN-HOT-VEG,Vegetable Hot Dog,එළවළු හොට් ඩොග්,Savoury vegetable filling with fresh salad and sauce.,1050,SELLABLE,true,true,No vegetable sausage is named. Draft uses a vegetable patty.
+1,Submarines,MN-SUB-DEV,Devilled Chicken Submarine,දෙවල් කුකුල් සබ්,"Spicy devilled chicken, onions, and peppers in a toasted bun.",1850,SELLABLE,true,true,
+1,Submarines,MN-SUB-CRISP,Crispy Chicken Submarine,ක්‍රිස්පි කුකුල් සබ්,"Crunchy fried chicken, fresh lettuce, and creamy mayo.",1800,SELLABLE,true,true,
+1,Submarines,MN-SUB-PORK,Pork Submarine,ඌරු මස් සබ්,Juicy seasoned pork with caramelized onions and savory sauce.,2300,SELLABLE,true,true,
+1,Sides & Snacks,MN-FRIES,French Fries,ෆ්‍රයිස්,"Golden fried potato chips, crisp and lightly salted.",800,SELLABLE,true,true,
+1,Sides & Snacks,MN-SWEET-CHIP,Sweet Potato Chips,බතල චිප්ස්,Crispy sweet potato chips with a naturally sweet finish.,700,SELLABLE,true,true,
+1,Sides & Snacks,MN-PAPADAM,Papadam with Mango Chutney,පපඩම් සහ අඹ චට්නි,Crisp papadam with sweet-spicy mango chutney.,450,SELLABLE,true,true,
+1,Sandwiches,MN-SW-EGG,Egg Sandwich,බිත්තර සැන්ඩ්විච්,Creamy seasoned egg filling between fresh bread slices.,1100,SELLABLE,true,true,
+1,Sandwiches,MN-SW-CHK,Chicken Sandwich,කුකුල් සැන්ඩ්විච්,"Shredded chicken, lettuce and light mayonnaise.",1300,SELLABLE,true,true,
+1,Sandwiches,MN-SW-EGG-CHK,Egg & Chicken Sandwich,බිත්තර සහ කුකුල් සැන්ඩ්විච්,A hearty blend of egg and seasoned chicken.,1600,SELLABLE,true,true,
+1,Sandwiches,MN-SW-CHE,Cheese Sandwich,චීස් සැන්ඩ්විච්,Classic cheese layers with a light buttery finish.,1200,SELLABLE,true,true,
+1,Sandwiches,MN-SW-TOAST-EGG,Toasted Bread with Fried Egg,ටෝස්ට් සහ බැදපු බිත්තර,Crisp toasted bread served with a fried egg.,1400,SELLABLE,true,true,
+1,Sandwiches,MN-SW-EGG-CHE,Egg & Cheese Sandwich,බිත්තර චීස් සැන්ඩ්විච්,Seasoned egg and melted cheese in soft bread.,1450,SELLABLE,true,true,
+1,Sandwiches,MN-SW-EGG-SAU,Egg & Sausage Sandwich,බිත්තර සොසේජ් සැන්ඩ්විච්,Egg and grilled sausage with a savoury sauce.,1500,SELLABLE,true,true,Sausage type is not printed.
+1,Sandwiches,MN-SW-CHE-SAU,Cheese & Sausage Sandwich,චීස් සොසේජ් සැන්ඩ්විච්,Grilled sausage and cheese in toasted bread.,1650,SELLABLE,true,true,
+1,Sandwiches,MN-SW-SCRAM,Scrambled Egg Sandwich,ස්ක්‍රැම්බල් එග් සැන්ඩ්විච්,Soft scrambled egg with seasoning and fresh bread.,1500,SELLABLE,true,true,
+1,Sandwiches,MN-SW-CLUB,Club Sandwich,ක්ලබ් සැන්ඩ්විච්,"Layered chicken, egg, cheese, tomato and crisp lettuce.",2800,SELLABLE,true,true,
+1,Devilled Dishes,MN-DEV-CHK,Devilled Chicken,දෙවල් කුකුල්,Chicken tossed in a hot-sweet chilli sauce.,1800,SELLABLE,true,true,
+1,Devilled Dishes,MN-DEV-FISH,Devilled Fish,දෙවල් මාළු,"Crispy fish with onions, peppers and devilled sauce.",1700,SELLABLE,true,true,Fish variety is not printed.
+1,Devilled Dishes,MN-DEV-PRAWN,Devilled Prawns,දෙවල් ඉස්සන්,Juicy prawns stir-fried in a fiery chilli sauce.,2200,SELLABLE,true,true,
+1,Devilled Dishes,MN-DEV-SAU,Devilled Sausages,දෙවල් සොසේජ්,Sliced sausages with onions in a rich spicy gravy.,1800,SELLABLE,true,true,Count of sausages is a portion assumption.
+1,Roti Varieties,MN-ROTI-AVO,Avocado Roti,අලිගැටපේර රොටි,Fresh roti filled with creamy ripe avocado.,1000,SELLABLE,true,true,
+1,Roti Varieties,MN-ROTI-BAN,Banana Roti,කෙසෙල් රොටි,Warm roti filled with sweet banana.,750,SELLABLE,true,true,
+1,Roti Varieties,MN-ROTI-BAN-CHO,Banana Chocolate Roti,කෙසෙල් චොකලට් රොටි,Banana and rich chocolate wrapped in fresh roti.,850,SELLABLE,true,true,
+1,Roti Varieties,MN-ROTI-CHO,Chocolate Roti,චොකලට් රොටි,Soft roti with a smooth melted chocolate filling.,650,SELLABLE,true,true,
+1,Roti Varieties,MN-ROTI-CHE,Cheese Roti,චීස් රොටි,Fresh roti filled with warm melted cheese.,800,SELLABLE,true,true,
+1,Roti Varieties,MN-ROTI-EGG-CHE,Egg & Cheese Roti,බිත්තර චීස් රොටි,Egg and gooey cheese folded into warm roti.,950,SELLABLE,true,true,
+1,Roti Varieties,MN-ROTI-EGG-CHK-CHE,"Egg, Chicken & Cheese Roti",බිත්තර කුකුල් චීස් රොටි,"Egg, spiced chicken and cheese in a filling roti.",1000,SELLABLE,true,true,
+1,Roti Varieties,MN-PARATHA-2,Two Paratha,පරාටා දෙක,Flaky pan-grilled flatbread served warm.,350,SELLABLE,true,true,One sale is the advertised pair. Yield of the selling recipe stays 1 serving.
+1,Roti Varieties,MN-PARATHA-DHAL,Paratha with Dhal,පරාටා සහ පරිප්පු,Flaky paratha served with creamy lentil curry.,800,SELLABLE,true,true,
+1,Roti Varieties,MN-ROTI-EGG,Egg Roti,බිත්තර රොටි,Fresh roti folded and cooked with a seasoned egg.,450,SELLABLE,true,true,
+1,Roti Varieties,MN-ROTI-EGG-CHK,Egg & Chicken Roti,බිත්තර කුකුල් රොටි,Egg roti paired with savoury chicken filling.,750,SELLABLE,true,true,
+1,Roti Varieties,MN-ROTI-EGG-CURRY,Egg Roti & Chicken Curry,බිත්තර රොටි සහ කුකුල් ව්‍යංජනය,Egg roti paired with chicken curry.,700,SELLABLE,true,true,
+1,Roti Varieties,MN-ROTI-MASALA,Chicken Masala Roti,චිකන් මසාලා රොටි,Roti stuffed with aromatic masala chicken.,800,SELLABLE,true,true,
+1,Roti Varieties,MN-ROTI-COC-HON,Coconut & Honey Roti,පොල් මී පැණි රොටි,Grated coconut and golden honey in warm roti.,850,SELLABLE,true,true,
+1,Roti Varieties,MN-SHAWARMA,Shawarma,ෂවර්මා,"Spiced filling, vegetables and creamy garlic sauce.",1350,SELLABLE,true,true,Protein is not named. Draft assumes chicken. No extra charge is invented.
+1,Roti Varieties,MN-ROTI-COC-2,Two Coconut Rotis,පොල් රොටි දෙක,"With chicken, fish and dhal curry, coconut and seeni sambol.",1350,SELLABLE,true,true,One sale includes two rotis plus the printed accompaniments.
+2,Fried Rice,MN-FR-VEG,Vegetable Fried Rice,එළවළු ෆ්‍රයිඩ් රයිස්,Stir-fried rice with fresh seasonal vegetables.,1100,SELLABLE,true,true,
+2,Fried Rice,MN-FR-EGG,Egg Fried Rice,බිත්තර ෆ්‍රයිඩ් රයිස්,Wok-tossed rice with scrambled egg and seasoning.,1200,SELLABLE,true,true,
+2,Fried Rice,MN-FR-CHK,Chicken Fried Rice,කුකුල් ෆ්‍රයිඩ් රයිස්,Fried rice with tender chicken and vegetables.,1350,SELLABLE,true,true,
+2,Fried Rice,MN-FR-EGG-SAU,Egg & Sausage Fried Rice,බිත්තර සොසේජ් ෆ්‍රයිඩ් රයිස්,Fried rice with egg and savoury sausage pieces.,1550,SELLABLE,true,true,
+2,Fried Rice,MN-FR-MIX,Mixed Fried Rice,මිශ්‍ර ෆ්‍රයිඩ් රයිස්,"A generous mix of chicken, egg, seafood and sausage.",1950,SELLABLE,true,true,Seafood mix is unspecified.
+2,Fried Rice,MN-FR-SEA,Seafood Fried Rice,සීෆුඩ් ෆ්‍රයිඩ් රයිස්,Fried rice tossed with a selection of fresh seafood.,1800,SELLABLE,true,true,Seafood selection is unspecified.
+2,Rice & Curry,MN-RC-VEG,Vegetable Rice & Curry,එළවළු බත්,Fresh rice with a selection of vegetable curries.,1200,SELLABLE,true,true,
+2,Rice & Curry,MN-RC-EGG,Egg Rice & Curry,බිත්තර බත්,Rice and curry served with a seasoned egg.,1300,SELLABLE,true,true,
+2,Rice & Curry,MN-RC-FISH,Fish Rice & Curry,මාළු බත්,Fresh fish curry with rice and traditional sides.,1450,SELLABLE,true,true,
+2,Rice & Curry,MN-RC-CHK,Chicken Rice & Curry,කුකුල් බත්,Aromatic chicken curry with rice and sides.,1600,SELLABLE,true,true,
+2,Rice & Curry,MN-RC-PRAWN,Prawn Rice & Curry,ඉස්සන් බත්,Rich prawn curry with rice and accompaniments.,1700,SELLABLE,true,true,
+2,Poke Bowls,MN-POKE-TUNA,Grilled Tuna Poke Bowl,ග්‍රිල් ටූනා පෝක්,"Grilled tuna, vegetables and rice in a balanced bowl.",1900,SELLABLE,true,true,
+2,Poke Bowls,MN-POKE-CHK,Grilled Chicken Poke Bowl,ග්‍රිල් කුකුල් පෝක්,"Grilled chicken, vegetables and seasoned rice.",1950,SELLABLE,true,true,
+2,Poke Bowls,MN-POKE-PRAWN,Grilled Prawn Poke Bowl,ග්‍රිල් ඉස්සන් පෝක්,"Grilled prawns, vegetables, rice and house dressing.",2200,SELLABLE,true,true,
+2,Kottu,MN-KOT-VEG,Vegetable Kottu,එළවළු කොත්තු,Chopped roti stir-fried with fresh vegetables and aromatic spices.,950,SELLABLE,true,true,
+2,Kottu,MN-KOT-EGG,Egg Kottu,බිත්තර කොත්තු,"Chopped roti tossed with scrambled egg, vegetables and traditional spices.",1200,SELLABLE,true,true,
+2,Kottu,MN-KOT-CHK,Chicken Kottu,කුකුල් කොත්තු,"Chopped roti stir-fried with tender chicken, vegetables and savoury spices.",1450,SELLABLE,true,true,
+2,Kottu,MN-KOT-CHE,Cheese Kottu,චීස් කොත්තු,"Chopped roti with creamy melted cheese, vegetables and rich seasoning.",1900,SELLABLE,true,true,
+2,Kottu,MN-KOT-SEA,Seafood Kottu,සීෆුඩ් කොත්තු,"Chopped roti stir-fried with mixed seafood, vegetables and aromatic spices.",1750,SELLABLE,true,true,Seafood mix is unspecified.
+2,Pasta,MN-PAS-EGG,Egg Pasta,බිත්තර පැස්ටා,Pasta stir-fried with scrambled egg and mild spices.,1300,SELLABLE,true,true,
+2,Pasta,MN-PAS-CHK,Chicken Pasta,කුකුල් පැස්ටා,Tender chicken pasta in a savoury tomato sauce.,1500,SELLABLE,true,true,
+2,Pasta,MN-PAS-CHE,Cheese Pasta,චීස් පැස්ටා,Creamy pasta tossed in a rich cheese sauce.,1850,SELLABLE,true,true,
+2,Noodles,MN-NOO-VEG,Vegetable Noodles,එළවළු නූඩ්ල්ස්,Wok-tossed noodles with crunchy vegetables.,1100,SELLABLE,true,true,
+2,Noodles,MN-NOO-EGG,Egg Noodles,බිත්තර නූඩ්ල්ස්,Seasoned noodles tossed with soft scrambled egg.,1200,SELLABLE,true,true,
+2,Noodles,MN-NOO-CHK,Chicken Noodles,කුකුල් නූඩ්ල්ස්,Savoury chicken noodles with fresh vegetables.,1600,SELLABLE,true,true,
+2,Soup,MN-SOUP-CHK-EGG,Chicken & Egg Soup,කුකුල් බිත්තර සුප්,Clear chicken soup with delicate egg ribbons.,1400,SELLABLE,true,true,Stock water is not an inventory item. Chicken provides the body of the soup in this draft.
+2,Soup,MN-SOUP-ONION,Onion / Brown Soup,ලූනු සුප්,A warming savoury broth with caramelised onion.,1100,SELLABLE,true,true,"Printed as one item with a slash. Treated as a single product, not two prices."
+2,Soup,MN-SOUP-VEG,Vegetable Soup,එළවළු සුප්,Light healthy soup prepared with mixed vegetables.,850,SELLABLE,true,true,
+2,Soup,MN-SOUP-MUSH,Mushroom Soup,බිම්මල් සුප්,Creamy soup made with fresh mushrooms and herbs.,1100,SELLABLE,true,true,
+2,Grilled Dishes,MN-GRILL-CHK,Grilled Chicken,ග්‍රිල් කුකුල්,Tender marinated chicken grilled for a smoky finish.,2200,SELLABLE,true,true,
+2,Grilled Dishes,MN-GRILL-TUNA,Grilled Tuna,ග්‍රිල් ටූනා,Fresh tuna grilled and seasoned with aromatic herbs.,2200,SELLABLE,true,true,
+2,Grilled Dishes,MN-GRILL-VEG,Grilled Vegetables,ග්‍රිල් එළවළු,Seasonal vegetables grilled with herbs and BBQ sauce.,1500,SELLABLE,true,true,Seasonal mix is not specified.
+2,Tacos,MN-TACO-CHK,Chicken & Cheese Taco,කුකුල් චීස් ටැකෝ,Seasoned chicken and melted cheese in a warm taco.,1650,SELLABLE,true,true,
+2,Tacos,MN-TACO-VEG,Vegetable & Cheese Taco,එළවළු චීස් ටැකෝ,Fresh vegetables and cheese with savoury sauce.,1500,SELLABLE,true,true,
+2,Tacos,MN-TACO-PRAWN,Prawn & Cheese Taco,ඉස්සන් චීස් ටැකෝ,Juicy prawns and melted cheese in a soft taco.,1700,SELLABLE,true,true,
+2,Omelettes,MN-OME-SL,Sri Lankan Omelette,ලංකා ඔම්ලට්,"Local-style omelette with onion, chilli and herbs.",1000,SELLABLE,true,true,
+2,Omelettes,MN-OME-CHK,Chicken Omelette,කුකුල් ඔම්ලට්,Fluffy omelette filled with seasoned chicken.,1200,SELLABLE,true,true,
+2,Omelettes,MN-OME-CHE-TOM,Cheese & Tomato Omelette,චීස් තක්කාලි ඔම්ලට්,"Egg, melted cheese and fresh tomato.",1200,SELLABLE,true,true,
+2,Omelettes,MN-OME-CHK-CHE,Chicken & Cheese Omelette,කුකුල් චීස් ඔම්ලට්,Chicken and cheese folded into a fluffy omelette.,1400,SELLABLE,true,true,
+2,Hoppers,MN-HOP-PLAIN,Plain Hopper,පැතලි ආප්ප,"Classic crisp hopper with a soft, fluffy centre.",100,SELLABLE,true,true,
+2,Hoppers,MN-HOP-EGG,Egg Hopper,බිත්තර ආප්ප,"Fresh hopper baked with an egg, salt and pepper.",250,SELLABLE,true,true,
+2,Hoppers,MN-HOP-CHE,Cheese Hopper,චීස් ආප්ප,Crisp hopper finished with warm melted cheese.,400,SELLABLE,true,true,
+2,Hoppers,MN-HOP-CHO,Chocolate Hopper,චොකලට් ආප්ප,Crispy hopper with rich melted chocolate.,300,SELLABLE,true,true,
+2,Hoppers,MN-HOP-EGG-CHE,Egg & Cheese Hopper,බිත්තර චීස් ආප්ප,Soft egg hopper topped with melted cheese.,550,SELLABLE,true,true,
+2,Hoppers,MN-HOP-HONEY,Honey Hopper (Pani Appa),පැණි ආප්ප,Warm hopper served with sweet kithul treacle.,250,SELLABLE,true,true,
+2,Hoppers,MN-HOP-MASALA,Masala Hopper,මසාලා ආප්ප,"Hopper topped with onion, chilli, tomato and spices.",350,SELLABLE,true,true,
+2,Smoothie Bowls,MN-SM-MANGO,Mango Jack (Vegan),අඹ කොස් ස්මූති,"Mango, jackfruit and banana with granola and fruit.",1350,SELLABLE,true,true,
+2,Smoothie Bowls,MN-SM-BEET,Beet Berry (Vegan),බීට් බෙරි ස්මූති,"Berry, beetroot and banana with granola.",1600,SELLABLE,true,true,
+2,Smoothie Bowls,MN-SM-CHO,Chocolate Bowl,චොකලට් බෝල්,Creamy chocolate smoothie bowl with wholesome toppings.,1500,SELLABLE,true,true,"Uses milk, so this bowl is not marked vegan."
+2,Desserts,MN-DES-CURD,Curd & Honey,දී සහ මී පැණි,Creamy curd drizzled with natural golden honey.,800,SELLABLE,true,true,
+2,Desserts,MN-DES-ICE,Ice Cream,අයිස්ක්‍රීම්,"A refreshing serving of smooth, creamy ice cream.",700,SELLABLE,true,true,Flavour and scoop count are assumptions. Purchased ready-made.
+2,Desserts,MN-DES-PAN,Coconut & Honey Pancake,පොල් මී පැණි පැන්කේක්,Soft pancake filled with coconut and golden honey.,550,SELLABLE,true,true,
+2,Desserts,MN-DES-PLATTER,Food Platter,ෆුඩ් ප්ලැටර්,A shareable selection of sweet and savoury bites.,1400,REVIEW_REQUIRED,false,true,Contents are not printed. Draft only. One hopper and one roti are assumptions and must not be sold until the chef confirms the platter.
+2,Desserts,MN-WATALAPPAN,Watalappan,වටලප්පන්,Traditional coconut custard with jaggery and spices.,600,SELLABLE,true,true,

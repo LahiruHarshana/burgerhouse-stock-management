@@ -1,0 +1,117 @@
+[
+  {
+    "name": "Meat & Poultry",
+    "kind": "FOOD",
+    "sort": 1
+  },
+  {
+    "name": "Fish & Seafood",
+    "kind": "FOOD",
+    "sort": 2
+  },
+  {
+    "name": "Eggs",
+    "kind": "FOOD",
+    "sort": 3
+  },
+  {
+    "name": "Dairy Products",
+    "kind": "FOOD",
+    "sort": 4
+  },
+  {
+    "name": "Cheese",
+    "kind": "FOOD",
+    "sort": 5
+  },
+  {
+    "name": "Fresh Vegetables",
+    "kind": "FOOD",
+    "sort": 6
+  },
+  {
+    "name": "Leafy Vegetables & Herbs",
+    "kind": "FOOD",
+    "sort": 7
+  },
+  {
+    "name": "Fresh Fruits",
+    "kind": "FOOD",
+    "sort": 8
+  },
+  {
+    "name": "Rice & Grains",
+    "kind": "FOOD",
+    "sort": 9
+  },
+  {
+    "name": "Flour & Baking Ingredients",
+    "kind": "FOOD",
+    "sort": 10
+  },
+  {
+    "name": "Bread & Bakery",
+    "kind": "FOOD",
+    "sort": 11
+  },
+  {
+    "name": "Pasta & Noodles",
+    "kind": "FOOD",
+    "sort": 12
+  },
+  {
+    "name": "Pulses & Legumes",
+    "kind": "FOOD",
+    "sort": 13
+  },
+  {
+    "name": "Spices & Seasonings",
+    "kind": "FOOD",
+    "sort": 14
+  },
+  {
+    "name": "Cooking Oils & Fats",
+    "kind": "FOOD",
+    "sort": 15
+  },
+  {
+    "name": "Sauces & Condiments",
+    "kind": "FOOD",
+    "sort": 16
+  },
+  {
+    "name": "Sweeteners",
+    "kind": "FOOD",
+    "sort": 17
+  },
+  {
+    "name": "Coconut Products",
+    "kind": "FOOD",
+    "sort": 18
+  },
+  {
+    "name": "Processed Meat & Sausages",
+    "kind": "FOOD",
+    "sort": 19
+  },
+  {
+    "name": "Nuts, Seeds & Dried Fruits",
+    "kind": "FOOD",
+    "sort": 20
+  },
+  {
+    "name": "Chocolate & Dessert Ingredients",
+    "kind": "FOOD",
+    "sort": 21
+  },
+  {
+    "name": "Ready-made Food Products",
+    "kind": "FOOD",
+    "sort": 22
+  },
+  {
+    "name": "Packaging Materials",
+    "kind": "PACKAGING",
+    "sort": 23
+  }
+]

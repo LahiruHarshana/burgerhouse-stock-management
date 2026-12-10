@@ -1,0 +1,80 @@
+﻿code,name,purchaseQty,unit,totalPurchasePriceLkr,rawUnitCost,yieldPct,usableQty,usableUnitCost,costStatus,source,openingQty,openingStatus
+MEAT-001,Chicken Breast,1000,g,1600,1.6,90,900,1.7778,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+MEAT-002,Beef,1000,g,3400,3.4,88,880,3.8636,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+MEAT-003,Pork,1000,g,2200,2.2,88,880,2.5,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+MEAT-004,Young Jackfruit,1000,g,250,0.25,70,700,0.3571,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+FISH-001,Tuna,1000,g,2800,2.8,85,850,3.2941,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+FISH-002,Fish Fillet,1000,g,1800,1.8,80,800,2.25,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+SEA-001,Prawns,1000,g,3600,3.6,75,750,4.8,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+SEA-002,Mixed Seafood,1000,g,3000,3,80,800,3.75,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+EGG-001,Chicken Egg,12,pcs,480,40,100,12,40,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+DAIRY-001,Curd,1000,g,700,0.7,100,1000,0.7,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+DAIRY-002,Milk,1000,ml,450,0.45,100,1000,0.45,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+DAIRY-003,Butter,500,g,900,1.8,100,500,1.8,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+CHE-001,Cheese Slice,20,pcs,900,45,100,20,45,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+CHE-002,Grated Cheese,500,g,1600,3.2,100,500,3.2,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+VEG-001,Onion,1000,g,280,0.28,88,880,0.3182,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+VEG-002,Tomato,1000,g,360,0.36,92,920,0.3913,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+VEG-003,Carrot,1000,g,320,0.32,90,900,0.3556,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+VEG-004,Lettuce,500,g,400,0.8,80,400,1,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+VEG-005,Potato,1000,g,280,0.28,85,850,0.3294,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+VEG-006,Sweet Potato,1000,g,300,0.3,85,850,0.3529,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+VEG-007,Capsicum,500,g,450,0.9,85,425,1.0588,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+VEG-008,Leek,500,g,350,0.7,75,375,0.9333,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+VEG-009,Mushroom,500,g,700,1.4,90,450,1.5556,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+VEG-010,Garlic,500,g,600,1.2,85,425,1.4118,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+VEG-011,Green Chilli,250,g,200,0.8,90,225,0.8889,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+VEG-012,Cabbage,1000,g,220,0.22,80,800,0.275,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+VEG-013,Cucumber,1000,g,240,0.24,85,850,0.2824,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+VEG-014,Beans,500,g,300,0.6,90,450,0.6667,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+HERB-001,Mixed Herbs,100,g,800,8,100,100,8,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+HERB-002,Curry Leaves,100,g,,,100,,,NOT_AVAILABLE,No verified or estimated purchase price. Recipes using this stay cost-incomplete.,,UNCONFIRMED
+FRT-001,Avocado,1000,g,900,0.9,70,700,1.2857,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+FRT-002,Banana,1000,g,250,0.25,65,650,0.3846,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+FRT-003,Mango,1000,g,400,0.4,60,600,0.6667,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+FRT-004,Ripe Jackfruit,1000,g,350,0.35,55,550,0.6364,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+FRT-005,Mixed Berries,500,g,1200,2.4,95,475,2.5263,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+FRT-006,Beetroot,1000,g,280,0.28,80,800,0.35,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+RICE-001,Raw Rice,1000,g,280,0.28,100,1000,0.28,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+BAK-001,Burger Bun,12,pcs,540,45,100,12,45,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+BAK-002,Hot Dog Bun,12,pcs,420,35,100,12,35,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+BAK-003,Submarine Roll,8,pcs,480,60,100,8,60,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+BAK-004,Bread Slice,20,pcs,400,20,100,20,20,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+BAK-005,Papadam,20,pcs,200,10,100,20,10,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+BAK-006,Taco Tortilla,12,pcs,600,50,100,12,50,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+FLR-001,Wheat Flour,1000,g,220,0.22,100,1000,0.22,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+FLR-002,Rice Flour,1000,g,240,0.24,100,1000,0.24,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+FLR-003,Breadcrumbs,500,g,350,0.7,100,500,0.7,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+PAS-001,Pasta,500,g,450,0.9,100,500,0.9,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+PAS-002,Noodles,500,g,300,0.6,100,500,0.6,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+PUL-001,Red Lentils,1000,g,420,0.42,100,1000,0.42,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+SAU-001,Mayonnaise,500,g,650,1.3,100,500,1.3,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+SAU-002,Tomato Ketchup,500,g,450,0.9,100,500,0.9,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+SAU-003,Mustard Sauce,250,g,400,1.6,100,250,1.6,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+SAU-004,Soy Sauce,500,ml,550,1.1,100,500,1.1,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+SAU-005,BBQ Sauce,500,g,700,1.4,100,500,1.4,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+SAU-006,Chilli Sauce,500,g,480,0.96,100,500,0.96,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+SAU-007,Mango Chutney,400,g,520,1.3,100,400,1.3,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+SAU-008,Tomato Paste,400,g,360,0.9,100,400,0.9,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+OIL-001,Cooking Oil,1000,ml,620,0.62,100,1000,0.62,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+SPC-001,Salt,1000,g,120,0.12,100,1000,0.12,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+SPC-002,Black Pepper,100,g,450,4.5,100,100,4.5,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+SPC-003,Chilli Powder,250,g,400,1.6,100,250,1.6,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+SPC-004,Curry Powder,250,g,500,2,100,250,2,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+SPC-005,Turmeric,100,g,280,2.8,100,100,2.8,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+SW-001,Sugar,1000,g,280,0.28,100,1000,0.28,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+SW-002,Honey,500,g,1200,2.4,100,500,2.4,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+SW-003,Jaggery,500,g,450,0.9,100,500,0.9,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+SW-004,Kithul Treacle,500,ml,900,1.8,100,500,1.8,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+COC-001,Grated Coconut,500,g,350,0.7,100,500,0.7,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+COC-002,Coconut Milk,400,ml,280,0.7,100,400,0.7,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+CHO-001,Cooking Chocolate,250,g,700,2.8,100,250,2.8,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+CHO-002,Cocoa Powder,200,g,600,3,100,200,3,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+NUT-001,Granola,400,g,900,2.25,100,400,2.25,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+SAU-009,Pork Sausage,10,pcs,950,95,100,10,95,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+SAU-010,Chicken Sausage,10,pcs,1100,110,100,10,110,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+RDY-001,Ice Cream Scoop,20,pcs,1600,80,100,20,80,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+RDY-002,Vegetable Patty Mix,1000,g,700,0.7,100,1000,0.7,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+PKG-001,Burger Box,50,pcs,700,14,100,50,14,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+PKG-002,Napkin,100,pcs,120,1.2,100,100,1.2,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED
+PKG-003,Meal Box,25,pcs,400,16,100,25,16,ESTIMATED,Provisional Colombo planning rate 2026-12-10. Not a supplier invoice.,,UNCONFIRMED

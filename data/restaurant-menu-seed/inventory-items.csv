@@ -1,0 +1,80 @@
+﻿code,name,nameSi,category,type,unit,reorderLevel,maxLevel,location,purchaseQty,purchasePrice,costStatus,yieldPct,trackExpiry,isBeverage,source,notes
+MEAT-001,Chicken Breast,කුකුල් මස්,Meat & Poultry,RAW,g,5000,20000,Chiller,1000,1600,ESTIMATED,90,true,false,MENU_CONFIRMED,Boneless chicken planning yield 90%.
+MEAT-002,Beef,හරක් මස්,Meat & Poultry,RAW,g,3000,12000,Chiller,1000,3400,ESTIMATED,88,true,false,MENU_CONFIRMED,
+MEAT-003,Pork,ඌරු මස්,Meat & Poultry,RAW,g,2000,8000,Chiller,1000,2200,ESTIMATED,88,true,false,MENU_CONFIRMED,
+MEAT-004,Young Jackfruit,කොස්,Fresh Vegetables,RAW,g,2000,8000,Vegetable Store,1000,250,ESTIMATED,70,true,false,MENU_CONFIRMED,
+FISH-001,Tuna,ටූනා,Fish & Seafood,RAW,g,2000,8000,Chiller,1000,2800,ESTIMATED,85,true,false,MENU_CONFIRMED,Variety not specified on the menu. Assumed tuna steak.
+FISH-002,Fish Fillet,මාළු ෆිලේ,Fish & Seafood,RAW,g,2000,8000,Chiller,1000,1800,ESTIMATED,80,true,false,MENU_CONFIRMED,Fish variety is not printed. Generic fillet assumption.
+SEA-001,Prawns,ඉස්සන්,Fish & Seafood,RAW,g,2000,8000,Freezer,1000,3600,ESTIMATED,75,true,false,MENU_CONFIRMED,Assumed cleaned prawns. Whole prawns would have a lower yield.
+SEA-002,Mixed Seafood,මිශ්‍ර මුහුදු ආහාර,Fish & Seafood,RAW,g,1500,6000,Freezer,1000,3000,ESTIMATED,80,true,false,MENU_CONFIRMED,Menu does not name the seafood mix.
+EGG-001,Chicken Egg,බිත්තර,Eggs,RAW,pcs,60,240,Chiller,12,480,ESTIMATED,100,true,false,MENU_CONFIRMED,Purchased by the dozen. 1 dozen = 12 pcs.
+DAIRY-001,Curd,දී,Dairy Products,RAW,g,1000,4000,Chiller,1000,700,ESTIMATED,100,true,false,MENU_CONFIRMED,
+DAIRY-002,Milk,කිරි,Dairy Products,RAW,ml,2000,8000,Chiller,1000,450,ESTIMATED,100,true,false,PROPOSED_SUPPORTING,
+DAIRY-003,Butter,බටර්,Dairy Products,RAW,g,500,2000,Chiller,500,900,ESTIMATED,100,true,false,PROPOSED_SUPPORTING,
+CHE-001,Cheese Slice,චීස් පෙත්ත,Cheese,RAW,pcs,40,160,Chiller,20,900,ESTIMATED,100,true,false,MENU_CONFIRMED,
+CHE-002,Grated Cheese,ඉරන ලද චීස්,Cheese,RAW,g,500,2000,Chiller,500,1600,ESTIMATED,100,true,false,MENU_CONFIRMED,
+VEG-001,Onion,ලූනු,Fresh Vegetables,RAW,g,3000,12000,Vegetable Store,1000,280,ESTIMATED,88,true,false,MENU_CONFIRMED,
+VEG-002,Tomato,තක්කාලි,Fresh Vegetables,RAW,g,2000,8000,Vegetable Store,1000,360,ESTIMATED,92,true,false,MENU_CONFIRMED,
+VEG-003,Carrot,කැරට්,Fresh Vegetables,RAW,g,2000,8000,Vegetable Store,1000,320,ESTIMATED,90,true,false,PROPOSED_SUPPORTING,
+VEG-004,Lettuce,සලාද කොළ,Leafy Vegetables & Herbs,RAW,g,1000,4000,Chiller,500,400,ESTIMATED,80,true,false,MENU_CONFIRMED,
+VEG-005,Potato,අල,Fresh Vegetables,RAW,g,5000,20000,Vegetable Store,1000,280,ESTIMATED,85,true,false,MENU_CONFIRMED,
+VEG-006,Sweet Potato,බතල,Fresh Vegetables,RAW,g,2000,8000,Vegetable Store,1000,300,ESTIMATED,85,true,false,MENU_CONFIRMED,
+VEG-007,Capsicum,මාළු මිරිස්,Fresh Vegetables,RAW,g,1000,4000,Vegetable Store,500,450,ESTIMATED,85,true,false,MENU_CONFIRMED,
+VEG-008,Leek,ලීක්ස්,Fresh Vegetables,RAW,g,1000,4000,Vegetable Store,500,350,ESTIMATED,75,true,false,PROPOSED_SUPPORTING,
+VEG-009,Mushroom,බිම්මල්,Fresh Vegetables,RAW,g,1000,4000,Chiller,500,700,ESTIMATED,90,true,false,MENU_CONFIRMED,
+VEG-010,Garlic,සුදුළූණු,Fresh Vegetables,RAW,g,500,2000,Dry Store,500,600,ESTIMATED,85,true,false,PROPOSED_SUPPORTING,
+VEG-011,Green Chilli,අමු මිරිස්,Fresh Vegetables,RAW,g,300,1200,Vegetable Store,250,200,ESTIMATED,90,true,false,MENU_CONFIRMED,
+VEG-012,Cabbage,ගෝවා,Fresh Vegetables,RAW,g,2000,8000,Vegetable Store,1000,220,ESTIMATED,80,true,false,PROPOSED_SUPPORTING,
+VEG-013,Cucumber,පිපිඤ්ඤා,Fresh Vegetables,RAW,g,1000,4000,Chiller,1000,240,ESTIMATED,85,true,false,PROPOSED_SUPPORTING,
+VEG-014,Beans,බෝංචි,Fresh Vegetables,RAW,g,1000,4000,Vegetable Store,500,300,ESTIMATED,90,true,false,PROPOSED_SUPPORTING,
+HERB-001,Mixed Herbs,මිශ්‍ර කොළ,Leafy Vegetables & Herbs,RAW,g,100,400,Dry Store,100,800,ESTIMATED,100,false,false,MENU_CONFIRMED,
+HERB-002,Curry Leaves,කරපිංචා,Leafy Vegetables & Herbs,RAW,g,100,400,Chiller,100,,NOT_AVAILABLE,100,true,false,PROPOSED_SUPPORTING,No verified or estimated purchase price. Recipes using this stay cost-incomplete.
+FRT-001,Avocado,අලිගැටපේර,Fresh Fruits,RAW,g,1000,4000,Chiller,1000,900,ESTIMATED,70,true,false,MENU_CONFIRMED,
+FRT-002,Banana,කෙසෙල්,Fresh Fruits,RAW,g,2000,8000,Dry Store,1000,250,ESTIMATED,65,true,false,MENU_CONFIRMED,
+FRT-003,Mango,අඹ,Fresh Fruits,RAW,g,2000,8000,Chiller,1000,400,ESTIMATED,60,true,false,MENU_CONFIRMED,
+FRT-004,Ripe Jackfruit,වැල් කොස්,Fresh Fruits,RAW,g,2000,8000,Chiller,1000,350,ESTIMATED,55,true,false,MENU_CONFIRMED,
+FRT-005,Mixed Berries,මිශ්‍ර බෙරි,Fresh Fruits,RAW,g,500,2000,Freezer,500,1200,ESTIMATED,95,true,false,MENU_CONFIRMED,
+FRT-006,Beetroot,බීට්,Fresh Vegetables,RAW,g,1000,4000,Vegetable Store,1000,280,ESTIMATED,80,true,false,MENU_CONFIRMED,
+RICE-001,Raw Rice,සහල්,Rice & Grains,RAW,g,10000,40000,Dry Store,1000,280,ESTIMATED,100,false,false,MENU_CONFIRMED,"Cooked yield is handled by the cooked-rice sub-recipe, not by this yield."
+BAK-001,Burger Bun,බර්ගර් බනිස්,Bread & Bakery,RAW,pcs,40,160,Bakery Storage,12,540,ESTIMATED,100,true,false,MENU_CONFIRMED,
+BAK-002,Hot Dog Bun,හොට් ඩොග් බනිස්,Bread & Bakery,RAW,pcs,30,120,Bakery Storage,12,420,ESTIMATED,100,true,false,MENU_CONFIRMED,
+BAK-003,Submarine Roll,සබ් බනිස්,Bread & Bakery,RAW,pcs,20,80,Bakery Storage,8,480,ESTIMATED,100,true,false,MENU_CONFIRMED,
+BAK-004,Bread Slice,පාන් පෙත්ත,Bread & Bakery,RAW,pcs,40,160,Bakery Storage,20,400,ESTIMATED,100,true,false,MENU_CONFIRMED,
+BAK-005,Papadam,පපඩම්,Bread & Bakery,RAW,pcs,30,120,Dry Store,20,200,ESTIMATED,100,false,false,MENU_CONFIRMED,
+BAK-006,Taco Tortilla,ටැකෝ රොටි,Bread & Bakery,RAW,pcs,20,80,Dry Store,12,600,ESTIMATED,100,true,false,MENU_CONFIRMED,Purchased ready-made wrap. Not produced from the roti dough.
+FLR-001,Wheat Flour,තිරිඟු පිටි,Flour & Baking Ingredients,RAW,g,5000,20000,Dry Store,1000,220,ESTIMATED,100,false,false,PROPOSED_SUPPORTING,
+FLR-002,Rice Flour,හාල් පිටි,Flour & Baking Ingredients,RAW,g,3000,12000,Dry Store,1000,240,ESTIMATED,100,false,false,PROPOSED_SUPPORTING,
+FLR-003,Breadcrumbs,පාන් කුඩු,Flour & Baking Ingredients,RAW,g,500,2000,Dry Store,500,350,ESTIMATED,100,false,false,PROPOSED_SUPPORTING,
+PAS-001,Pasta,පැස්ටා,Pasta & Noodles,RAW,g,2000,8000,Dry Store,500,450,ESTIMATED,100,false,false,MENU_CONFIRMED,
+PAS-002,Noodles,නූඩ්ල්ස්,Pasta & Noodles,RAW,g,2000,8000,Dry Store,500,300,ESTIMATED,100,false,false,MENU_CONFIRMED,
+PUL-001,Red Lentils,පරිප්පු,Pulses & Legumes,RAW,g,2000,8000,Dry Store,1000,420,ESTIMATED,100,false,false,MENU_CONFIRMED,
+SAU-001,Mayonnaise,මයෝනීස්,Sauces & Condiments,RAW,g,1000,4000,Chiller,500,650,ESTIMATED,100,true,false,MENU_CONFIRMED,
+SAU-002,Tomato Ketchup,තක්කාලි සෝස්,Sauces & Condiments,RAW,g,1000,4000,Sauce & Condiment Storage,500,450,ESTIMATED,100,false,false,MENU_CONFIRMED,
+SAU-003,Mustard Sauce,මස්ටර්ඩ්,Sauces & Condiments,RAW,g,400,1600,Sauce & Condiment Storage,250,400,ESTIMATED,100,false,false,MENU_CONFIRMED,
+SAU-004,Soy Sauce,සෝයා සෝස්,Sauces & Condiments,RAW,ml,500,2000,Sauce & Condiment Storage,500,550,ESTIMATED,100,false,false,PROPOSED_SUPPORTING,
+SAU-005,BBQ Sauce,බාබකියු සෝස්,Sauces & Condiments,RAW,g,400,1600,Sauce & Condiment Storage,500,700,ESTIMATED,100,false,false,MENU_CONFIRMED,Purchased ready-made. No house BBQ production recipe.
+SAU-006,Chilli Sauce,මිරිස් සෝස්,Sauces & Condiments,RAW,g,500,2000,Sauce & Condiment Storage,500,480,ESTIMATED,100,false,false,MENU_CONFIRMED,
+SAU-007,Mango Chutney,අඹ චට්නි,Sauces & Condiments,RAW,g,400,1600,Sauce & Condiment Storage,400,520,ESTIMATED,100,true,false,MENU_CONFIRMED,Purchased ready-made chutney.
+SAU-008,Tomato Paste,තක්කාලි පේස්ට්,Sauces & Condiments,RAW,g,300,1200,Dry Store,400,360,ESTIMATED,100,false,false,PROPOSED_SUPPORTING,
+OIL-001,Cooking Oil,ඉවුම් තෙල්,Cooking Oils & Fats,RAW,ml,3000,12000,Dry Store,1000,620,ESTIMATED,100,false,false,PROPOSED_SUPPORTING,
+SPC-001,Salt,ලුණු,Spices & Seasonings,RAW,g,500,2000,Dry Store,1000,120,ESTIMATED,100,false,false,PROPOSED_SUPPORTING,
+SPC-002,Black Pepper,ගම්මිරිස්,Spices & Seasonings,RAW,g,100,400,Dry Store,100,450,ESTIMATED,100,false,false,PROPOSED_SUPPORTING,
+SPC-003,Chilli Powder,මිරිස් කුඩු,Spices & Seasonings,RAW,g,200,800,Dry Store,250,400,ESTIMATED,100,false,false,PROPOSED_SUPPORTING,
+SPC-004,Curry Powder,තුනපහ,Spices & Seasonings,RAW,g,200,800,Dry Store,250,500,ESTIMATED,100,false,false,PROPOSED_SUPPORTING,
+SPC-005,Turmeric,කහ,Spices & Seasonings,RAW,g,100,400,Dry Store,100,280,ESTIMATED,100,false,false,PROPOSED_SUPPORTING,
+SW-001,Sugar,සීනි,Sweeteners,RAW,g,2000,8000,Dry Store,1000,280,ESTIMATED,100,false,false,PROPOSED_SUPPORTING,
+SW-002,Honey,මී පැණි,Sweeteners,RAW,g,500,2000,Dry Store,500,1200,ESTIMATED,100,false,false,MENU_CONFIRMED,
+SW-003,Jaggery,හකුරු,Sweeteners,RAW,g,500,2000,Dry Store,500,450,ESTIMATED,100,false,false,MENU_CONFIRMED,
+SW-004,Kithul Treacle,කිතුල් පැණි,Sweeteners,RAW,ml,500,2000,Dry Store,500,900,ESTIMATED,100,false,false,MENU_CONFIRMED,
+COC-001,Grated Coconut,ඉරන ලද පොල්,Coconut Products,RAW,g,1000,4000,Chiller,500,350,ESTIMATED,100,true,false,MENU_CONFIRMED,
+COC-002,Coconut Milk,පොල් කිරි,Coconut Products,RAW,ml,1000,4000,Dry Store,400,280,ESTIMATED,100,false,false,MENU_CONFIRMED,
+CHO-001,Cooking Chocolate,චොකලට්,Chocolate & Dessert Ingredients,RAW,g,400,1600,Dry Store,250,700,ESTIMATED,100,false,false,MENU_CONFIRMED,
+CHO-002,Cocoa Powder,කොකෝවා,Chocolate & Dessert Ingredients,RAW,g,200,800,Dry Store,200,600,ESTIMATED,100,false,false,PROPOSED_SUPPORTING,
+NUT-001,Granola,ග්‍රැනෝලා,"Nuts, Seeds & Dried Fruits",RAW,g,500,2000,Dry Store,400,900,ESTIMATED,100,false,false,MENU_CONFIRMED,Purchased ready-made. No production recipe.
+SAU-009,Pork Sausage,ඌරු සොසේජ්,Processed Meat & Sausages,RAW,pcs,30,120,Freezer,10,950,ESTIMATED,100,true,false,MENU_CONFIRMED,Sausage type is not printed. Assumed one grilled pork sausage per hot dog or sandwich.
+SAU-010,Chicken Sausage,කුකුල් සොසේජ්,Processed Meat & Sausages,RAW,pcs,20,80,Freezer,10,1100,ESTIMATED,100,true,false,MENU_CONFIRMED,
+RDY-001,Ice Cream Scoop,අයිස්ක්‍රීම්,Ready-made Food Products,RAW,pcs,20,80,Freezer,20,1600,ESTIMATED,100,true,false,MENU_CONFIRMED,Purchased ready-made. Flavour is not specified on the menu.
+RDY-002,Vegetable Patty Mix,එළවළු පැටි මිශ්‍රණය,Ready-made Food Products,RAW,g,1000,4000,Freezer,1000,700,ESTIMATED,100,true,false,MENU_CONFIRMED,House vegetable patty is prepared from this mix plus vegetables.
+PKG-001,Burger Box,බර්ගර් පෙට්ටිය,Packaging Materials,NONFOOD,pcs,100,400,Packaging Store,50,700,ESTIMATED,100,false,false,PROPOSED_SUPPORTING,
+PKG-002,Napkin,ටිෂූ,Packaging Materials,NONFOOD,pcs,200,800,Packaging Store,100,120,ESTIMATED,100,false,false,PROPOSED_SUPPORTING,
+PKG-003,Meal Box,කෑම පෙට්ටිය,Packaging Materials,NONFOOD,pcs,50,200,Packaging Store,25,400,ESTIMATED,100,false,false,PROPOSED_SUPPORTING,

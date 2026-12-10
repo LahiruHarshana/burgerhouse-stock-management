@@ -149,10 +149,27 @@
       "TAKEAWAY": "Takeaway"
     },
     "posCategory": {
+      "BREAKFAST": "උදේ ආහාර",
       "BURGERS": "බර්ගර්",
       "HOT_DOGS": "හොට් ඩොග්",
       "SUBMARINES": "සබ්මැරීන්",
-      "SIDES": "Sides",
+      "SIDES": "අමතර",
+      "SANDWICHES": "සැන්ඩ්විච්",
+      "DEVILLED": "දෙවල්",
+      "ROTI": "රොටි",
+      "FRIED_RICE": "ෆ්‍රයිඩ් රයිස්",
+      "RICE_CURRY": "බත් සහ ව්‍යංජන",
+      "POKE": "පෝක් බෝල්",
+      "KOTTU": "කොත්තු",
+      "PASTA": "පැස්ටා",
+      "NOODLES": "නූඩ්ල්ස්",
+      "SOUP": "සුප්",
+      "GRILLED": "ග්‍රිල්",
+      "TACOS": "ටැකෝ",
+      "OMELETTES": "ඔම්ලට්",
+      "HOPPERS": "ආප්ප",
+      "SMOOTHIE": "ස්මූති බෝල්",
+      "DESSERTS": "අතුරුපස",
       "DRINKS": "බීම",
       "OTHER": "වෙනත්"
     }

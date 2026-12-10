@@ -1,0 +1,212 @@
+﻿type,code,name,detail
+MISSING_PRICE,MN-POKE-REF,Poke Bowl,CATEGORY_REFERENCE
+NOT_ACTIVATED,MN-POKE-REF,Poke Bowl,Do not sell. See Poke Bowls.
+ASSUMPTION,MN-POKE-REF,Poke Bowl,Do not sell. See Poke Bowls.
+MISSING_PRICE,MN-COCONUT-ROTI,Coconut Roti,PRICE_PENDING
+NOT_ACTIVATED,MN-COCONUT-ROTI,Coconut Roti,Sellable product with no printed price. Kept inactive.
+ASSUMPTION,MN-COCONUT-ROTI,Coconut Roti,Sellable product with no printed price. Kept inactive.
+MISSING_PRICE,MN-SMOOTHIE-REF,Smoothie Bowl,CATEGORY_REFERENCE
+NOT_ACTIVATED,MN-SMOOTHIE-REF,Smoothie Bowl,Generic breakfast pointer. Priced bowls are on side 02.
+ASSUMPTION,MN-SMOOTHIE-REF,Smoothie Bowl,Generic breakfast pointer. Priced bowls are on side 02.
+MISSING_PRICE,MN-SANDWICH-REF,Sandwich,GENERIC_REFERENCE
+NOT_ACTIVATED,MN-SANDWICH-REF,Sandwich,Generic pointer. Priced sandwiches are listed separately.
+ASSUMPTION,MN-SANDWICH-REF,Sandwich,Generic pointer. Priced sandwiches are listed separately.
+ASSUMPTION,MN-AVO-TOAST,Avocado Toast,Portion sizes are chef drafts.
+ASSUMPTION,MN-BREAD-MEAL,Homemade Local Bread Meal,"Curry choice is not priced separately. Default draft uses dhal. Fish or chicken curry would change cost, not the menu price."
+MISSING_PRICE,MN-MORE-ROTI,More Roti Varieties,CATEGORY_REFERENCE
+NOT_ACTIVATED,MN-MORE-ROTI,More Roti Varieties,Not an independent product.
+ASSUMPTION,MN-MORE-ROTI,More Roti Varieties,Not an independent product.
+ASSUMPTION,MN-FISH-BURGER,Crispy Fish Burger,Fish variety is not printed.
+ASSUMPTION,MN-PACHCHI,Pachchi Burger,Filling is not fully specified. Draft uses a spiced vegetable patty.
+ASSUMPTION,MN-HOT-VEG,Vegetable Hot Dog,No vegetable sausage is named. Draft uses a vegetable patty.
+ASSUMPTION,MN-SW-EGG-SAU,Egg & Sausage Sandwich,Sausage type is not printed.
+ASSUMPTION,MN-DEV-FISH,Devilled Fish,Fish variety is not printed.
+ASSUMPTION,MN-DEV-SAU,Devilled Sausages,Count of sausages is a portion assumption.
+ASSUMPTION,MN-PARATHA-2,Two Paratha,One sale is the advertised pair. Yield of the selling recipe stays 1 serving.
+ASSUMPTION,MN-SHAWARMA,Shawarma,Protein is not named. Draft assumes chicken. No extra charge is invented.
+ASSUMPTION,MN-ROTI-COC-2,Two Coconut Rotis,One sale includes two rotis plus the printed accompaniments.
+ASSUMPTION,MN-FR-MIX,Mixed Fried Rice,Seafood mix is unspecified.
+ASSUMPTION,MN-FR-SEA,Seafood Fried Rice,Seafood selection is unspecified.
+ASSUMPTION,MN-KOT-SEA,Seafood Kottu,Seafood mix is unspecified.
+ASSUMPTION,MN-SOUP-CHK-EGG,Chicken & Egg Soup,Stock water is not an inventory item. Chicken provides the body of the soup in this draft.
+ASSUMPTION,MN-SOUP-ONION,Onion / Brown Soup,"Printed as one item with a slash. Treated as a single product, not two prices."
+ASSUMPTION,MN-GRILL-VEG,Grilled Vegetables,Seasonal mix is not specified.
+ASSUMPTION,MN-SM-CHO,Chocolate Bowl,"Uses milk, so this bowl is not marked vegan."
+ASSUMPTION,MN-DES-ICE,Ice Cream,Flavour and scoop count are assumptions. Purchased ready-made.
+NOT_ACTIVATED,MN-DES-PLATTER,Food Platter,Contents are not printed. Draft only. One hopper and one roti are assumptions and must not be sold until the chef confirms the platter.
+ASSUMPTION,MN-DES-PLATTER,Food Platter,Contents are not printed. Draft only. One hopper and one roti are assumptions and must not be sold until the chef confirms the platter.
+UNCONFIRMED_COST,MEAT-001,Chicken Breast,ESTIMATED
+OPENING_STOCK_UNKNOWN,MEAT-001,Chicken Breast,No physical count. Opening quantity is not fabricated.
+ASSUMPTION,MEAT-001,Chicken Breast,Boneless chicken planning yield 90%.
+UNCONFIRMED_COST,MEAT-002,Beef,ESTIMATED
+OPENING_STOCK_UNKNOWN,MEAT-002,Beef,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,MEAT-003,Pork,ESTIMATED
+OPENING_STOCK_UNKNOWN,MEAT-003,Pork,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,MEAT-004,Young Jackfruit,ESTIMATED
+OPENING_STOCK_UNKNOWN,MEAT-004,Young Jackfruit,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,FISH-001,Tuna,ESTIMATED
+OPENING_STOCK_UNKNOWN,FISH-001,Tuna,No physical count. Opening quantity is not fabricated.
+ASSUMPTION,FISH-001,Tuna,Variety not specified on the menu. Assumed tuna steak.
+UNCONFIRMED_COST,FISH-002,Fish Fillet,ESTIMATED
+OPENING_STOCK_UNKNOWN,FISH-002,Fish Fillet,No physical count. Opening quantity is not fabricated.
+ASSUMPTION,FISH-002,Fish Fillet,Fish variety is not printed. Generic fillet assumption.
+UNCONFIRMED_COST,SEA-001,Prawns,ESTIMATED
+OPENING_STOCK_UNKNOWN,SEA-001,Prawns,No physical count. Opening quantity is not fabricated.
+ASSUMPTION,SEA-001,Prawns,Assumed cleaned prawns. Whole prawns would have a lower yield.
+UNCONFIRMED_COST,SEA-002,Mixed Seafood,ESTIMATED
+OPENING_STOCK_UNKNOWN,SEA-002,Mixed Seafood,No physical count. Opening quantity is not fabricated.
+ASSUMPTION,SEA-002,Mixed Seafood,Menu does not name the seafood mix.
+UNCONFIRMED_COST,EGG-001,Chicken Egg,ESTIMATED
+OPENING_STOCK_UNKNOWN,EGG-001,Chicken Egg,No physical count. Opening quantity is not fabricated.
+ASSUMPTION,EGG-001,Chicken Egg,Purchased by the dozen. 1 dozen = 12 pcs.
+UNCONFIRMED_COST,DAIRY-001,Curd,ESTIMATED
+OPENING_STOCK_UNKNOWN,DAIRY-001,Curd,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,DAIRY-002,Milk,ESTIMATED
+OPENING_STOCK_UNKNOWN,DAIRY-002,Milk,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,DAIRY-003,Butter,ESTIMATED
+OPENING_STOCK_UNKNOWN,DAIRY-003,Butter,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,CHE-001,Cheese Slice,ESTIMATED
+OPENING_STOCK_UNKNOWN,CHE-001,Cheese Slice,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,CHE-002,Grated Cheese,ESTIMATED
+OPENING_STOCK_UNKNOWN,CHE-002,Grated Cheese,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,VEG-001,Onion,ESTIMATED
+OPENING_STOCK_UNKNOWN,VEG-001,Onion,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,VEG-002,Tomato,ESTIMATED
+OPENING_STOCK_UNKNOWN,VEG-002,Tomato,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,VEG-003,Carrot,ESTIMATED
+OPENING_STOCK_UNKNOWN,VEG-003,Carrot,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,VEG-004,Lettuce,ESTIMATED
+OPENING_STOCK_UNKNOWN,VEG-004,Lettuce,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,VEG-005,Potato,ESTIMATED
+OPENING_STOCK_UNKNOWN,VEG-005,Potato,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,VEG-006,Sweet Potato,ESTIMATED
+OPENING_STOCK_UNKNOWN,VEG-006,Sweet Potato,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,VEG-007,Capsicum,ESTIMATED
+OPENING_STOCK_UNKNOWN,VEG-007,Capsicum,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,VEG-008,Leek,ESTIMATED
+OPENING_STOCK_UNKNOWN,VEG-008,Leek,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,VEG-009,Mushroom,ESTIMATED
+OPENING_STOCK_UNKNOWN,VEG-009,Mushroom,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,VEG-010,Garlic,ESTIMATED
+OPENING_STOCK_UNKNOWN,VEG-010,Garlic,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,VEG-011,Green Chilli,ESTIMATED
+OPENING_STOCK_UNKNOWN,VEG-011,Green Chilli,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,VEG-012,Cabbage,ESTIMATED
+OPENING_STOCK_UNKNOWN,VEG-012,Cabbage,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,VEG-013,Cucumber,ESTIMATED
+OPENING_STOCK_UNKNOWN,VEG-013,Cucumber,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,VEG-014,Beans,ESTIMATED
+OPENING_STOCK_UNKNOWN,VEG-014,Beans,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,HERB-001,Mixed Herbs,ESTIMATED
+OPENING_STOCK_UNKNOWN,HERB-001,Mixed Herbs,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,HERB-002,Curry Leaves,NOT_AVAILABLE
+OPENING_STOCK_UNKNOWN,HERB-002,Curry Leaves,No physical count. Opening quantity is not fabricated.
+ASSUMPTION,HERB-002,Curry Leaves,No verified or estimated purchase price. Recipes using this stay cost-incomplete.
+UNCONFIRMED_COST,FRT-001,Avocado,ESTIMATED
+OPENING_STOCK_UNKNOWN,FRT-001,Avocado,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,FRT-002,Banana,ESTIMATED
+OPENING_STOCK_UNKNOWN,FRT-002,Banana,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,FRT-003,Mango,ESTIMATED
+OPENING_STOCK_UNKNOWN,FRT-003,Mango,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,FRT-004,Ripe Jackfruit,ESTIMATED
+OPENING_STOCK_UNKNOWN,FRT-004,Ripe Jackfruit,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,FRT-005,Mixed Berries,ESTIMATED
+OPENING_STOCK_UNKNOWN,FRT-005,Mixed Berries,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,FRT-006,Beetroot,ESTIMATED
+OPENING_STOCK_UNKNOWN,FRT-006,Beetroot,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,RICE-001,Raw Rice,ESTIMATED
+OPENING_STOCK_UNKNOWN,RICE-001,Raw Rice,No physical count. Opening quantity is not fabricated.
+ASSUMPTION,RICE-001,Raw Rice,"Cooked yield is handled by the cooked-rice sub-recipe, not by this yield."
+UNCONFIRMED_COST,BAK-001,Burger Bun,ESTIMATED
+OPENING_STOCK_UNKNOWN,BAK-001,Burger Bun,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,BAK-002,Hot Dog Bun,ESTIMATED
+OPENING_STOCK_UNKNOWN,BAK-002,Hot Dog Bun,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,BAK-003,Submarine Roll,ESTIMATED
+OPENING_STOCK_UNKNOWN,BAK-003,Submarine Roll,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,BAK-004,Bread Slice,ESTIMATED
+OPENING_STOCK_UNKNOWN,BAK-004,Bread Slice,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,BAK-005,Papadam,ESTIMATED
+OPENING_STOCK_UNKNOWN,BAK-005,Papadam,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,BAK-006,Taco Tortilla,ESTIMATED
+OPENING_STOCK_UNKNOWN,BAK-006,Taco Tortilla,No physical count. Opening quantity is not fabricated.
+ASSUMPTION,BAK-006,Taco Tortilla,Purchased ready-made wrap. Not produced from the roti dough.
+UNCONFIRMED_COST,FLR-001,Wheat Flour,ESTIMATED
+OPENING_STOCK_UNKNOWN,FLR-001,Wheat Flour,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,FLR-002,Rice Flour,ESTIMATED
+OPENING_STOCK_UNKNOWN,FLR-002,Rice Flour,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,FLR-003,Breadcrumbs,ESTIMATED
+OPENING_STOCK_UNKNOWN,FLR-003,Breadcrumbs,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,PAS-001,Pasta,ESTIMATED
+OPENING_STOCK_UNKNOWN,PAS-001,Pasta,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,PAS-002,Noodles,ESTIMATED
+OPENING_STOCK_UNKNOWN,PAS-002,Noodles,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,PUL-001,Red Lentils,ESTIMATED
+OPENING_STOCK_UNKNOWN,PUL-001,Red Lentils,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,SAU-001,Mayonnaise,ESTIMATED
+OPENING_STOCK_UNKNOWN,SAU-001,Mayonnaise,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,SAU-002,Tomato Ketchup,ESTIMATED
+OPENING_STOCK_UNKNOWN,SAU-002,Tomato Ketchup,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,SAU-003,Mustard Sauce,ESTIMATED
+OPENING_STOCK_UNKNOWN,SAU-003,Mustard Sauce,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,SAU-004,Soy Sauce,ESTIMATED
+OPENING_STOCK_UNKNOWN,SAU-004,Soy Sauce,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,SAU-005,BBQ Sauce,ESTIMATED
+OPENING_STOCK_UNKNOWN,SAU-005,BBQ Sauce,No physical count. Opening quantity is not fabricated.
+ASSUMPTION,SAU-005,BBQ Sauce,Purchased ready-made. No house BBQ production recipe.
+UNCONFIRMED_COST,SAU-006,Chilli Sauce,ESTIMATED
+OPENING_STOCK_UNKNOWN,SAU-006,Chilli Sauce,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,SAU-007,Mango Chutney,ESTIMATED
+OPENING_STOCK_UNKNOWN,SAU-007,Mango Chutney,No physical count. Opening quantity is not fabricated.
+ASSUMPTION,SAU-007,Mango Chutney,Purchased ready-made chutney.
+UNCONFIRMED_COST,SAU-008,Tomato Paste,ESTIMATED
+OPENING_STOCK_UNKNOWN,SAU-008,Tomato Paste,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,OIL-001,Cooking Oil,ESTIMATED
+OPENING_STOCK_UNKNOWN,OIL-001,Cooking Oil,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,SPC-001,Salt,ESTIMATED
+OPENING_STOCK_UNKNOWN,SPC-001,Salt,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,SPC-002,Black Pepper,ESTIMATED
+OPENING_STOCK_UNKNOWN,SPC-002,Black Pepper,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,SPC-003,Chilli Powder,ESTIMATED
+OPENING_STOCK_UNKNOWN,SPC-003,Chilli Powder,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,SPC-004,Curry Powder,ESTIMATED
+OPENING_STOCK_UNKNOWN,SPC-004,Curry Powder,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,SPC-005,Turmeric,ESTIMATED
+OPENING_STOCK_UNKNOWN,SPC-005,Turmeric,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,SW-001,Sugar,ESTIMATED
+OPENING_STOCK_UNKNOWN,SW-001,Sugar,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,SW-002,Honey,ESTIMATED
+OPENING_STOCK_UNKNOWN,SW-002,Honey,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,SW-003,Jaggery,ESTIMATED
+OPENING_STOCK_UNKNOWN,SW-003,Jaggery,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,SW-004,Kithul Treacle,ESTIMATED
+OPENING_STOCK_UNKNOWN,SW-004,Kithul Treacle,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,COC-001,Grated Coconut,ESTIMATED
+OPENING_STOCK_UNKNOWN,COC-001,Grated Coconut,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,COC-002,Coconut Milk,ESTIMATED
+OPENING_STOCK_UNKNOWN,COC-002,Coconut Milk,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,CHO-001,Cooking Chocolate,ESTIMATED
+OPENING_STOCK_UNKNOWN,CHO-001,Cooking Chocolate,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,CHO-002,Cocoa Powder,ESTIMATED
+OPENING_STOCK_UNKNOWN,CHO-002,Cocoa Powder,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,NUT-001,Granola,ESTIMATED
+OPENING_STOCK_UNKNOWN,NUT-001,Granola,No physical count. Opening quantity is not fabricated.
+ASSUMPTION,NUT-001,Granola,Purchased ready-made. No production recipe.
+UNCONFIRMED_COST,SAU-009,Pork Sausage,ESTIMATED
+OPENING_STOCK_UNKNOWN,SAU-009,Pork Sausage,No physical count. Opening quantity is not fabricated.
+ASSUMPTION,SAU-009,Pork Sausage,Sausage type is not printed. Assumed one grilled pork sausage per hot dog or sandwich.
+UNCONFIRMED_COST,SAU-010,Chicken Sausage,ESTIMATED
+OPENING_STOCK_UNKNOWN,SAU-010,Chicken Sausage,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,RDY-001,Ice Cream Scoop,ESTIMATED
+OPENING_STOCK_UNKNOWN,RDY-001,Ice Cream Scoop,No physical count. Opening quantity is not fabricated.
+ASSUMPTION,RDY-001,Ice Cream Scoop,Purchased ready-made. Flavour is not specified on the menu.
+UNCONFIRMED_COST,RDY-002,Vegetable Patty Mix,ESTIMATED
+OPENING_STOCK_UNKNOWN,RDY-002,Vegetable Patty Mix,No physical count. Opening quantity is not fabricated.
+ASSUMPTION,RDY-002,Vegetable Patty Mix,House vegetable patty is prepared from this mix plus vegetables.
+UNCONFIRMED_COST,PKG-001,Burger Box,ESTIMATED
+OPENING_STOCK_UNKNOWN,PKG-001,Burger Box,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,PKG-002,Napkin,ESTIMATED
+OPENING_STOCK_UNKNOWN,PKG-002,Napkin,No physical count. Opening quantity is not fabricated.
+UNCONFIRMED_COST,PKG-003,Meal Box,ESTIMATED
+OPENING_STOCK_UNKNOWN,PKG-003,Meal Box,No physical count. Opening quantity is not fabricated.
+STOCK_LOCATION,,,Locations other than Main Store are proposed and need confirmation before they are treated as real rooms.
+YIELD,,,"Usable yield percentages are planning assumptions, not a kitchen yield study."
